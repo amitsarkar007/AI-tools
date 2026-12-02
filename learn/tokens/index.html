@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding tokens in LLMs | AI Nexus</title>
+<meta name="description" content="Tokens are the units of text that a large language model reads and writes. They set cost and context length.">
+<link rel="canonical" href="https://ai-nexus.tech/learn/tokens/">
+
+<meta name="author" content="Amit Sarkar">
+<meta name="theme-color" content="#132340">
+<meta property="og:site_name" content="AI Nexus">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Understanding tokens in LLMs | AI Nexus">
+<meta property="og:description" content="Tokens are the units of text that a large language model reads and writes. They set cost and context length.">
+<meta property="og:url" content="https://ai-nexus.tech/learn/tokens/">
+<meta property="og:image" content="https://ai-nexus.tech/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@amit_Sarkar007">
+<meta name="twitter:title" content="Understanding tokens in LLMs | AI Nexus">
+<meta name="twitter:description" content="Tokens are the units of text that a large language model reads and writes. They set cost and context length.">
+<meta name="twitter:image" content="https://ai-nexus.tech/assets/img/og-default.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-02">
+<script src="/assets/theme-init.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Understanding tokens in LLMs", "description": "Tokens are the units of text that a large language model reads and writes. They set cost and context length.", "dateModified": "2026-03-05", "author": {"@type": "Person", "name": "Amit Sarkar"}, "publisher": {"@id": "https://ai-nexus.tech/#org"}, "inLanguage": "en-GB", "mainEntityOfPage": "https://ai-nexus.tech/learn/tokens/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Token", "description": "Tokens are the fundamental units of text that a Large Language Model (LLM) processes. A token can be a word, subword or even a single character, depending on the tokenisation method used.", "inDefinedTermSet": "https://ai-nexus.tech/learn/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-nexus.tech/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://ai-nexus.tech/learn/"}, {"@type": "ListItem", "position": 3, "name": "Understanding tokens in LLMs", "item": "https://ai-nexus.tech/learn/tokens/"}]}</script>
+</head>
+<body data-page="learn-article">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/"><img src="/assets/img/logo-72.webp" width="36" height="36" alt="" aria-hidden="true"><span>AI Nexus</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="/">Discover</a><a href="/categories/">Categories</a><a href="/tools/">All tools</a><a href="/learn/" aria-current="page">Learn</a><a href="/about/">About</a></nav>
+    <div class="header-tools">
+      <button class="btn" id="theme-toggle" type="button" aria-label="Theme: system. Select to change."><span aria-hidden="true">&#9680;</span><span class="theme-label">Auto</span></button>
+      <button class="btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/learn/">Learn</a></li><li aria-current="page">Understanding tokens in LLMs</li></ol></nav>
+<article class="prose"><h1>Understanding tokens in LLMs</h1><p class="muted">Last updated 2026-03-05.</p>
+<p><strong>Tokens</strong> are the fundamental units of text that a Large Language Model (LLM) processes. A token can be a word, a subword, or even a single character, depending on the tokenisation method used.</p>
+<h2>How tokenisation works</h2>
+<p>Most LLMs, such as GPT models, use Byte Pair Encoding (BPE) or other tokenisation methods to split text. Here is a simple example of tokenisation:</p>
+<pre><code>// Example of a tokenised sentence:
+Input: "Hello, world!"
+Tokens: ["Hello", ",", "world", "!"]</code></pre>
+<p>Real tokenisers often split less neatly than this. Long or unusual words are usually broken into several subword tokens.</p>
+<h2>Why tokens matter</h2>
+<ul>
+<li>Tokens determine the cost of LLM API calls. For example, OpenAI's models charge based on token usage.</li>
+<li>They define the model's context length: how much text it can consider at once. Limits vary by model. For example, one early GPT-4 variant offered a 32K-token window.</li>
+<li>Understanding tokenisation helps in optimising prompts for better responses.</li>
+</ul>
+<h2>Example: counting tokens</h2>
+<p>Below is an example Python snippet that counts tokens using the <code>tiktoken</code> library:</p>
+<pre><code>import tiktoken
+
+enc = tiktoken.get_encoding("cl100k_base")
+text = "Understanding tokens in LLMs is essential."
+tokens = enc.encode(text)
+print(f"Token count: {len(tokens)}")</code></pre>
+
+<h2>Sources and further reading</h2><ul><li><a href="https://github.com/openai/tiktoken" rel="noopener noreferrer" target="_blank">tiktoken, OpenAI&#x27;s open-source tokeniser (GitHub)</a></li><li><a href="https://arxiv.org/abs/1508.07909" rel="noopener noreferrer" target="_blank">Sennrich, Haddow and Birch (2016), Neural Machine Translation of Rare Words with Subword Units (Byte Pair Encoding for NLP)</a></li></ul>
+<h2>Related</h2><ul><li><a href="/learn/agi/">Understanding AGI</a></li><li><a href="/learn/bias/">Understanding bias in AI</a></li><li><a href="/categories/llm/">LLM tools</a></li><li><a href="/categories/chatbot/">Chatbot tools</a></li><li><a href="/categories/development/">Development tools</a></li></ul></article>
+</main>
+<div id="live-status" class="visually-hidden" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h2>AI Nexus</h2><p class="muted">A hand-maintained directory of AI tools, with plain-English explainers.</p></div>
+    <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="/tools/">All tools</a></li><li><a href="/categories/">Categories</a></li><li><a href="/learn/">Learn about AI</a></li></ul></nav>
+    <nav aria-label="About this website"><h2>About</h2><ul><li><a href="/about/">About AI Nexus</a></li><li><a href="/methodology/">Methodology</a></li><li><a href="/about-this-website/">About this website</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></nav>
+    <nav aria-label="Elsewhere"><h2>Elsewhere</h2><ul><li><a href="https://linkedin.com/in/amitsarkar007" rel="noopener noreferrer" target="_blank">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li><li><a href="https://x.com/amit_Sarkar007" rel="noopener noreferrer" target="_blank">X<span class="visually-hidden"> (opens in a new tab)</span></a></li><li><a href="https://github.com/amitsarkar007" rel="noopener noreferrer" target="_blank">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li></ul></nav>
+  </div>
+  <p class="footer-bottom">&copy; AI Nexus 2026. Website designed by <a href="https://a2js.tech" rel="noopener noreferrer" target="_blank">A2JS Technologies<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+</footer>
+<script src="/assets/search.js" defer></script><script src="/assets/app.js" defer></script>
+</body>
+</html>

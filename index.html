@@ -1,277 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Nexus: Discover the right AI tool</title>
+<meta name="description" content="Search and browse 255 AI tools across 16 categories, with plain-English explainers on tokens, AGI and AI bias.">
+<link rel="canonical" href="https://ai-nexus.tech/">
 
-  <title>AI Nexus</title>
-  <meta charset="UTF-8">
-  <meta name="author" content="Amit Sarkar">
-  <meta name="description" content="AI Nexus is a curated hub showcasing top AI tools, categorized for easy access.">
-  <meta name="keywords" content="AI tools, artificial intelligence, AI, tools, directory, AI Nexus, Nexus">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="image" content="https://ai-nexus.tech/images/favicon.png">
-
-  <!-- External Stylesheets -->
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
-  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto">
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  
-  <!-- External Scripts -->
-  <script type="text/javascript" crossorigin="anonymous" src="https://kit.fontawesome.com/878884ebe6.js"></script>
-  <script type="text/javascript" src="js/script.js" defer></script>
-  
-  <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="AI Nexus">
-  <meta property="og:description" content="AI Nexus is a curated hub showcasing top AI tools, categorized for easy access.">
-  <meta property="og:image" content="https://ai-nexus.tech/images/favicon.png">
-  <meta property="og:url" content="https://ai-nexus.tech/">
-  <meta property="og:type" content="website">
-  
-  <!-- Twitter Card Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:creator" content="@amit_Sarkar007">
-  <meta name="twitter:title" content="AI Nexus">
-  <meta name="twitter:description" content="AI Nexus is a curated hub showcasing top AI tools, categorized for easy access.">
-  <meta name="twitter:image" content="https://ai-nexus.tech/images/favicon.png">
-
+<meta name="author" content="Amit Sarkar">
+<meta name="theme-color" content="#132340">
+<meta property="og:site_name" content="AI Nexus">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Nexus: Discover the right AI tool">
+<meta property="og:description" content="Search and browse 255 AI tools across 16 categories, with plain-English explainers on tokens, AGI and AI bias.">
+<meta property="og:url" content="https://ai-nexus.tech/">
+<meta property="og:image" content="https://ai-nexus.tech/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@amit_Sarkar007">
+<meta name="twitter:title" content="AI Nexus: Discover the right AI tool">
+<meta name="twitter:description" content="Search and browse 255 AI tools across 16 categories, with plain-English explainers on tokens, AGI and AI bias.">
+<meta name="twitter:image" content="https://ai-nexus.tech/assets/img/og-default.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-02">
+<script src="/assets/theme-init.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ai-nexus.tech/#org", "name": "AI Nexus", "url": "https://ai-nexus.tech/", "logo": "https://ai-nexus.tech/assets/img/logo-192.png", "founder": {"@type": "Person", "name": "Amit Sarkar"}, "sameAs": ["https://linkedin.com/in/amitsarkar007", "https://x.com/amit_Sarkar007", "https://github.com/amitsarkar007"]}, {"@type": "WebSite", "@id": "https://ai-nexus.tech/#website", "url": "https://ai-nexus.tech/", "name": "AI Nexus", "inLanguage": "en-GB", "publisher": {"@id": "https://ai-nexus.tech/#org"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://ai-nexus.tech/tools/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}, {"@type": "WebPage", "@id": "https://ai-nexus.tech/#webpage", "url": "https://ai-nexus.tech/", "name": "AI Nexus: Discover the right AI tool", "isPartOf": {"@id": "https://ai-nexus.tech/#website"}, "inLanguage": "en-GB"}]}</script>
 </head>
-<body class="bg-gray-100 text-gray-900">
-      
-    <!-- Hero Section -->
-    <section class="relative w-full h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://cdn.pixabay.com/photo/2022/02/15/10/35/hand-7014643_1280.jpg');">
-      <div class="absolute inset-0 bg-black opacity-50"></div>
-      <div class="relative z-10 flex flex-col items-center justify-center text-center text-white px-6 md:px-12">
-        <div class="flex flex-wrap justify-center items-center p-6 md:p-10">
-          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold">Welcome to</h1>
-          <img src="images/favicon.png" alt="AI Nexus Logo" class="w-10 h-10 sm:w-12 sm:h-12 mx-3">
-          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold">Nexus</h1>
-        </div>
-        <p class="text-lg sm:text-xl md:text-2xl mb-6 max-w-2xl">Your one-stop AI directory, categorized for easy access.</p>
-        <a href="#categories" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Explore categories</a>
-      </div>
-    </section>
-
-    <div class="flex flex-col items-center justify-center min-h-screen px-6">
-        <!-- Main Heading -->
-        <h1 id="categories" class="text-3xl md:text-4xl font-semibold text-center text-gray-800 p-16">
-            One stop <span class="text-blue-500">AI directory</span>, <br> <span class="font-bold">categorized for easy access.</span>
-        </h1>
-        
-        <!-- Features Section -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-8 max-w-6xl w-full ">
-
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Automation.png" alt="Automation" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Automation</h2>
-          <p class="text-gray-600 mt-2">Tools designed to automate repetitive tasks, streamline workflows, and enhance productivity.</p>
-          <a href="Automation.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Development.png" alt="Development" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Development</h2>
-          <p class="text-gray-600 mt-2">AI-powered tools for developers to build, debug, and optimise their applications.</p>
-          <a href="Development.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Visuals.png" alt="Visuals" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Visuals</h2>
-          <p class="text-gray-600 mt-2">Creative tools that generate high-quality images, videos, and designs with AI.</p>
-          <a href="Visuals.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Chatbot.png" alt="Chatbot" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Chatbot</h2>
-          <p class="text-gray-600 mt-2">Conversational AI tools for communication, customer support, and automation.</p>
-          <a href="Chatbot.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Ideation.png" alt="Ideation" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Ideation</h2>
-          <p class="text-gray-600 mt-2">Tools that help with brainstorming, generating ideas, and enhancing creativity.</p>
-          <a href="Ideation.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Productivity.png" alt="Productivity" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Productivity</h2>
-          <p class="text-gray-600 mt-2">AI tools that boost efficiency and simplify day-to-day tasks.</p>
-          <a href="Productivity.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Dictation.png" alt="Dictation" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Dictation</h2>
-          <p class="text-gray-600 mt-2">Voice-to-text tools and transcription services powered by AI.</p>
-          <a href="Dictation.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Search.png" alt="Search" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Search</h2>
-          <p class="text-gray-600 mt-2">Advanced AI-powered search engines and information retrieval tools.</p>
-          <a href="Search.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Learning.png" alt="Learning" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Learning</h2>
-          <p class="text-gray-600 mt-2">Educational tools designed to enhance learning experiences and personalise education.</p>
-          <a href="Learning.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Audio.png" alt="Audio" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Audio</h2>
-          <p class="text-gray-600 mt-2">AI tools for audio processing, editing, and generation.</p>
-          <a href="Audio.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Career.png" alt="Career" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Career</h2>
-          <p class="text-gray-600 mt-2">Tools to help with career development, job searching, and skill building.</p>
-          <a href="Career.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Scraper.png" alt="Scraper" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Scraper</h2>
-          <p class="text-gray-600 mt-2">AI-powered web scraping and data extraction tools.</p>
-          <a href="Scraper.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/LLM.png" alt="LLM" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">LLM</h2>
-          <p class="text-gray-600 mt-2">Large Language Models (LLMs) for generating text and understanding natural language.</p>
-          <a href="LLM.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Education.png" alt="Education" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Education</h2>
-          <p class="text-gray-600 mt-2">AI tools and platforms to transform the way we teach and learn, offering personalised and interactive educational experiences.</p>
-          <a href="Education.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Travel.jpg" alt="Travel" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Travel</h2>
-          <p class="text-gray-600 mt-2">AI-powered tools for trip planning, itinerary creation, and discovering destinations effortlessly.</p>
-          <a href="Travel.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
-      <div class="bg-white p-6 rounded-2xl shadow-md text-center flex flex-col h-full hover:shadow-2xl transition-transform transform hover:scale-105">
-        <img src="images/Robotics.jpg" alt="Robotics" class="w-full h-48 object-cover rounded-t-lg">
-        <div class="p-6 text-center">
-          <h2 class="text-xl font-extrabold text-gray-800 tracking-wide">Robotics</h2>
-          <p class="text-gray-600 mt-2">Advanced AI-driven tools and systems that enable automation, precision, and innovation in physical tasks and environments.</p>
-          <a href="Robotics.html" class="mt-4 inline-block text-white bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 px-4 py-2 rounded-full transition">Explore</a>
-        </div>
-      </div>
-    
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/"><img src="/assets/img/logo-72.webp" width="36" height="36" alt="" aria-hidden="true"><span>AI Nexus</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="/" aria-current="page">Discover</a><a href="/categories/">Categories</a><a href="/tools/">All tools</a><a href="/learn/">Learn</a><a href="/about/">About</a></nav>
+    <div class="header-tools">
+      <button class="btn" id="theme-toggle" type="button" aria-label="Theme: system. Select to change."><span aria-hidden="true">&#9680;</span><span class="theme-label">Auto</span></button>
+      <button class="btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
   </div>
-  <!-- Testimonials Section -->
-  <div class="mt-10 max-w-6xl w-full mx-auto px-4">
-      <h2 class="text-2xl font-extrabold text-center text-gray-800 mb-6">What our users say</h2>
-      <div class="flex flex-wrap justify-center gap-4">
-          <div class="w-full sm:w-80 bg-white p-4 rounded-lg shadow-md">
-              <p class="text-gray-700 italic">"AI Nexus has transformed the way I find new AI tools. Highly recommended!"</p>
-              <p class="text-gray-900 font-bold mt-2">- Janki C.</p>
-          </div>
-          <div class="w-full sm:w-80 bg-white p-4 rounded-lg shadow-md">
-              <p class="text-gray-700 italic">"Helps me search various tools easily!"</p>
-              <p class="text-gray-900 font-bold mt-2">- Gaurav B.</p>
-          </div>
-          <div class="w-full sm:w-80 bg-white p-4 rounded-lg shadow-md">
-              <p class="text-gray-700 italic">"Easy to recommend to people. One stop place for everything. Love it!"</p>
-              <p class="text-gray-900 font-bold mt-2">- Rahul P.</p>
-          </div>
-      </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-brand"><img src="/assets/img/logo-72.webp" width="44" height="44" alt="AI Nexus logo"><span>AI Nexus</span></div>
+  <h1 id="h1">Discover the right AI tool.</h1>
+  <p class="lead">Explore 255 artificial intelligence tools for work, creativity, learning and everyday life.</p>
+  <form class="searchbar" role="search" action="/tools/" method="get"><label class="visually-hidden" for="hero-q">Search AI tools</label><input id="hero-q" type="search" name="q" value="" placeholder="Search by name, use or category, for example &quot;transcribe&quot;" autocomplete="off" enterkeyhint="search"><button class="btn btn-primary" type="submit">Search</button></form>
+  <ul class="chips" aria-label="Popular categories"><li><a href="/categories/development/">Development <span class="muted">&nbsp;58</span></a></li><li><a href="/categories/visuals/">Visuals <span class="muted">&nbsp;43</span></a></li><li><a href="/categories/productivity/">Productivity <span class="muted">&nbsp;38</span></a></li><li><a href="/categories/robotics/">Robotics <span class="muted">&nbsp;24</span></a></li><li><a href="/categories/chatbot/">Chatbot <span class="muted">&nbsp;21</span></a></li><li><a href="/categories/ideation/">Ideation <span class="muted">&nbsp;20</span></a></li><li><a href="/tools/">All 255 tools &rarr;</a></li></ul>
+</section>
+<section class="section" aria-labelledby="recent-h"><div class="section-head"><h2 id="recent-h">Recently added</h2><a href="/tools/?sort=recent">See all by date added</a></div>
+<p class="muted">Ordered by the date each tool was first added to the AI Nexus data file. These are not rankings.</p>
+<ul class="grid"><li class="card" data-id="tesla" data-name="Tesla" data-desc="Accelerating the world’s transition to sustainable energy" data-cats="robotics" data-added="2025-12-18" data-order="254"><div class="card-thumb"><img src="/assets/img/t/tesla.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/tesla/">Tesla</a></h3><p class="card-desc">Accelerating the world’s transition to sustainable energy</p><div class="card-meta"><a class="tag" href="/categories/robotics/">Robotics</a></div><div class="card-actions"><a class="link-ext" href="https://tesla.com/en_eu/AI" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Tesla official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="tesla" data-name="Tesla" aria-pressed="false" aria-label="Save Tesla"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="oboe" data-name="Oboe" data-desc="What do you want to learn about?" data-cats="education" data-added="2025-12-18" data-order="253"><div class="card-thumb"><img src="/assets/img/t/oboe.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/oboe/">Oboe</a></h3><p class="card-desc">What do you want to learn about?</p><div class="card-meta"><a class="tag" href="/categories/education/">Education</a></div><div class="card-actions"><a class="link-ext" href="https://oboe.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Oboe official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="oboe" data-name="Oboe" aria-pressed="false" aria-label="Save Oboe"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="physical-robotics" data-name="Physical Robotics" data-desc="Upper body Physical Intelligent humanoid robot" data-cats="robotics" data-added="2025-11-17" data-order="252"><div class="card-thumb"><img src="/assets/img/t/physical-robotics.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/physical-robotics/">Physical Robotics</a></h3><p class="card-desc">Upper body Physical Intelligent humanoid robot</p><div class="card-meta"><a class="tag" href="/categories/robotics/">Robotics</a></div><div class="card-actions"><a class="link-ext" href="https://physicalrobotics.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Physical Robotics official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="physical-robotics" data-name="Physical Robotics" aria-pressed="false" aria-label="Save Physical Robotics"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="wan" data-name="Wan" data-desc="Unleash your creativity" data-cats="visuals" data-added="2025-11-12" data-order="251"><div class="card-thumb"><img src="/assets/img/t/wan.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/wan/">Wan</a></h3><p class="card-desc">Unleash your creativity</p><div class="card-meta"><a class="tag" href="/categories/visuals/">Visuals</a></div><div class="card-actions"><a class="link-ext" href="https://wan.video/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Wan official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="wan" data-name="Wan" aria-pressed="false" aria-label="Save Wan"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="openevidence" data-name="OpenEvidence" data-desc="The leading medical information platform" data-cats="learning" data-added="2025-11-12" data-order="250"><div class="card-thumb"><img src="/assets/img/t/openevidence.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/openevidence/">OpenEvidence</a></h3><p class="card-desc">The leading medical information platform</p><div class="card-meta"><a class="tag" href="/categories/learning/">Learning</a></div><div class="card-actions"><a class="link-ext" href="https://openevidence.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: OpenEvidence official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="openevidence" data-name="OpenEvidence" aria-pressed="false" aria-label="Save OpenEvidence"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="fyxer" data-name="Fyxer" data-desc="Get back one hour every day" data-cats="productivity" data-added="2025-11-12" data-order="249"><div class="card-thumb"><img src="/assets/img/t/fyxer.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/fyxer/">Fyxer</a></h3><p class="card-desc">Get back one hour every day</p><div class="card-meta"><a class="tag" href="/categories/productivity/">Productivity</a></div><div class="card-actions"><a class="link-ext" href="https://fyxer.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Fyxer official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="fyxer" data-name="Fyxer" aria-pressed="false" aria-label="Save Fyxer"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="roo-code" data-name="Roo Code" data-desc="The AI dev team that gets things done" data-cats="development" data-added="2025-11-12" data-order="248"><div class="card-thumb"><img src="/assets/img/t/roo-code.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/roo-code/">Roo Code</a></h3><p class="card-desc">The AI dev team that gets things done</p><div class="card-meta"><a class="tag" href="/categories/development/">Development</a></div><div class="card-actions"><a class="link-ext" href="https://roocode.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Roo Code official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="roo-code" data-name="Roo Code" aria-pressed="false" aria-label="Save Roo Code"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li><li class="card" data-id="fourier-robotics" data-name="Fourier Robotics" data-desc="A New Milestone of Humanoid Robotics" data-cats="robotics" data-added="2025-08-12" data-order="200"><div class="card-thumb"><img src="/assets/img/t/fourier-robotics.webp" width="480" height="300" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3><a class="card-name" href="/tools/fourier-robotics/">Fourier Robotics</a></h3><p class="card-desc">A New Milestone of Humanoid Robotics</p><div class="card-meta"><a class="tag" href="/categories/robotics/">Robotics</a></div><div class="card-actions"><a class="link-ext" href="https://fftai.com/" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: Fourier Robotics official website (opens in a new tab)</span> &#8599;</a><button class="save-btn" type="button" data-id="fourier-robotics" data-name="Fourier Robotics" aria-pressed="false" aria-label="Save Fourier Robotics"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div></div></li></ul></section>
+<section class="section" aria-labelledby="cat-h"><div class="section-head"><h2 id="cat-h">Browse categories</h2><a href="/categories/">All categories</a></div>
+<ul class="cat-grid"><li class="cat-card"><a href="/categories/automation/"><strong><span>Automation</span><span class="count">4</span></strong><span class="d">Tools designed to automate repetitive tasks, streamline workflows, and enhance&hellip;</span></a></li><li class="cat-card"><a href="/categories/development/"><strong><span>Development</span><span class="count">58</span></strong><span class="d">AI-powered tools for developers to build, debug, and optimise their applications.</span></a></li><li class="cat-card"><a href="/categories/visuals/"><strong><span>Visuals</span><span class="count">43</span></strong><span class="d">Creative tools that generate high-quality images, videos, and designs with AI.</span></a></li><li class="cat-card"><a href="/categories/chatbot/"><strong><span>Chatbot</span><span class="count">21</span></strong><span class="d">Conversational AI tools for communication, customer support, and automation.</span></a></li><li class="cat-card"><a href="/categories/ideation/"><strong><span>Ideation</span><span class="count">20</span></strong><span class="d">Tools that help with brainstorming, generating ideas, and enhancing creativity.</span></a></li><li class="cat-card"><a href="/categories/productivity/"><strong><span>Productivity</span><span class="count">38</span></strong><span class="d">AI tools that boost efficiency and simplify day-to-day tasks.</span></a></li><li class="cat-card"><a href="/categories/dictation/"><strong><span>Dictation</span><span class="count">1</span></strong><span class="d">Voice-to-text tools and transcription services powered by AI.</span></a></li><li class="cat-card"><a href="/categories/search/"><strong><span>Search</span><span class="count">3</span></strong><span class="d">Advanced AI-powered search engines and information retrieval tools.</span></a></li><li class="cat-card"><a href="/categories/learning/"><strong><span>Learning</span><span class="count">5</span></strong><span class="d">Educational tools designed to enhance learning experiences and personalise education.</span></a></li><li class="cat-card"><a href="/categories/audio/"><strong><span>Audio</span><span class="count">10</span></strong><span class="d">AI tools for audio processing, editing, and generation.</span></a></li><li class="cat-card"><a href="/categories/career/"><strong><span>Career</span><span class="count">3</span></strong><span class="d">Tools to help with career development, job searching, and skill building.</span></a></li><li class="cat-card"><a href="/categories/scraper/"><strong><span>Scraper</span><span class="count">2</span></strong><span class="d">AI-powered web scraping and data extraction tools.</span></a></li><li class="cat-card"><a href="/categories/llm/"><strong><span>LLM</span><span class="count">17</span></strong><span class="d">Large Language Models (LLMs) for generating text and understanding natural language.</span></a></li><li class="cat-card"><a href="/categories/education/"><strong><span>Education</span><span class="count">5</span></strong><span class="d">AI tools and platforms to transform the way we teach and learn, offering personalised and&hellip;</span></a></li><li class="cat-card"><a href="/categories/travel/"><strong><span>Travel</span><span class="count">1</span></strong><span class="d">AI-powered tools for trip planning, itinerary creation, and discovering destinations&hellip;</span></a></li><li class="cat-card"><a href="/categories/robotics/"><strong><span>Robotics</span><span class="count">24</span></strong><span class="d">Advanced AI-driven tools and systems that enable automation, precision, and innovation in&hellip;</span></a></li></ul></section>
+<section class="section" aria-labelledby="learn-h"><div class="section-head"><h2 id="learn-h">Learn about AI</h2><a href="/learn/">All explainers</a></div>
+<ul class="learn-grid"><li class="learn-card"><a href="/learn/tokens/"><strong>Understanding tokens in LLMs</strong><span>Tokens are the units of text that a large language model reads and writes. They set cost and context length.</span></a></li><li class="learn-card"><a href="/learn/agi/"><strong>Understanding AGI</strong><span>Artificial general intelligence is the idea of AI that can learn and apply intelligence across many tasks at a human-like level.</span></a></li><li class="learn-card"><a href="/learn/bias/"><strong>Understanding bias in AI</strong><span>AI bias is systematic error that leads to unfair outcomes. It often comes from training data, algorithms and wider inequalities.</span></a></li></ul></section>
+</main>
+<div id="live-status" class="visually-hidden" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h2>AI Nexus</h2><p class="muted">A hand-maintained directory of AI tools, with plain-English explainers.</p></div>
+    <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="/tools/">All tools</a></li><li><a href="/categories/">Categories</a></li><li><a href="/learn/">Learn about AI</a></li></ul></nav>
+    <nav aria-label="About this website"><h2>About</h2><ul><li><a href="/about/">About AI Nexus</a></li><li><a href="/methodology/">Methodology</a></li><li><a href="/about-this-website/">About this website</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></nav>
+    <nav aria-label="Elsewhere"><h2>Elsewhere</h2><ul><li><a href="https://linkedin.com/in/amitsarkar007" rel="noopener noreferrer" target="_blank">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li><li><a href="https://x.com/amit_Sarkar007" rel="noopener noreferrer" target="_blank">X<span class="visually-hidden"> (opens in a new tab)</span></a></li><li><a href="https://github.com/amitsarkar007" rel="noopener noreferrer" target="_blank">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li></ul></nav>
   </div>
-
-  <!-- Scroll to Top Button -->
-  <button onclick="scrollToTop()" class="fixed bottom-4 bg-white shadow-md right-4 text-black p-3 rounded-full shadow-x3 hover:shadow-2xl transition-transform transform hover:scale-105">
-      <i class="fas fa-arrow-up"></i>
-  </button>
-
-  <!-- START FOOTER -->
-<footer class="mt-10 text-black-900 text-sm w-full px-6 py-12 flex flex-col md:flex-row justify-between items-center">
-    <div class="container mx-auto flex flex-col items-center space-y-6 md:flex-row md:justify-between px-8">
-      
-      <!-- Left Aligned Company Section -->
-      <div class="text-center md:text-left">
-        <h3 class="text-lg font-bold text-black">
-          <a href="index.html" title="AI Nexus" class="hover:opacity-80 transition">AI Nexus</a>
-        </h3>
-        <ul class="mt-2 space-y-2">
-          <li><a href="about.html" class="text-sm hover:opacity-80 transition">About</a></li>
-          <li><a href="credit.html" class="text-sm hover:opacity-80 transition">Credit</a></li>
-          <li><a href="explore.html" class="text-sm hover:opacity-80 transition">Explore AI</a></li>
-        </ul>
-      </div>
-      
-      <!-- Centered Copyright -->
-      <div class="text-center">
-        <p class="text-lg"><i class="fas fa-copyright fa-fw text-black"></i> AI Nexus 2026</p>
-        <p class="mt-1 text-sm">
-          Website designed by
-          <a href="https://a2js.tech" target="_blank" rel="noreferrer" class="hover:opacity-80 transition">A2JS Technologies</a>
-        </p>
-      </div>
-
-      <!-- Right Aligned Social Icons -->
-      <div class="flex justify-center md:justify-end space-x-6">
-        <a target="_blank" rel="noreferrer" href="https://linkedin.com/in/amitsarkar007" title="LinkedIn" class="inline-block transform hover:scale-110 transition duration-200">
-          <i class="fab fa-linkedin text-3xl text-black"></i>
-        </a>
-        <a target="_blank" rel="noreferrer" href="https://x.com/amit_Sarkar007" title="X" class="inline-block transform hover:scale-110 transition duration-200">
-          <i class="fab fa-x-twitter text-3xl text-black"></i>
-        </a>
-        <a target="_blank" rel="noreferrer" href="https://github.com/amitsarkar007" title="GitHub" class="inline-block transform hover:scale-110 transition duration-200">
-          <i class="fab fa-github text-3xl text-black"></i>
-        </a>
-      </div>
-
-    </div>
+  <p class="footer-bottom">&copy; AI Nexus 2026. Website designed by <a href="https://a2js.tech" rel="noopener noreferrer" target="_blank">A2JS Technologies<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
 </footer>
-<!-- END FOOTER -->
-
+<script src="/assets/search.js" defer></script><script src="/assets/app.js" defer></script>
 </body>
 </html>

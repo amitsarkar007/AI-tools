@@ -1,0 +1,3323 @@
+{
+ "name": "AI Nexus tool directory",
+ "generated": "2026-12-02",
+ "count": 255,
+ "note": "dateAdded comes from data-file history. pricingModel and lastVerified are null where not verified. Descriptions are short summaries from the AI Nexus directory.",
+ "tools": [
+  {
+   "id": "1x",
+   "name": "1X",
+   "description": "Building a world where we do more of what we love, while our humanoid companions handle the rest",
+   "website": "https://1x.tech/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/1x/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "a0",
+   "name": "a0",
+   "description": "Mobile apps in minutes",
+   "website": "https://a0.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/a0/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "adobe-firefly",
+   "name": "Adobe Firefly",
+   "description": "Get creative with Adobe Firefly",
+   "website": "https://firefly.adobe.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/adobe-firefly/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "agibot",
+   "name": "AgiBot",
+   "description": "Create unlimited productivity via intelligent machines",
+   "website": "https://agibot.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/agibot/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "agility-robotics",
+   "name": "Agility Robotics",
+   "description": "Digit is changing everything the world knows about labor",
+   "website": "https://agilityrobotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/agility-robotics/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ai-studios",
+   "name": "AI Studios",
+   "description": "Best AI Video Generator",
+   "website": "https://aistudios.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ai-studios/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "aiapply",
+   "name": "AIApply",
+   "description": "Automate your job search with AI",
+   "website": "https://aiapply.co/",
+   "categories": [
+    "career"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/aiapply/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "aider",
+   "name": "Aider",
+   "description": "AI pair programming in your terminal",
+   "website": "https://aider.chat/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/aider/",
+   "dateAdded": "2025-02-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "aiseo",
+   "name": "AISEO",
+   "description": "Rank Higher with AI-Driven, High-Quality Writing",
+   "website": "https://aiseo.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/aiseo/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "aiva",
+   "name": "Aiva",
+   "description": "Your personal AI music generation assistant",
+   "website": "https://aiva.ai/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/aiva/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "amazon-nova",
+   "name": "Amazon Nova",
+   "description": "Explore what Amazon Nova can do for you",
+   "website": "https://nova.amazon.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/amazon-nova/",
+   "dateAdded": "2025-04-14",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "anakin",
+   "name": "Anakin",
+   "description": "One-Stop AI App Platform",
+   "website": "https://anakin.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/anakin/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "anycode",
+   "name": "Anycode",
+   "description": "Autonomous AI for Engineering Teams",
+   "website": "https://anycode.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/anycode/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "apptronik",
+   "name": "Apptronik",
+   "description": "Building Robots For Humans",
+   "website": "https://apptronik.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/apptronik/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "aqua-voice",
+   "name": "Aqua Voice",
+   "description": "Dictation that understands",
+   "website": "https://withaqua.com/",
+   "categories": [
+    "dictation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/aqua-voice/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "arcade",
+   "name": "Arcade",
+   "description": "World's first AI product creation platform",
+   "website": "https://arcade.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/arcade/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "augment-code",
+   "name": "Augment Code",
+   "description": "Developer AI for real work",
+   "website": "https://augmentcode.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/augment-code/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "autogen",
+   "name": "AutoGen",
+   "description": "A framework for building AI agents and applications",
+   "website": "https://microsoft.github.io/autogen/stable/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/autogen/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "avid",
+   "name": "Avid",
+   "description": "Apps In Minutes",
+   "website": "https://getavid.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/avid/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "backflip-ai",
+   "name": "Backflip AI",
+   "description": "Turn your ideas into real parts—today",
+   "website": "https://backflip.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/backflip-ai/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "base44",
+   "name": "BASE44",
+   "description": "Turn your ideas into products, in minutes",
+   "website": "https://base44.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/base44/",
+   "dateAdded": "2025-05-01",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "beautiful",
+   "name": "Beautiful",
+   "description": "It's beautiful what you can do with a little AI",
+   "website": "https://beautiful.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/beautiful/",
+   "dateAdded": "2025-04-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "blackbox",
+   "name": "Blackbox",
+   "description": "Ask Blackbox AI Anything",
+   "website": "https://blackbox.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/blackbox/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "description": "What do you want to build?",
+   "website": "https://bolt.new/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/bolt/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "boston-dynamics",
+   "name": "Boston Dynamics",
+   "description": "Changing your idea of what robots can do",
+   "website": "https://bostondynamics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/boston-dynamics/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "browse-ai",
+   "name": "Browse AI",
+   "description": "The easiest way to extract and monitor data from any website",
+   "website": "https://browse.ai/",
+   "categories": [
+    "scraper"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/browse-ai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "browser-use",
+   "name": "Browser Use",
+   "description": "Enable AI to control your browser",
+   "website": "https://browser-use.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/browser-use/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "builder",
+   "name": "Builder",
+   "description": "Accelerate your digital teams with AI-powered design-to-code, visual editing, and enterprise CMS",
+   "website": "https://builder.io/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/builder/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "buzzclip",
+   "name": "BuzzClip",
+   "description": "Generate Avatars That buzz your traffic in seconds",
+   "website": "https://buzzclip.io/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/buzzclip/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "caktus",
+   "name": "Caktus",
+   "description": "The ultimate AI homework helper",
+   "website": "https://caktus.ai/",
+   "categories": [
+    "education"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/caktus/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "description": "What will you design today?",
+   "website": "https://canva.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/canva/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "captions",
+   "name": "Captions",
+   "description": "Say it with a video",
+   "website": "https://captions.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/captions/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cartwheel-robotics",
+   "name": "Cartwheel Robotics",
+   "description": "Humanoids Humans Want",
+   "website": "https://cartwheelrobotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cartwheel-robotics/",
+   "dateAdded": "2025-05-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cerebras",
+   "name": "cerebras",
+   "description": "This is instant AI",
+   "website": "https://inference.cerebras.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cerebras/",
+   "dateAdded": "2025-01-29",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "character",
+   "name": "Character",
+   "description": "Personalized AI for every moment of your day",
+   "website": "https://character.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/character/",
+   "dateAdded": "2025-02-04",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "chatbase",
+   "name": "Chatbase",
+   "description": "AI Agents for magical customer experiences",
+   "website": "https://chatbase.co/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/chatbase/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "chatbox",
+   "name": "Chatbox",
+   "description": "Your Ultimate AI Copilot on any device",
+   "website": "https://web.chatboxai.app/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/chatbox/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "description": "Generative AI Chatbot",
+   "website": "https://chatgpt.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/chatgpt/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "chatpdf",
+   "name": "ChatPDF",
+   "description": "Chat with any PDF",
+   "website": "https://chatpdf.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/chatpdf/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cici",
+   "name": "Cici",
+   "description": "Your AI chat assistant for intelligent conversations, writing, translation, emotional support, and programming",
+   "website": "https://ciciai.com/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cici/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "description": "Your ideas, amplified",
+   "website": "https://claude.ai/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/claude/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cline",
+   "name": "Cline",
+   "description": "The Collaborative AI Coder",
+   "website": "https://cline.bot/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cline/",
+   "dateAdded": "2025-04-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "clone-robotics",
+   "name": "Clone Robotics",
+   "description": "Musculoskeletal, intelligent androids to solve all the common problems of daily life",
+   "website": "https://clonerobotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/clone-robotics/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "codegen",
+   "name": "Codegen",
+   "description": "Idea to feature in seconds⚡️",
+   "website": "https://codegen.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/codegen/",
+   "dateAdded": "2025-05-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "codeguide",
+   "name": "CodeGuide",
+   "description": "Your AI Companion To Help You Code Anything",
+   "website": "https://codeguide.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/codeguide/",
+   "dateAdded": "2025-03-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "coderabbit",
+   "name": "CodeRabbit",
+   "description": "Cut Code Review Time & Bugs in Half",
+   "website": "https://coderabbit.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/coderabbit/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cohere",
+   "name": "Cohere",
+   "description": "What's possible when Chat and RAG come together?",
+   "website": "https://coral.cohere.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cohere/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "comfyui",
+   "name": "ComfyUI",
+   "description": "Visual storytelling, simplified by AI",
+   "website": "https://comfy.org/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/comfyui/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "concierge",
+   "name": "Concierge",
+   "description": "Talk to your apps with natural language",
+   "website": "https://askconcierge.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/concierge/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "continue",
+   "name": "Continue",
+   "description": "Amplified developers, AI-enhanced development",
+   "website": "https://continue.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/continue/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "copilot",
+   "name": "Copilot",
+   "description": "Your AI companion",
+   "website": "https://copilot.microsoft.com/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/copilot/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "courseau",
+   "name": "Courseau",
+   "description": "Create great courses, fast",
+   "website": "https://courseau.co/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/courseau/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "create",
+   "name": "Create",
+   "description": "Text to app",
+   "website": "https://create.xyz/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/create/",
+   "dateAdded": "2025-05-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "creatify",
+   "name": "Creatify",
+   "description": "Grow Your Business with AI-powered Video Ads",
+   "website": "https://creatify.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/creatify/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "description": "The AI Code Editor",
+   "website": "https://cursor.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cursor/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "cutout-pro",
+   "name": "cutout.pro",
+   "description": "AI powered creative visual design platform",
+   "website": "https://cutout.pro/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/cutout-pro/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "decktopus",
+   "name": "Decktopus",
+   "description": "World's #1 AI-Powered Presentation Generator",
+   "website": "https://decktopus.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/decktopus/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "deepl-translator",
+   "name": "DeepL Translator",
+   "description": "Translate PDF, Word (.docx), and PowerPoint (.pptx) files with our document translator",
+   "website": "https://deepl.com/en/translator",
+   "categories": [
+    "learning"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/deepl-translator/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "description": "Experience the intelligent model",
+   "website": "https://chat.deepseek.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/deepseek/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "descript",
+   "name": "Descript",
+   "description": "AI-powered, fully featured, end-to-end video editor that you already know how to use",
+   "website": "https://descript.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/descript/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "dewatermark",
+   "name": "DeWatermark",
+   "description": "Remove Watermark from photos online free with AI",
+   "website": "https://dewatermark.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/dewatermark/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "dreamstudio",
+   "name": "DreamStudio",
+   "description": "Start generating the images of your dreams",
+   "website": "https://dreamstudio.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/dreamstudio/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "duck",
+   "name": "Duck",
+   "description": "DuckDuckGo AI Chat",
+   "website": "https://duck.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/duck/",
+   "dateAdded": "2025-03-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "durable",
+   "name": "Durable",
+   "description": "AI that builds a website for you",
+   "website": "https://durable.co/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/durable/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "dynbox",
+   "name": "Dynbox",
+   "description": "The AI File Organizer",
+   "website": "https://dynbox.app/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/dynbox/",
+   "dateAdded": "2025-06-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "easysite",
+   "name": "EasySite",
+   "description": "Build Working Apps & Websites Just by Chatting with AI",
+   "website": "https://easysite.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/easysite/",
+   "dateAdded": "2025-06-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "description": "Create the most realistic speech with our AI audio platform",
+   "website": "https://elevenlabs.io/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/elevenlabs/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "engineai",
+   "name": "EngineAI",
+   "description": "Dedicated To Developing World-Class Humanoid Robots",
+   "website": "https://engineai.com.cn/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/engineai/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "engineered-arts",
+   "name": "Engineered Arts",
+   "description": "State-of-the-art wonder",
+   "website": "https://engineeredarts.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/engineered-arts/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ernie-bot",
+   "name": "ERNIE Bot",
+   "description": "New-generation knowledge-enhanced LLM",
+   "website": "https://yiyan.baidu.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ernie-bot/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "fathom",
+   "name": "Fathom",
+   "description": "Increase productivity with the #1 rated AI Notetaker",
+   "website": "https://fathom.video/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/fathom/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "figma-ai",
+   "name": "Figma AI",
+   "description": "Your creativity, unblocked with Figma AI",
+   "website": "https://figma.com/ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/figma-ai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "figure",
+   "name": "Figure",
+   "description": "Expand human capabilities through advanced AI",
+   "website": "https://figure.ai/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/figure/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "firebase-studio",
+   "name": "Firebase Studio",
+   "description": "The full stack AI workspace",
+   "website": "https://firebase.studio/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/firebase-studio/",
+   "dateAdded": "2025-04-14",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "fireflies",
+   "name": "Fireflies",
+   "description": "AI notetaker to transcribe, summarize, analyze meetings",
+   "website": "https://fireflies.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/fireflies/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "flair",
+   "name": "Flair",
+   "description": "Build stunning AI product photoshoots with your team in real-time",
+   "website": "https://flair.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/flair/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "flora",
+   "name": "FLORA",
+   "description": "Your Intelligent Canvas",
+   "website": "https://florafauna.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/flora/",
+   "dateAdded": "2025-05-01",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "flowiseai",
+   "name": "FlowiseAI",
+   "description": "Build LLM Apps Easily",
+   "website": "https://flowiseai.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/flowiseai/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "focal",
+   "name": "Focal",
+   "description": "Make Your Own Movies",
+   "website": "https://focalml.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/focal/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "foundation",
+   "name": "Foundation",
+   "description": "Developing the future of robotics with a vision to revolutionize both military efficiency and industrial productivity",
+   "website": "https://foundation.bot/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/foundation/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "fourier-robotics",
+   "name": "Fourier Robotics",
+   "description": "A New Milestone of Humanoid Robotics",
+   "website": "https://fftai.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/fourier-robotics/",
+   "dateAdded": "2025-08-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "framer",
+   "name": "Framer",
+   "description": "The website builder loved by designers",
+   "website": "https://framer.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/framer/",
+   "dateAdded": "2025-02-04",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "freepik",
+   "name": "Freepik",
+   "description": "All-in-one AI creative suite with the highest-quality assets",
+   "website": "https://freepik.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/freepik/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "fynix",
+   "name": "Fynix",
+   "description": "Code Smarter, Ship Faster",
+   "website": "https://fynix.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/fynix/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "fyxer",
+   "name": "Fyxer",
+   "description": "Get back one hour every day",
+   "website": "https://fyxer.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/fyxer/",
+   "dateAdded": "2025-11-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "gamma",
+   "name": "Gamma",
+   "description": "A new medium for presenting ideas",
+   "website": "https://gamma.app/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/gamma/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "description": "Experience Google's most capable AI models",
+   "website": "https://gemini.google.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/gemini/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "gobble-bot",
+   "name": "Gobble Bot",
+   "description": "An all-in-1 scraper designed to convert all different kinds of content into one text file",
+   "website": "https://gobble.bot/",
+   "categories": [
+    "scraper"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/gobble-bot/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "google-ai-studio",
+   "name": "Google AI Studio",
+   "description": "Experience the multimodal model from Google DeepMind",
+   "website": "https://aistudio.google.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/google-ai-studio/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "goose",
+   "name": "goose",
+   "description": "Your on-machine AI agent, automating engineering tasks seamlessly",
+   "website": "https://block.github.io/goose/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/goose/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "gpt4all",
+   "name": "GPT4All",
+   "description": "Your Private and Local AI Chatbot",
+   "website": "https://nomic.ai/gpt4all",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/gpt4all/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "grammarly",
+   "name": "Grammarly",
+   "description": "Responsible AI that ensures your writing and reputation shine",
+   "website": "https://grammarly.com/",
+   "categories": [
+    "learning"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/grammarly/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "granola",
+   "name": "Granola",
+   "description": "The AI notepad for people in back-to-back meetings",
+   "website": "https://granola.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/granola/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "graphite",
+   "name": "Graphite",
+   "description": "The AI developer productivity platform",
+   "website": "https://graphite.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/graphite/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "gravitywrite",
+   "name": "GravityWrite",
+   "description": "Create Better Content in Less Time",
+   "website": "https://gravitywrite.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/gravitywrite/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "greta",
+   "name": "Greta",
+   "description": "Idea to Reality like never before",
+   "website": "https://greta.questera.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/greta/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "grok",
+   "name": "Grok",
+   "description": "Offering unfiltered answers with advanced capabilities",
+   "website": "https://x.com/i/grok",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/grok/",
+   "dateAdded": "2025-02-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "guardrails",
+   "name": "Guardrails",
+   "description": "Mitigate Gen AI risks with Guardrails",
+   "website": "https://guardrailsai.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/guardrails/",
+   "dateAdded": "2025-03-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "guidde",
+   "name": "Guidde",
+   "description": "Magically create stunning how-to-guides with AI",
+   "website": "https://guidde.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/guidde/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "hanson-robotics",
+   "name": "Hanson Robotics",
+   "description": "We bring robots to life",
+   "website": "https://hansonrobotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/hanson-robotics/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "headshot-generator-ai",
+   "name": "Headshot Generator AI",
+   "description": "AI Headshot Generator for Professionals",
+   "website": "https://headshot-generator.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/headshot-generator-ai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "heroui",
+   "name": "HeroUI",
+   "description": "What do you want to build?",
+   "website": "https://heroui.chat/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/heroui/",
+   "dateAdded": "2025-06-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "hexagon",
+   "name": "Hexagon",
+   "description": "Building an autonomous future",
+   "website": "https://robotics.hexagon.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/hexagon/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "heyboss",
+   "name": "HeyBoss",
+   "description": "World's 1st AI-run Dev Agency",
+   "website": "https://heybossai.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/heyboss/",
+   "dateAdded": "2025-04-14",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "heygen",
+   "name": "HeyGen",
+   "description": "Create and translate videos with HeyGen AI Video Generator",
+   "website": "https://heygen.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/heygen/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "higgsfield",
+   "name": "Higgsfield",
+   "description": "The Ultimate AI-Powered Camera Control For Creators",
+   "website": "https://higgsfield.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/higgsfield/",
+   "dateAdded": "2025-05-01",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "huggingchat",
+   "name": "HuggingChat",
+   "description": "Making the community's best AI chat models available to everyone",
+   "website": "https://huggingface.co/chat/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/huggingchat/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "humanoid",
+   "name": "Humanoid",
+   "description": "Where robots amplify human potential",
+   "website": "https://thehumanoid.ai/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/humanoid/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "humata",
+   "name": "Humata",
+   "description": "AI for your files",
+   "website": "https://humata.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/humata/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "humbot",
+   "name": "Humbot",
+   "description": "Humanize AI Text & Bypass AI Detection",
+   "website": "https://humbot.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/humbot/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "humva",
+   "name": "Humva",
+   "description": "Your Easiest Go-To Avatar Tool",
+   "website": "https://humva.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/humva/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "hunyuan-video",
+   "name": "Hunyuan Video",
+   "description": "New #1 AI Video Generator",
+   "website": "https://hunyuanvideoai.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/hunyuan-video/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ideogram",
+   "name": "Ideogram",
+   "description": "What will you create",
+   "website": "https://ideogram.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ideogram/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "imagefx",
+   "name": "ImageFX",
+   "description": "Transform your ideas from text to images",
+   "website": "https://labs.google/fx/tools/image-fx",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/imagefx/",
+   "dateAdded": "2025-02-19",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "immersity",
+   "name": "Immersity",
+   "description": "From Content to Immersive Experiences",
+   "website": "https://immersity.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/immersity/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "inception-labs",
+   "name": "Inception Labs",
+   "description": "Mercury, the first commercial-scale diffusion large language model",
+   "website": "https://chat.inceptionlabs.ai",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/inception-labs/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "jan",
+   "name": "Jan",
+   "description": "Chat with AI without privacy concerns",
+   "website": "https://jan.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/jan/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "jenni",
+   "name": "Jenni",
+   "description": "Meet Your Intelligent Research Assistant",
+   "website": "https://jenni.ai/",
+   "categories": [
+    "education"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/jenni/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "jina-deepsearch",
+   "name": "Jina DeepSearch",
+   "description": "Search, read and reason until best answer found",
+   "website": "https://search.jina.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/jina-deepsearch/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "jina-reader",
+   "name": "Jina Reader",
+   "description": "Convert a URL to LLM-friendly input, by simply adding r.jina.ai in front",
+   "website": "https://jina.ai/reader/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/jina-reader/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "julius",
+   "name": "Julius",
+   "description": "Analyze your data with computational AI",
+   "website": "https://julius.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/julius/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "kagi",
+   "name": "Kagi",
+   "description": "Liberate your search",
+   "website": "https://kagi.com/",
+   "categories": [
+    "search"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/kagi/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "kimi",
+   "name": "Kimi",
+   "description": "An intelligent assistant with a huge memory",
+   "website": "https://kimi.moonshot.cn/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/kimi/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "klingai",
+   "name": "KlingAI",
+   "description": "From vision to screen",
+   "website": "https://klingai.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/klingai/",
+   "dateAdded": "2025-04-14",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "kraftful",
+   "name": "Kraftful",
+   "description": "Get insights to build products people love",
+   "website": "https://kraftful.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/kraftful/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "krea",
+   "name": "Krea",
+   "description": "Krea makes generative AI intuitive",
+   "website": "https://www.krea.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/krea/",
+   "dateAdded": "2025-04-14",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "krutrim",
+   "name": "Krutrim",
+   "description": "Your AI, always at hand, wherever you are!",
+   "website": "https://chat.olakrutrim.com/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/krutrim/",
+   "dateAdded": "2025-02-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "landing",
+   "name": "Landing",
+   "description": "Launch landing pages in minutes with AI",
+   "website": "https://landing.so/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/landing/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "landingai",
+   "name": "LandingAI",
+   "description": "Transform Your Images and Videos into Visual Intelligence",
+   "website": "https://landing.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/landingai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "langchain",
+   "name": "LangChain",
+   "description": "Applications that can reason",
+   "website": "https://langchain.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/langchain/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "langflow",
+   "name": "Langflow",
+   "description": "Stop fighting your tools",
+   "website": "https://langflow.org/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/langflow/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "langua",
+   "name": "Langua",
+   "description": "The most advanced AI for language learning",
+   "website": "https://languatalk.com/langua",
+   "categories": [
+    "learning"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/langua/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "layla",
+   "name": "Layla",
+   "description": "Your personal AI travel agent",
+   "website": "https://layla.ai/",
+   "categories": [
+    "travel"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/layla/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "leonardo",
+   "name": "Leonardo",
+   "description": "Creativity, Unleashed",
+   "website": "https://leonardo.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/leonardo/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "librechat",
+   "name": "LibreChat",
+   "description": "Free, open-source AI chat platform that allows you to chat LLMs from multiple providers in a unified interface",
+   "website": "https://librechat.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/librechat/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "lightning-ai",
+   "name": "Lightning AI",
+   "description": "Turn ideas into AI products, Lightning fast",
+   "website": "https://lightning.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/lightning-ai/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "llamaindex",
+   "name": "LlamaIndex",
+   "description": "Build AI Knowledge Assistants over your enterprise data",
+   "website": "https://llamaindex.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/llamaindex/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "lm-studio",
+   "name": "LM Studio",
+   "description": "Discover, download, and run local LLMs",
+   "website": "https://lmstudio.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/lm-studio/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "lobechat",
+   "name": "LobeChat",
+   "description": "Built for you the Super Individual",
+   "website": "https://lobechat.com",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/lobechat/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "loom",
+   "name": "Loom",
+   "description": "One video is worth a thousand words",
+   "website": "https://loom.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/loom/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "lovable",
+   "name": "Lovable",
+   "description": "Idea to app in seconds",
+   "website": "https://lovable.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/lovable/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "lutra",
+   "name": "Lutra",
+   "description": "The first productivity agent to connect all your work apps",
+   "website": "https://lutra.ai/",
+   "categories": [
+    "automation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/lutra/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "macro",
+   "name": "Macro",
+   "description": "The AI Operating System",
+   "website": "https://macro.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/macro/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "magic-patterns",
+   "name": "Magic Patterns",
+   "description": "Design Faster. Think Bigger",
+   "website": "https://magicpatterns.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/magic-patterns/",
+   "dateAdded": "2025-02-04",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "make",
+   "name": "Make",
+   "description": "From tasks and workflows to apps and systems, build and automate anything in one powerful visual platform",
+   "website": "https://make.com/",
+   "categories": [
+    "automation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/make/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "manus",
+   "name": "Manus",
+   "description": "Leave it to Manus",
+   "website": "https://manus.im/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/manus/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "mega-hr",
+   "name": "Mega HR",
+   "description": "The era of AI-first hiring has arrived",
+   "website": "https://megahr.com/",
+   "categories": [
+    "career"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/mega-hr/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "mentee-robotics",
+   "name": "Mentee Robotics",
+   "description": "Personalized AI-based robot you can mentor",
+   "website": "https://menteebot.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/mentee-robotics/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "meta-ai",
+   "name": "Meta AI",
+   "description": "Generative AI from Meta",
+   "website": "https://meta.ai/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/meta-ai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "description": "Image generation",
+   "website": "https://midjourney.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/midjourney/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral",
+   "description": "Frontier AI in your hands",
+   "website": "https://chat.mistral.ai/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/mistral/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "molmo",
+   "name": "Molmo",
+   "description": "Multimodal Open Language Model built by Ai2",
+   "website": "https://molmo.allenai.org/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/molmo/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "monica",
+   "name": "Monica",
+   "description": "All-in-one AI assistant. Personalized, fast and free",
+   "website": "https://monica.im/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/monica/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "moveworks",
+   "name": "Moveworks",
+   "description": "One agentic AI Assistant to empower your entire workforce",
+   "website": "https://moveworks.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/moveworks/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "musicfx",
+   "name": "MusicFX",
+   "description": "Bring new musical ideas to life",
+   "website": "https://labs.google/fx/tools/music-fx",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/musicfx/",
+   "dateAdded": "2025-02-19",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "myreader",
+   "name": "Myreader",
+   "description": "Your AI-powered reading assistant",
+   "website": "https://myreader.ai/",
+   "categories": [
+    "learning"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/myreader/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "n8n",
+   "name": "n8n",
+   "description": "Secure, AI-native workflow automation",
+   "website": "https://n8n.io/",
+   "categories": [
+    "automation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/n8n/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "napkin",
+   "name": "Napkin",
+   "description": "Get visuals from your text",
+   "website": "https://napkin.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/napkin/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "neura-robotics",
+   "name": "NEURA Robotics",
+   "description": "A new era of human-machine collaboration",
+   "website": "https://neura-robotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/neura-robotics/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "nlx",
+   "name": "NLX",
+   "description": "Say hello to easy conversation",
+   "website": "https://nlx.ai/",
+   "categories": [
+    "automation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/nlx/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "notebooklm",
+   "name": "NotebookLM",
+   "description": "Think smarter, not harder",
+   "website": "https://notebooklm.google/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/notebooklm/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "numerous-ai",
+   "name": "Numerous.ai",
+   "description": "The Power of AI in Sheets and Excel",
+   "website": "https://numerous.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/numerous-ai/",
+   "dateAdded": "2025-05-01",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "nvidia-chatrtx",
+   "name": "NVIDIA ChatRTX",
+   "description": "Your Personalized AI Chatbot",
+   "website": "https://nvidia.com/en-us/ai-on-rtx/chatrtx/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/nvidia-chatrtx/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "oboe",
+   "name": "Oboe",
+   "description": "What do you want to learn about?",
+   "website": "https://oboe.com/",
+   "categories": [
+    "education"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/oboe/",
+   "dateAdded": "2025-12-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ollama",
+   "name": "Ollama",
+   "description": "Get up and running with large language models",
+   "website": "https://ollama.com/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ollama/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "olmo-2",
+   "name": "OLMo 2",
+   "description": "Meet OLMo, your open LLM",
+   "website": "https://playground.allenai.org/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/olmo-2/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "openevidence",
+   "name": "OpenEvidence",
+   "description": "The leading medical information platform",
+   "website": "https://openevidence.com/",
+   "categories": [
+    "learning"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/openevidence/",
+   "dateAdded": "2025-11-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "opusclip",
+   "name": "OpusClip",
+   "description": "1 long video, 10 viral clips. Create 10x faster",
+   "website": "https://opus.pro/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/opusclip/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "description": "AI-powered answer engine",
+   "website": "https://perplexity.ai/",
+   "categories": [
+    "search"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/perplexity/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "personal-ai",
+   "name": "Personal AI",
+   "description": "Create Your Own AI Personas",
+   "website": "https://personal.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/personal-ai/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "photoroom",
+   "name": "Photoroom",
+   "description": "Images that mean business",
+   "website": "https://photoroom.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/photoroom/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "physical-robotics",
+   "name": "Physical Robotics",
+   "description": "Upper body Physical Intelligent humanoid robot",
+   "website": "https://physicalrobotics.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/physical-robotics/",
+   "dateAdded": "2025-11-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pictory",
+   "name": "Pictory",
+   "description": "The easiest way to create professional videos",
+   "website": "https://pictory.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pictory/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pieces",
+   "name": "Pieces",
+   "description": "The first AI that remembers everything you work on",
+   "website": "https://pieces.app/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pieces/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pinch",
+   "name": "Pinch",
+   "description": "Real-Time AI Voice Translation for Video Calls",
+   "website": "https://startpinch.com",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pinch/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pitch",
+   "name": "Pitch",
+   "description": "Win more deals",
+   "website": "https://pitch.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pitch/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pixelcut",
+   "name": "Pixelcut",
+   "description": "Make your photos amazing using AI",
+   "website": "https://pixelcut.ai",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pixelcut/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "playai",
+   "name": "PlayAI",
+   "description": "Real-time voice intelligence",
+   "website": "https://play.ai/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/playai/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "playground",
+   "name": "Playground",
+   "description": "Design anything like a pro",
+   "website": "https://playground.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/playground/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "pollo-ai",
+   "name": "Pollo AI",
+   "description": "Ultimate, All-in-One AI Image & Video Generator",
+   "website": "https://pollo.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/pollo-ai/",
+   "dateAdded": "2025-02-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "polypane",
+   "name": "Polypane",
+   "description": "The browser for ambitious web devs",
+   "website": "https://polypane.app/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/polypane/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "powerdrill",
+   "name": "Powerdrill",
+   "description": "AI for serious data work, unlock 100x efficiency",
+   "website": "https://powerdrill.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/powerdrill/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "presentation-intelligence",
+   "name": "Presentation Intelligence",
+   "description": "Generate Decent Presentation in Seconds",
+   "website": "https://pi.inc/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/presentation-intelligence/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "presentations",
+   "name": "Presentations",
+   "description": "ChatGPT for Presentations",
+   "website": "https://presentations.ai/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/presentations/",
+   "dateAdded": "2025-02-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "prompthero",
+   "name": "PromptHero",
+   "description": "Search millions of AI art images by models like Stable Diffusion, Midjourney...",
+   "website": "https://prompthero.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/prompthero/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "qodo",
+   "name": "Qodo",
+   "description": "Generate confidence, not just code",
+   "website": "https://qodo.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/qodo/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "quadratic",
+   "name": "Quadratic",
+   "description": "AI Spreadsheet with Code and Connections",
+   "website": "https://quadratichq.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/quadratic/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "qwen",
+   "name": "Qwen",
+   "description": "Ask Qwen, Know More",
+   "website": "https://chat.qwenlm.ai/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/qwen/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ragie",
+   "name": "Ragie",
+   "description": "RAG-as-a-Service for developers. Fully managed, fully connected",
+   "website": "https://ragie.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ragie/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "readdy",
+   "name": "Readdy",
+   "description": "Easy Website, Unlimited Edits Live Today",
+   "website": "https://readdy.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/readdy/",
+   "dateAdded": "2025-04-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "reclaim",
+   "name": "Reclaim",
+   "description": "AI calendar for work & life",
+   "website": "https://reclaim.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/reclaim/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "recraft",
+   "name": "Recraft",
+   "description": "AI for Pro Designers",
+   "website": "https://recraft.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/recraft/",
+   "dateAdded": "2025-02-19",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "reka",
+   "name": "Reka",
+   "description": "Multimodal AI you can deploy anywhere",
+   "website": "https://space.reka.ai/",
+   "categories": [
+    "llm"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/reka/",
+   "dateAdded": "2025-03-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "relevance-ai",
+   "name": "Relevance AI",
+   "description": "Build teams of AI agents that deliver human-quality work",
+   "website": "https://relevanceai.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/relevance-ai/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "description": "Turn your ideas into apps with AI",
+   "website": "https://replit.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/replit/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "repomix",
+   "name": "Repomix",
+   "description": "Pack your codebase into AI-friendly formats",
+   "website": "https://repomix.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/repomix/",
+   "dateAdded": "2025-02-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "respeecher",
+   "name": "Respeecher",
+   "description": "AI voices that transform reality",
+   "website": "https://respeecher.com/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/respeecher/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "reve-ai",
+   "name": "Reve AI",
+   "description": "Free Online AI Image Generator",
+   "website": "https://reveai.art/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/reve-ai/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "reve-image",
+   "name": "Reve Image",
+   "description": "Bring any idea to life",
+   "website": "https://preview.reve.art/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/reve-image/",
+   "dateAdded": "2025-03-31",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "reworkd",
+   "name": "Reworkd",
+   "description": "End-to-end data extraction",
+   "website": "https://reworkd.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/reworkd/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "robin-ai",
+   "name": "Robin AI",
+   "description": "Legal AI for Contracts",
+   "website": "https://robinai.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/robin-ai/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "robotera",
+   "name": "ROBOTERA",
+   "description": "The Definer of Native General-Purpose Embodied Intelligence",
+   "website": "https://robotera.com/en/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/robotera/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "roo-code",
+   "name": "Roo Code",
+   "description": "The AI dev team that gets things done",
+   "website": "https://roocode.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/roo-code/",
+   "dateAdded": "2025-11-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "description": "A new frontier for fast, high-fidelity, controllable video generation",
+   "website": "https://runwayml.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/runway/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "rytr",
+   "name": "Rytr",
+   "description": "Rytr's AI generates original and compelling content that sounds like you, not a robot",
+   "website": "https://rytr.me/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/rytr/",
+   "dateAdded": "2025-02-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "same",
+   "name": "Same",
+   "description": "Copy any UI",
+   "website": "https://same.new/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/same/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "sanctuary",
+   "name": "Sanctuary",
+   "description": "Meet the Future of Work",
+   "website": "https://sanctuary.ai/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/sanctuary/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "scira",
+   "name": "Scira",
+   "description": "A minimalistic open source AI-powered search engine",
+   "website": "https://scira.app/",
+   "categories": [
+    "search"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/scira/",
+   "dateAdded": "2025-02-19",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "scispace",
+   "name": "SciSpace",
+   "description": "The Fastest Research Platform Ever",
+   "website": "https://typeset.io/",
+   "categories": [
+    "education"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/scispace/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "screenshot-to-code",
+   "name": "Screenshot to Code",
+   "description": "Convert any screenshot or design to clean code (with support for most frameworks)",
+   "website": "https://screenshottocode.com/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/screenshot-to-code/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "sesame",
+   "name": "Sesame",
+   "description": "Bringing the computer to life",
+   "website": "https://sesame.com/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/sesame/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "simplified",
+   "name": "Simplified",
+   "description": "Your Entire Marketing in One App",
+   "website": "https://simplified.com/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/simplified/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "skyreels",
+   "name": "SkyReels",
+   "description": "Visualize your story",
+   "website": "https://skyreels.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/skyreels/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "slidesai",
+   "name": "SlidesAI",
+   "description": "From Text to Slides in Seconds With AI Presentation Maker",
+   "website": "https://slidesai.io/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/slidesai/",
+   "dateAdded": "2025-02-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "slidev",
+   "name": "Slidev",
+   "description": "Presentation Slides for Developers",
+   "website": "https://sli.dev/",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/slidev/",
+   "dateAdded": "2025-05-01",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "sobrief",
+   "name": "SoBrief",
+   "description": "Read any book in 10 minutes",
+   "website": "https://sobrief.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/sobrief/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "solar",
+   "name": "Solar",
+   "description": "Get Sh*t Done with AI",
+   "website": "https://try.solar/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/solar/",
+   "dateAdded": "2025-06-26",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "sora",
+   "name": "Sora",
+   "description": "Bring your imagination to life with text, image, or video",
+   "website": "https://sora.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/sora/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "soundraw",
+   "name": "SOUNDRAW",
+   "description": "Music composition tool",
+   "website": "https://soundraw.io/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/soundraw/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "speechify",
+   "name": "Speechify",
+   "description": "Text to speech and AI voice generator",
+   "website": "https://speechify.com/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/speechify/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach",
+   "description": "Your AI Meeting Copilot",
+   "website": "https://spinach.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/spinach/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "spiritme",
+   "name": "SpiritMe",
+   "description": "The Future of Video Content is Here",
+   "website": "https://spiritme.tech/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/spiritme/",
+   "dateAdded": "2025-04-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "stable-audio",
+   "name": "Stable Audio",
+   "description": "Create music with AI",
+   "website": "https://stableaudio.com/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/stable-audio/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "studyx",
+   "name": "StudyX",
+   "description": "AI Homework Helper",
+   "website": "https://studyx.ai/",
+   "categories": [
+    "education"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/studyx/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "suno",
+   "name": "Suno",
+   "description": "Make a song about anything",
+   "website": "https://suno.com/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/suno/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "supernormal",
+   "name": "Supernormal",
+   "description": "Supernormal streamlines your meeting notes, prep, and insights",
+   "website": "https://supernormal.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/supernormal/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "description": "Turn text to video, in minutes",
+   "website": "https://synthesia.io/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/synthesia/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "tana",
+   "name": "Tana",
+   "description": "The world's most powerful notes",
+   "website": "https://tana.inc/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/tana/",
+   "dateAdded": "2025-01-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "teal",
+   "name": "Teal",
+   "description": "Better Resume. Faster Search. More Offers",
+   "website": "https://tealhq.com/",
+   "categories": [
+    "career"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/teal/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "tempo",
+   "name": "Tempo",
+   "description": "Build React Apps 10x Faster with AI",
+   "website": "https://tempo.new/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/tempo/",
+   "dateAdded": "2025-05-27",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "tensorpix",
+   "name": "TensorPix",
+   "description": "Online Video & Image Quality Enhancer",
+   "website": "https://tensorpix.ai/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/tensorpix/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "description": "Accelerating the world’s transition to sustainable energy",
+   "website": "https://tesla.com/en_eu/AI",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/tesla/",
+   "dateAdded": "2025-12-18",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "topaz-labs",
+   "name": "Topaz Labs",
+   "description": "Professional-grade photo and video editing powered by AI",
+   "website": "https://topazlabs.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/topaz-labs/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "townie",
+   "name": "Townie",
+   "description": "AI assistant here to help you create things on Val Town",
+   "website": "https://val.town/townie/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/townie/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "trae",
+   "name": "Trae",
+   "description": "Ship Faster with Trae",
+   "website": "https://trae.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/trae/",
+   "dateAdded": "2025-02-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "tyce",
+   "name": "Tyce",
+   "description": "The AI Agent for Smarter Documents",
+   "website": "https://tyce.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/tyce/",
+   "dateAdded": "2025-06-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "ubtech",
+   "name": "UBTECH",
+   "description": "A New Milestone for Industrial Domains",
+   "website": "https://ubtrobot.com/en/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/ubtech/",
+   "dateAdded": "2025-03-11",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "unitree",
+   "name": "Unitree",
+   "description": "A Robot Dog, Quadruped, Humanoid Robotics Company",
+   "website": "https://unitree.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/unitree/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "unsloth",
+   "name": "Unsloth",
+   "description": "Easily finetune & train LLMs",
+   "website": "https://unsloth.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/unsloth/",
+   "dateAdded": "2025-03-25",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "v0-by-vercel",
+   "name": "v0 by Vercel",
+   "description": "Elevate your AI frontend with Vercel",
+   "website": "https://v0.dev/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/v0-by-vercel/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "vanna",
+   "name": "Vanna",
+   "description": "The fastest way to get actionable insights from your database just by asking questions",
+   "website": "https://vanna.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/vanna/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "veo",
+   "name": "Veo",
+   "description": "Bring your video ideas to life",
+   "website": "https://deepmind.google/technologies/veo/veo-2/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/veo/",
+   "dateAdded": "2025-02-17",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "vidu",
+   "name": "Vidu",
+   "description": "What you imagine is what Vidu",
+   "website": "https://vidu.com/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/vidu/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "viggle",
+   "name": "Viggle",
+   "description": "Controllable video generation for content creators",
+   "website": "https://viggle.ai",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/viggle/",
+   "dateAdded": "2025-01-28",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "vitara",
+   "name": "Vitara",
+   "description": "Redefining The Future of AI-Driven Software Development",
+   "website": "https://vitara.ai/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/vitara/",
+   "dateAdded": "2025-06-30",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "wan",
+   "name": "Wan",
+   "description": "Unleash your creativity",
+   "website": "https://wan.video/",
+   "categories": [
+    "visuals"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/wan/",
+   "dateAdded": "2025-11-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "warp",
+   "name": "Warp",
+   "description": "The intelligent terminal",
+   "website": "https://warp.dev",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/warp/",
+   "dateAdded": "2025-03-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "webllm",
+   "name": "WebLLM",
+   "description": "High-Performance In-Browser LLM Inference Engine",
+   "website": "https://webllm.mlc.ai/",
+   "categories": [
+    "chatbot"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/webllm/",
+   "dateAdded": "2025-03-12",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "webwave",
+   "name": "WebWave",
+   "description": "Generate, customize, publish. Website in 3 minutes with WebWave AI",
+   "website": "https://webwave.me/",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/webwave/",
+   "dateAdded": "2025-04-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "whisk",
+   "name": "Whisk",
+   "description": "Prompt less, play more",
+   "website": "https://labs.google/fx/tools/whisk",
+   "categories": [
+    "ideation"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/whisk/",
+   "dateAdded": "2025-02-19",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "windsurf",
+   "name": "Windsurf",
+   "description": "Built to keep you in flow state",
+   "website": "https://codeium.com/windsurf",
+   "categories": [
+    "development"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/windsurf/",
+   "dateAdded": "2025-02-03",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "wispr-flow",
+   "name": "Wispr Flow",
+   "description": "Think it, speak it, send it",
+   "website": "https://wisprflow.ai/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/wispr-flow/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "x-humanoid",
+   "name": "X-Humanoid",
+   "description": "Innovate Technology · Serve Humanity · Change the World",
+   "website": "https://x-humanoid.com/",
+   "categories": [
+    "robotics"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/x-humanoid/",
+   "dateAdded": "2025-03-20",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "you",
+   "name": "You",
+   "description": "Enhance your productivity with AI",
+   "website": "https://you.com/",
+   "categories": [
+    "productivity"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/you/",
+   "dateAdded": "2025-02-02",
+   "lastVerified": null,
+   "pricingModel": null
+  },
+  {
+   "id": "yue",
+   "name": "YuE",
+   "description": "Open-Source AI Music Generator",
+   "website": "https://yueai.ai/",
+   "categories": [
+    "audio"
+   ],
+   "pageUrl": "https://ai-nexus.tech/tools/yue/",
+   "dateAdded": "2025-03-10",
+   "lastVerified": null,
+   "pricingModel": null
+  }
+ ]
+}

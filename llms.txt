@@ -1,0 +1,44 @@
+# AI Nexus
+
+> AI Nexus is a hand-maintained directory of 255 AI tools in 16 categories, with plain-English explainers on tokens, AGI and AI bias. Pricing and last-verified dates are not yet recorded for tools and are shown as unknown. AI Nexus does not rate or rank tools.
+
+## Main pages
+
+- [Home](https://ai-nexus.tech/): search-first introduction
+- [All tools](https://ai-nexus.tech/tools/): searchable list of every tool
+- [Categories](https://ai-nexus.tech/categories/): browse by category
+- [Learn about AI](https://ai-nexus.tech/learn/): explainers
+- [Methodology](https://ai-nexus.tech/methodology/): how data is compiled and what is unverified
+- [About AI Nexus](https://ai-nexus.tech/about/)
+- [Sitemap](https://ai-nexus.tech/sitemap/)
+
+## Categories
+
+- [Automation](https://ai-nexus.tech/categories/automation/): Tools designed to automate repetitive tasks, streamline workflows, and enhance productivity. (4 tools)
+- [Development](https://ai-nexus.tech/categories/development/): AI-powered tools for developers to build, debug, and optimise their applications. (58 tools)
+- [Visuals](https://ai-nexus.tech/categories/visuals/): Creative tools that generate high-quality images, videos, and designs with AI. (43 tools)
+- [Chatbot](https://ai-nexus.tech/categories/chatbot/): Conversational AI tools for communication, customer support, and automation. (21 tools)
+- [Ideation](https://ai-nexus.tech/categories/ideation/): Tools that help with brainstorming, generating ideas, and enhancing creativity. (20 tools)
+- [Productivity](https://ai-nexus.tech/categories/productivity/): AI tools that boost efficiency and simplify day-to-day tasks. (38 tools)
+- [Dictation](https://ai-nexus.tech/categories/dictation/): Voice-to-text tools and transcription services powered by AI. (1 tools)
+- [Search](https://ai-nexus.tech/categories/search/): Advanced AI-powered search engines and information retrieval tools. (3 tools)
+- [Learning](https://ai-nexus.tech/categories/learning/): Educational tools designed to enhance learning experiences and personalise education. (5 tools)
+- [Audio](https://ai-nexus.tech/categories/audio/): AI tools for audio processing, editing, and generation. (10 tools)
+- [Career](https://ai-nexus.tech/categories/career/): Tools to help with career development, job searching, and skill building. (3 tools)
+- [Scraper](https://ai-nexus.tech/categories/scraper/): AI-powered web scraping and data extraction tools. (2 tools)
+- [LLM](https://ai-nexus.tech/categories/llm/): Large Language Models (LLMs) for generating text and understanding natural language. (17 tools)
+- [Education](https://ai-nexus.tech/categories/education/): AI tools and platforms to transform the way we teach and learn, offering personalised and interactive educational experiences. (5 tools)
+- [Travel](https://ai-nexus.tech/categories/travel/): AI-powered tools for trip planning, itinerary creation, and discovering destinations effortlessly. (1 tools)
+- [Robotics](https://ai-nexus.tech/categories/robotics/): Advanced AI-driven tools and systems that enable automation, precision, and innovation in physical tasks and environments. (24 tools)
+
+## Learn
+
+- [Understanding tokens in LLMs](https://ai-nexus.tech/learn/tokens/): Tokens are the units of text that a large language model reads and writes. They set cost and context length.
+- [Understanding AGI](https://ai-nexus.tech/learn/agi/): Artificial general intelligence is the idea of AI that can learn and apply intelligence across many tasks at a human-like level.
+- [Understanding bias in AI](https://ai-nexus.tech/learn/bias/): AI bias is systematic error that leads to unfair outcomes. It often comes from training data, algorithms and wider inequalities.
+
+## Optional
+
+- [Full directory as Markdown](https://ai-nexus.tech/llms-full.txt): every tool with description and official website
+- [Tool data as JSON](https://ai-nexus.tech/data/public/tools.json): machine-readable directory
+- [XML sitemap](https://ai-nexus.tech/sitemap.xml)

@@ -1,0 +1,18 @@
+[
+ {"slug":"automation","name":"Automation","description":"Tools designed to automate repetitive tasks, streamline workflows, and enhance productivity.","related":["productivity","development","scraper"]},
+ {"slug":"development","name":"Development","description":"AI-powered tools for developers to build, debug, and optimise their applications.","related":["llm","automation","productivity"]},
+ {"slug":"visuals","name":"Visuals","description":"Creative tools that generate high-quality images, videos, and designs with AI.","related":["ideation","audio","productivity"]},
+ {"slug":"chatbot","name":"Chatbot","description":"Conversational AI tools for communication, customer support, and automation.","related":["llm","search","productivity"]},
+ {"slug":"ideation","name":"Ideation","description":"Tools that help with brainstorming, generating ideas, and enhancing creativity.","related":["visuals","productivity","chatbot"]},
+ {"slug":"productivity","name":"Productivity","description":"AI tools that boost efficiency and simplify day-to-day tasks.","related":["automation","dictation","ideation"]},
+ {"slug":"dictation","name":"Dictation","description":"Voice-to-text tools and transcription services powered by AI.","related":["audio","productivity"]},
+ {"slug":"search","name":"Search","description":"Advanced AI-powered search engines and information retrieval tools.","related":["chatbot","llm","scraper"]},
+ {"slug":"learning","name":"Learning","description":"Educational tools designed to enhance learning experiences and personalise education.","related":["education","career","chatbot"]},
+ {"slug":"audio","name":"Audio","description":"AI tools for audio processing, editing, and generation.","related":["dictation","visuals"]},
+ {"slug":"career","name":"Career","description":"Tools to help with career development, job searching, and skill building.","related":["learning","education","productivity"]},
+ {"slug":"scraper","name":"Scraper","description":"AI-powered web scraping and data extraction tools.","related":["automation","search","development"]},
+ {"slug":"llm","name":"LLM","description":"Large Language Models (LLMs) for generating text and understanding natural language.","related":["chatbot","development","search"]},
+ {"slug":"education","name":"Education","description":"AI tools and platforms to transform the way we teach and learn, offering personalised and interactive educational experiences.","related":["learning","career"]},
+ {"slug":"travel","name":"Travel","description":"AI-powered tools for trip planning, itinerary creation, and discovering destinations effortlessly.","related":["search","productivity"]},
+ {"slug":"robotics","name":"Robotics","description":"Advanced AI-driven tools and systems that enable automation, precision, and innovation in physical tasks and environments.","related":["automation","development"]}
+]

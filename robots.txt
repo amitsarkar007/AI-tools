@@ -1,6 +1,8 @@
-# Allow all crawlers (including Googlebot) to index the site
+# AI Nexus robots policy.
+# Behaviour is unchanged from the previous site: all crawlers are allowed. The owner has not yet decided
+# whether to block AI model-training crawlers; see README ("Crawler policy").
 User-agent: *
 Allow: /
 
-# Sitemap location (helps search engines discover all pages)
+Sitemap: https://ai-nexus.tech/sitemap.xml
 Sitemap: https://ai-nexus.tech/sitemap.txt
