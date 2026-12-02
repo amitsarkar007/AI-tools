@@ -60,8 +60,6 @@ def validate():
                     if v > today: errors.append(f"{t['id']}: {f} in the future")
         if t.get("lastVerified") and t.get("dateAdded") and t["lastVerified"] < t["dateAdded"]:
             errors.append(f"{t['id']}: lastVerified before dateAdded")
-        if t.get("pricingModel") not in (None, "free", "freemium", "paid", "open-source"):
-            errors.append(f"{t['id']}: bad pricingModel")
         if t.get("screenshot") and not os.path.exists("images/" + t["screenshot"]):
             errors.append(f"{t['id']}: screenshot missing images/{t['screenshot']}")
         for s in t.get("sources", []):
@@ -216,7 +214,7 @@ def page(path, title, desc, body, active="", extra_ld=(), og_image=None, page_id
     <a class="brand" href="/"><img src="/assets/img/logo-72.webp" width="36" height="36" alt="" aria-hidden="true"><span>AI Nexus</span></a>
     <nav class="nav" id="site-nav" aria-label="Main">{nav}</nav>
     <div class="header-tools">
-      <button class="btn" id="theme-toggle" type="button" aria-label="Theme: system. Select to change."><span aria-hidden="true">&#9680;</span><span class="theme-label">Auto</span></button>
+      <button class="btn" id="theme-toggle" type="button" aria-label="Auto theme, follows your device. Select to change."><span aria-hidden="true">&#9680;</span><span class="theme-label">Auto</span></button>
       <button class="btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
   </div>
@@ -249,17 +247,14 @@ def thumb(t, lazy=True, eager=False):
                 + ('loading="eager" fetchpriority="high"' if eager else 'loading="lazy" decoding="async"') + ">")
     return f'<span class="thumb-fallback" aria-hidden="true">{esc(t["name"][:1].upper())}</span>'
 
-def card(t, tag="li"):
+def card(t, tag="li", h="h3"):
     cat_tags = "".join(f'<a class="tag" href="/categories/{c}/">{esc(cat_by[c]["name"])}</a>' for c in t["categories"])
-    pricing = ""
-    if t.get("pricingModel"):
-        pricing = f'<span class="tag">{esc({"free":"Free","freemium":"Freemium","paid":"Paid","open-source":"Open source"}[t["pricingModel"]])}</span>'
     return (f'<{tag} class="card" data-id="{t["id"]}" data-name="{esc(t["name"])}" data-desc="{esc(t["description"])}" '
             f'data-cats="{"|".join(t["categories"])}" data-added="{t.get("dateAdded") or ""}" data-order="{t["order"]}">'
             f'<div class="card-thumb">{thumb(t)}</div><div class="card-body">'
-            f'<h3><a class="card-name" href="/tools/{t["slug"]}/">{esc(t["name"])}</a></h3>'
+            f'<{h}><a class="card-name" href="/tools/{t["slug"]}/">{esc(t["name"])}</a></{h}>'
             f'<p class="card-desc">{esc(t["description"])}</p>'
-            f'<div class="card-meta">{cat_tags}{pricing}</div>'
+            f'<div class="card-meta">{cat_tags}</div>'
             f'<div class="card-actions"><a class="link-ext" href="{esc(t["website"])}" rel="noopener noreferrer" target="_blank">Visit site<span class="visually-hidden">: {esc(t["name"])} official website (opens in a new tab)</span> &#8599;</a>'
             f'<button class="save-btn" type="button" data-id="{t["id"]}" data-name="{esc(t["name"])}" aria-pressed="false" aria-label="Save {esc(t["name"])}"><span aria-hidden="true">&#9734;</span><span class="save-text">Save</span></button></div>'
             f'</div></{tag}>')
@@ -333,7 +328,7 @@ def build_tools_index():
 {directory_controls()}
 <div class="status-line"><span id="result-count" class="js-only">{len(tools)} tools</span><span class="no-js-only">{len(tools)} tools, A to Z</span></div>
 <div id="empty-state" class="empty" hidden><h2>No tools match that search</h2><p>Try fewer words, a category name such as &ldquo;audio&rdquo;, or a different spelling.</p><button type="button" class="btn reset-filters">Reset search and filters</button></div>
-<ul class="grid" id="tool-grid">{"".join(card(t) for t in tools_az)}</ul>"""
+<ul class="grid" id="tool-grid">{"".join(card(t, h="h2") for t in tools_az)}</ul>"""
     page("/tools/", "All AI tools", f"Browse and search all {len(tools)} AI tools in the AI Nexus directory by name, description and category.", body, active="tools", page_id="tools",
          lastmod=latest_date, trail=[("Home", "/"), ("All tools", "/tools/")],
          extra_ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "All AI tools", "url": abs_url("/tools/"), "isPartOf": {"@id": SITE + "/#website"}, "inLanguage": "en-GB"}, item_list_ld("All AI tools", tools_az, "/tools/")])
@@ -359,7 +354,7 @@ def build_categories():
 {directory_controls(scope=c["slug"])}
 <div class="status-line"><span id="result-count" class="js-only">{c["count"]} tools</span></div>
 <div id="empty-state" class="empty" hidden><h2>No tools match that search</h2><button type="button" class="btn reset-filters">Reset search</button></div>
-<ul class="grid" id="tool-grid" data-scope="{c["slug"]}">{"".join(card(t) for t in c["tools"])}</ul>
+<ul class="grid" id="tool-grid" data-scope="{c["slug"]}">{"".join(card(t, h="h2") for t in c["tools"])}</ul>
 <section class="section"><h2>Related categories</h2><ul class="chips">{rel}</ul></section>{art_html}"""
         page(f"/categories/{c['slug']}/", f"{c['name']} AI tools", f"{c['description']} {c['count']} {'tool' if c['count']==1 else 'tools'} listed on AI Nexus.", body, active="categories", page_id="tools",
              lastmod=d or BUILD_DATE, trail=[("Home", "/"), ("Categories", "/categories/"), (c["name"], f"/categories/{c['slug']}/")],
@@ -377,7 +372,6 @@ def build_tool_pages():
         facts = [
             ("Categories", ", ".join(f'<a href="/categories/{c["slug"]}/">{esc(c["name"])}</a>' for c in cn)),
             ("Official website", f'<a href="{esc(t["website"])}" rel="noopener noreferrer" target="_blank">{esc(host)}<span class="visually-hidden"> (opens in a new tab)</span> &#8599;</a>'),
-            ("Pricing", esc({"free": "Free", "freemium": "Freemium", "paid": "Paid", "open-source": "Open source"}[t["pricingModel"]]) if t.get("pricingModel") else 'Unknown. AI Nexus has not recorded or verified pricing. Check the official website.'),
             ("Supported platforms", ", ".join(esc(p) for p in t["platforms"]) if t.get("platforms") else "Not recorded"),
             ("Added to AI Nexus", esc(t["dateAdded"]) + " (from the data file's history)" if t.get("dateAdded") else "Not recorded"),
             ("Last verified", esc(t["lastVerified"]) if t.get("lastVerified") else "Not yet verified"),
@@ -446,7 +440,6 @@ def build_info():
 <h2>How the directory works</h2>
 <ul><li>The directory currently lists {len(tools)} tools in {len(cats)} categories, held in one data file that is edited by hand.</li>
 <li>Tool counts, category pages and search results are calculated from that file. Nothing is counted manually.</li>
-<li>Pricing is not recorded, so every tool shows &ldquo;Unknown&rdquo; until it is verified against an official source.</li>
 <li>AI Nexus does not rate, rank or review tools, and it has no popularity data.</li>
 </ul>
 <p>Read the full <a href="/methodology/">methodology</a>, including what is and is not verified.</p>
@@ -462,8 +455,7 @@ def build_info():
 <div class="table-wrap"><table><caption>Fields in the tool data file</caption><thead><tr><th scope="col">Field</th><th scope="col">Status today</th></tr></thead><tbody>
 <tr><th scope="row">Name, short description, official website, category</th><td>Present for every tool. Taken from the existing AI Nexus directory. Not independently re-verified.</td></tr>
 <tr><th scope="row">Date added</th><td>Derived from the history of the data file. It is the date the tool first appeared in the file, not a launch date.</td></tr>
-<tr><th scope="row">Pricing model, pricing link</th><td>Not recorded. Shown as &ldquo;Unknown&rdquo;. Pricing is never inferred.</td></tr>
-<tr><th scope="row">Supported platforms, capabilities, tags</th><td>Not recorded. These fields are supported by the data format and will be shown only when verified.</td></tr>
+<tr><th scope="row">Supported platforms</th><td>Not recorded, so shown as &ldquo;Not recorded&rdquo;.</td></tr>
 <tr><th scope="row">Last verified date</th><td>Not recorded for any tool yet. Shown as &ldquo;Not yet verified&rdquo;.</td></tr>
 </tbody></table></div>
 <h2>Categories</h2><p>Each tool belongs to one or more of {len(cats)} categories. Categories were kept as they were in the original directory. Some overlap (for example Learning and Education) and may be merged later if that makes browsing easier.</p>
@@ -531,11 +523,11 @@ Sitemap: {SITE}/sitemap.txt
 """)
     # public dataset
     pub = [{"id": t["id"], "name": t["name"], "description": t["description"], "website": t["website"], "categories": t["categories"],
-            "pageUrl": abs_url(f"/tools/{t['slug']}/"), "dateAdded": t.get("dateAdded"), "lastVerified": t.get("lastVerified"), "pricingModel": t.get("pricingModel")} for t in tools_az]
+            "pageUrl": abs_url(f"/tools/{t['slug']}/"), "dateAdded": t.get("dateAdded"), "lastVerified": t.get("lastVerified")} for t in tools_az]
     write("data/public/tools.json", json.dumps({"name": "AI Nexus tool directory", "generated": BUILD_DATE, "count": len(pub),
-          "note": "dateAdded comes from data-file history. pricingModel and lastVerified are null where not verified. Descriptions are short summaries from the AI Nexus directory.", "tools": pub}, indent=1, ensure_ascii=False) + "\n")
+          "note": "dateAdded comes from data-file history. lastVerified is null where not verified. Descriptions are short summaries from the AI Nexus directory.", "tools": pub}, indent=1, ensure_ascii=False) + "\n")
     # llms.txt
-    L = [f"# AI Nexus", "", f"> AI Nexus is a hand-maintained directory of {len(tools)} AI tools in {len(cats)} categories, with plain-English explainers on tokens, AGI and AI bias. Pricing and last-verified dates are not yet recorded for tools and are shown as unknown. AI Nexus does not rate or rank tools.", "",
+    L = [f"# AI Nexus", "", f"> AI Nexus is a hand-maintained directory of {len(tools)} AI tools in {len(cats)} categories, with plain-English explainers on tokens, AGI and AI bias. Last-verified dates are not yet recorded. AI Nexus does not rate or rank tools.", "",
          "## Main pages", "", f"- [Home]({SITE}/): search-first introduction", f"- [All tools]({SITE}/tools/): searchable list of every tool",
          f"- [Categories]({SITE}/categories/): browse by category", f"- [Learn about AI]({SITE}/learn/): explainers",
          f"- [Methodology]({SITE}/methodology/): how data is compiled and what is unverified", f"- [About AI Nexus]({SITE}/about/)", f"- [Sitemap]({SITE}/sitemap/)", "",
@@ -544,14 +536,13 @@ Sitemap: {SITE}/sitemap.txt
     L += ["", "## Learn", ""] + [f"- [{a['title']}]({SITE}/learn/{a['slug']}/): {a['summary']}" for a in learn]
     L += ["", "## Optional", "", f"- [Full directory as Markdown]({SITE}/llms-full.txt): every tool with description and official website", f"- [Tool data as JSON]({SITE}/data/public/tools.json): machine-readable directory", f"- [XML sitemap]({SITE}/sitemap.xml)"]
     write("llms.txt", "\n".join(L) + "\n")
-    F = ["# AI Nexus: full directory", "", f"> {len(tools)} AI tools in {len(cats)} categories. Generated {BUILD_DATE} from the same data as the website. Descriptions are short summaries held in the AI Nexus directory and are not independently verified. Pricing, platforms and last-verified dates are not recorded (unknown). Date added is derived from data-file history.", ""]
+    F = ["# AI Nexus: full directory", "", f"> {len(tools)} AI tools in {len(cats)} categories. Generated {BUILD_DATE} from the same data as the website. Descriptions are short summaries held in the AI Nexus directory and are not independently verified. Platforms and last-verified dates are not recorded. Date added is derived from data-file history.", ""]
     for c in cats:
         F += [f"## {c['name']}", "", c["description"], "", f"Category page: {SITE}/categories/{c['slug']}/", ""]
         for t in c["tools"]:
             F += [f"### {t['name']}", "", t["description"], "", f"- Official website: {t['website']}", f"- AI Nexus page: {SITE}/tools/{t['slug']}/"]
             if len(t["categories"]) > 1: F.append("- Categories: " + ", ".join(cat_by[x]["name"] for x in t["categories"]))
             if t.get("dateAdded"): F.append(f"- Added to AI Nexus: {t['dateAdded']}")
-            F.append("- Pricing: unknown (not verified)" if not t.get("pricingModel") else f"- Pricing model: {t['pricingModel']}")
             F.append("")
     F += ["## Learn", ""]
     for a in learn:

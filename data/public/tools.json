@@ -2,7 +2,7 @@
  "name": "AI Nexus tool directory",
  "generated": "2026-12-02",
  "count": 255,
- "note": "dateAdded comes from data-file history. pricingModel and lastVerified are null where not verified. Descriptions are short summaries from the AI Nexus directory.",
+ "note": "dateAdded comes from data-file history. lastVerified is null where not verified. Descriptions are short summaries from the AI Nexus directory.",
  "tools": [
   {
    "id": "1x",
@@ -14,8 +14,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/1x/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "a0",
@@ -27,8 +26,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/a0/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "adobe-firefly",
@@ -40,8 +38,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/adobe-firefly/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "agibot",
@@ -53,8 +50,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/agibot/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "agility-robotics",
@@ -66,8 +62,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/agility-robotics/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ai-studios",
@@ -79,8 +74,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ai-studios/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "aiapply",
@@ -92,8 +86,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/aiapply/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "aider",
@@ -105,8 +98,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/aider/",
    "dateAdded": "2025-02-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "aiseo",
@@ -118,8 +110,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/aiseo/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "aiva",
@@ -131,8 +122,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/aiva/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "amazon-nova",
@@ -144,8 +134,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/amazon-nova/",
    "dateAdded": "2025-04-14",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "anakin",
@@ -157,8 +146,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/anakin/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "anycode",
@@ -170,8 +158,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/anycode/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "apptronik",
@@ -183,8 +170,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/apptronik/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "aqua-voice",
@@ -196,8 +182,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/aqua-voice/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "arcade",
@@ -209,8 +194,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/arcade/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "augment-code",
@@ -222,8 +206,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/augment-code/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "autogen",
@@ -235,8 +218,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/autogen/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "avid",
@@ -248,8 +230,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/avid/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "backflip-ai",
@@ -261,8 +242,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/backflip-ai/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "base44",
@@ -274,8 +254,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/base44/",
    "dateAdded": "2025-05-01",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "beautiful",
@@ -287,8 +266,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/beautiful/",
    "dateAdded": "2025-04-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "blackbox",
@@ -300,8 +278,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/blackbox/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "bolt",
@@ -313,8 +290,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/bolt/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "boston-dynamics",
@@ -326,8 +302,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/boston-dynamics/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "browse-ai",
@@ -339,8 +314,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/browse-ai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "browser-use",
@@ -352,8 +326,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/browser-use/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "builder",
@@ -365,8 +338,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/builder/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "buzzclip",
@@ -378,8 +350,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/buzzclip/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "caktus",
@@ -391,8 +362,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/caktus/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "canva",
@@ -404,8 +374,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/canva/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "captions",
@@ -417,8 +386,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/captions/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cartwheel-robotics",
@@ -430,8 +398,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cartwheel-robotics/",
    "dateAdded": "2025-05-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cerebras",
@@ -443,8 +410,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cerebras/",
    "dateAdded": "2025-01-29",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "character",
@@ -456,8 +422,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/character/",
    "dateAdded": "2025-02-04",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "chatbase",
@@ -469,8 +434,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/chatbase/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "chatbox",
@@ -482,8 +446,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/chatbox/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "chatgpt",
@@ -495,8 +458,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/chatgpt/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "chatpdf",
@@ -508,8 +470,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/chatpdf/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cici",
@@ -521,8 +482,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cici/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "claude",
@@ -534,8 +494,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/claude/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cline",
@@ -547,8 +506,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cline/",
    "dateAdded": "2025-04-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "clone-robotics",
@@ -560,8 +518,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/clone-robotics/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "codegen",
@@ -573,8 +530,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/codegen/",
    "dateAdded": "2025-05-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "codeguide",
@@ -586,8 +542,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/codeguide/",
    "dateAdded": "2025-03-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "coderabbit",
@@ -599,8 +554,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/coderabbit/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cohere",
@@ -612,8 +566,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cohere/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "comfyui",
@@ -625,8 +578,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/comfyui/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "concierge",
@@ -638,8 +590,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/concierge/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "continue",
@@ -651,8 +602,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/continue/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "copilot",
@@ -664,8 +614,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/copilot/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "courseau",
@@ -677,8 +626,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/courseau/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "create",
@@ -690,8 +638,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/create/",
    "dateAdded": "2025-05-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "creatify",
@@ -703,8 +650,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/creatify/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cursor",
@@ -716,8 +662,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cursor/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "cutout-pro",
@@ -729,8 +674,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/cutout-pro/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "decktopus",
@@ -742,8 +686,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/decktopus/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "deepl-translator",
@@ -755,8 +698,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/deepl-translator/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "deepseek",
@@ -768,8 +710,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/deepseek/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "descript",
@@ -781,8 +722,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/descript/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "dewatermark",
@@ -794,8 +734,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/dewatermark/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "dreamstudio",
@@ -807,8 +746,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/dreamstudio/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "duck",
@@ -820,8 +758,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/duck/",
    "dateAdded": "2025-03-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "durable",
@@ -833,8 +770,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/durable/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "dynbox",
@@ -846,8 +782,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/dynbox/",
    "dateAdded": "2025-06-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "easysite",
@@ -859,8 +794,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/easysite/",
    "dateAdded": "2025-06-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "elevenlabs",
@@ -872,8 +806,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/elevenlabs/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "engineai",
@@ -885,8 +818,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/engineai/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "engineered-arts",
@@ -898,8 +830,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/engineered-arts/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ernie-bot",
@@ -911,8 +842,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ernie-bot/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "fathom",
@@ -924,8 +854,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/fathom/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "figma-ai",
@@ -937,8 +866,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/figma-ai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "figure",
@@ -950,8 +878,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/figure/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "firebase-studio",
@@ -963,8 +890,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/firebase-studio/",
    "dateAdded": "2025-04-14",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "fireflies",
@@ -976,8 +902,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/fireflies/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "flair",
@@ -989,8 +914,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/flair/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "flora",
@@ -1002,8 +926,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/flora/",
    "dateAdded": "2025-05-01",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "flowiseai",
@@ -1015,8 +938,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/flowiseai/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "focal",
@@ -1028,8 +950,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/focal/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "foundation",
@@ -1041,8 +962,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/foundation/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "fourier-robotics",
@@ -1054,8 +974,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/fourier-robotics/",
    "dateAdded": "2025-08-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "framer",
@@ -1067,8 +986,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/framer/",
    "dateAdded": "2025-02-04",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "freepik",
@@ -1080,8 +998,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/freepik/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "fynix",
@@ -1093,8 +1010,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/fynix/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "fyxer",
@@ -1106,8 +1022,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/fyxer/",
    "dateAdded": "2025-11-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "gamma",
@@ -1119,8 +1034,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/gamma/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "gemini",
@@ -1132,8 +1046,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/gemini/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "gobble-bot",
@@ -1145,8 +1058,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/gobble-bot/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "google-ai-studio",
@@ -1158,8 +1070,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/google-ai-studio/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "goose",
@@ -1171,8 +1082,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/goose/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "gpt4all",
@@ -1184,8 +1094,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/gpt4all/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "grammarly",
@@ -1197,8 +1106,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/grammarly/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "granola",
@@ -1210,8 +1118,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/granola/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "graphite",
@@ -1223,8 +1130,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/graphite/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "gravitywrite",
@@ -1236,8 +1142,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/gravitywrite/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "greta",
@@ -1249,8 +1154,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/greta/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "grok",
@@ -1262,8 +1166,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/grok/",
    "dateAdded": "2025-02-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "guardrails",
@@ -1275,8 +1178,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/guardrails/",
    "dateAdded": "2025-03-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "guidde",
@@ -1288,8 +1190,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/guidde/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "hanson-robotics",
@@ -1301,8 +1202,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/hanson-robotics/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "headshot-generator-ai",
@@ -1314,8 +1214,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/headshot-generator-ai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "heroui",
@@ -1327,8 +1226,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/heroui/",
    "dateAdded": "2025-06-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "hexagon",
@@ -1340,8 +1238,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/hexagon/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "heyboss",
@@ -1353,8 +1250,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/heyboss/",
    "dateAdded": "2025-04-14",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "heygen",
@@ -1366,8 +1262,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/heygen/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "higgsfield",
@@ -1379,8 +1274,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/higgsfield/",
    "dateAdded": "2025-05-01",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "huggingchat",
@@ -1392,8 +1286,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/huggingchat/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "humanoid",
@@ -1405,8 +1298,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/humanoid/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "humata",
@@ -1418,8 +1310,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/humata/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "humbot",
@@ -1431,8 +1322,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/humbot/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "humva",
@@ -1444,8 +1334,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/humva/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "hunyuan-video",
@@ -1457,8 +1346,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/hunyuan-video/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ideogram",
@@ -1470,8 +1358,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ideogram/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "imagefx",
@@ -1483,8 +1370,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/imagefx/",
    "dateAdded": "2025-02-19",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "immersity",
@@ -1496,8 +1382,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/immersity/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "inception-labs",
@@ -1509,8 +1394,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/inception-labs/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "jan",
@@ -1522,8 +1406,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/jan/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "jenni",
@@ -1535,8 +1418,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/jenni/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "jina-deepsearch",
@@ -1548,8 +1430,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/jina-deepsearch/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "jina-reader",
@@ -1561,8 +1442,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/jina-reader/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "julius",
@@ -1574,8 +1454,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/julius/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "kagi",
@@ -1587,8 +1466,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/kagi/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "kimi",
@@ -1600,8 +1478,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/kimi/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "klingai",
@@ -1613,8 +1490,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/klingai/",
    "dateAdded": "2025-04-14",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "kraftful",
@@ -1626,8 +1502,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/kraftful/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "krea",
@@ -1639,8 +1514,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/krea/",
    "dateAdded": "2025-04-14",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "krutrim",
@@ -1652,8 +1526,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/krutrim/",
    "dateAdded": "2025-02-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "landing",
@@ -1665,8 +1538,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/landing/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "landingai",
@@ -1678,8 +1550,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/landingai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "langchain",
@@ -1691,8 +1562,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/langchain/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "langflow",
@@ -1704,8 +1574,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/langflow/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "langua",
@@ -1717,8 +1586,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/langua/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "layla",
@@ -1730,8 +1598,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/layla/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "leonardo",
@@ -1743,8 +1610,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/leonardo/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "librechat",
@@ -1756,8 +1622,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/librechat/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "lightning-ai",
@@ -1769,8 +1634,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/lightning-ai/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "llamaindex",
@@ -1782,8 +1646,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/llamaindex/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "lm-studio",
@@ -1795,8 +1658,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/lm-studio/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "lobechat",
@@ -1808,8 +1670,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/lobechat/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "loom",
@@ -1821,8 +1682,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/loom/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "lovable",
@@ -1834,8 +1694,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/lovable/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "lutra",
@@ -1847,8 +1706,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/lutra/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "macro",
@@ -1860,8 +1718,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/macro/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "magic-patterns",
@@ -1873,8 +1730,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/magic-patterns/",
    "dateAdded": "2025-02-04",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "make",
@@ -1886,8 +1742,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/make/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "manus",
@@ -1899,8 +1754,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/manus/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "mega-hr",
@@ -1912,8 +1766,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/mega-hr/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "mentee-robotics",
@@ -1925,8 +1778,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/mentee-robotics/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "meta-ai",
@@ -1938,8 +1790,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/meta-ai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "midjourney",
@@ -1951,8 +1802,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/midjourney/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "mistral",
@@ -1964,8 +1814,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/mistral/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "molmo",
@@ -1977,8 +1826,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/molmo/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "monica",
@@ -1990,8 +1838,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/monica/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "moveworks",
@@ -2003,8 +1850,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/moveworks/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "musicfx",
@@ -2016,8 +1862,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/musicfx/",
    "dateAdded": "2025-02-19",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "myreader",
@@ -2029,8 +1874,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/myreader/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "n8n",
@@ -2042,8 +1886,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/n8n/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "napkin",
@@ -2055,8 +1898,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/napkin/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "neura-robotics",
@@ -2068,8 +1910,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/neura-robotics/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "nlx",
@@ -2081,8 +1922,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/nlx/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "notebooklm",
@@ -2094,8 +1934,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/notebooklm/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "numerous-ai",
@@ -2107,8 +1946,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/numerous-ai/",
    "dateAdded": "2025-05-01",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "nvidia-chatrtx",
@@ -2120,8 +1958,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/nvidia-chatrtx/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "oboe",
@@ -2133,8 +1970,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/oboe/",
    "dateAdded": "2025-12-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ollama",
@@ -2146,8 +1982,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ollama/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "olmo-2",
@@ -2159,8 +1994,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/olmo-2/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "openevidence",
@@ -2172,8 +2006,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/openevidence/",
    "dateAdded": "2025-11-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "opusclip",
@@ -2185,8 +2018,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/opusclip/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "perplexity",
@@ -2198,8 +2030,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/perplexity/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "personal-ai",
@@ -2211,8 +2042,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/personal-ai/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "photoroom",
@@ -2224,8 +2054,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/photoroom/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "physical-robotics",
@@ -2237,8 +2066,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/physical-robotics/",
    "dateAdded": "2025-11-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pictory",
@@ -2250,8 +2078,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pictory/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pieces",
@@ -2263,8 +2090,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pieces/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pinch",
@@ -2276,8 +2102,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pinch/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pitch",
@@ -2289,8 +2114,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pitch/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pixelcut",
@@ -2302,8 +2126,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pixelcut/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "playai",
@@ -2315,8 +2138,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/playai/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "playground",
@@ -2328,8 +2150,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/playground/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "pollo-ai",
@@ -2341,8 +2162,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/pollo-ai/",
    "dateAdded": "2025-02-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "polypane",
@@ -2354,8 +2174,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/polypane/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "powerdrill",
@@ -2367,8 +2186,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/powerdrill/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "presentation-intelligence",
@@ -2380,8 +2198,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/presentation-intelligence/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "presentations",
@@ -2393,8 +2210,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/presentations/",
    "dateAdded": "2025-02-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "prompthero",
@@ -2406,8 +2222,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/prompthero/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "qodo",
@@ -2419,8 +2234,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/qodo/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "quadratic",
@@ -2432,8 +2246,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/quadratic/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "qwen",
@@ -2445,8 +2258,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/qwen/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ragie",
@@ -2458,8 +2270,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ragie/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "readdy",
@@ -2471,8 +2282,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/readdy/",
    "dateAdded": "2025-04-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "reclaim",
@@ -2484,8 +2294,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/reclaim/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "recraft",
@@ -2497,8 +2306,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/recraft/",
    "dateAdded": "2025-02-19",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "reka",
@@ -2510,8 +2318,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/reka/",
    "dateAdded": "2025-03-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "relevance-ai",
@@ -2523,8 +2330,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/relevance-ai/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "replit",
@@ -2536,8 +2342,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/replit/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "repomix",
@@ -2549,8 +2354,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/repomix/",
    "dateAdded": "2025-02-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "respeecher",
@@ -2562,8 +2366,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/respeecher/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "reve-ai",
@@ -2575,8 +2378,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/reve-ai/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "reve-image",
@@ -2588,8 +2390,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/reve-image/",
    "dateAdded": "2025-03-31",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "reworkd",
@@ -2601,8 +2402,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/reworkd/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "robin-ai",
@@ -2614,8 +2414,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/robin-ai/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "robotera",
@@ -2627,8 +2426,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/robotera/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "roo-code",
@@ -2640,8 +2438,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/roo-code/",
    "dateAdded": "2025-11-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "runway",
@@ -2653,8 +2450,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/runway/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "rytr",
@@ -2666,8 +2462,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/rytr/",
    "dateAdded": "2025-02-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "same",
@@ -2679,8 +2474,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/same/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "sanctuary",
@@ -2692,8 +2486,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/sanctuary/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "scira",
@@ -2705,8 +2498,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/scira/",
    "dateAdded": "2025-02-19",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "scispace",
@@ -2718,8 +2510,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/scispace/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "screenshot-to-code",
@@ -2731,8 +2522,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/screenshot-to-code/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "sesame",
@@ -2744,8 +2534,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/sesame/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "simplified",
@@ -2757,8 +2546,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/simplified/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "skyreels",
@@ -2770,8 +2558,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/skyreels/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "slidesai",
@@ -2783,8 +2570,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/slidesai/",
    "dateAdded": "2025-02-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "slidev",
@@ -2796,8 +2582,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/slidev/",
    "dateAdded": "2025-05-01",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "sobrief",
@@ -2809,8 +2594,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/sobrief/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "solar",
@@ -2822,8 +2606,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/solar/",
    "dateAdded": "2025-06-26",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "sora",
@@ -2835,8 +2618,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/sora/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "soundraw",
@@ -2848,8 +2630,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/soundraw/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "speechify",
@@ -2861,8 +2642,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/speechify/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "spinach",
@@ -2874,8 +2654,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/spinach/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "spiritme",
@@ -2887,8 +2666,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/spiritme/",
    "dateAdded": "2025-04-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "stable-audio",
@@ -2900,8 +2678,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/stable-audio/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "studyx",
@@ -2913,8 +2690,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/studyx/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "suno",
@@ -2926,8 +2702,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/suno/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "supernormal",
@@ -2939,8 +2714,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/supernormal/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "synthesia",
@@ -2952,8 +2726,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/synthesia/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "tana",
@@ -2965,8 +2738,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/tana/",
    "dateAdded": "2025-01-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "teal",
@@ -2978,8 +2750,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/teal/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "tempo",
@@ -2991,8 +2762,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/tempo/",
    "dateAdded": "2025-05-27",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "tensorpix",
@@ -3004,8 +2774,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/tensorpix/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "tesla",
@@ -3017,8 +2786,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/tesla/",
    "dateAdded": "2025-12-18",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "topaz-labs",
@@ -3030,8 +2798,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/topaz-labs/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "townie",
@@ -3043,8 +2810,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/townie/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "trae",
@@ -3056,8 +2822,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/trae/",
    "dateAdded": "2025-02-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "tyce",
@@ -3069,8 +2834,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/tyce/",
    "dateAdded": "2025-06-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "ubtech",
@@ -3082,8 +2846,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/ubtech/",
    "dateAdded": "2025-03-11",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "unitree",
@@ -3095,8 +2858,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/unitree/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "unsloth",
@@ -3108,8 +2870,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/unsloth/",
    "dateAdded": "2025-03-25",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "v0-by-vercel",
@@ -3121,8 +2882,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/v0-by-vercel/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "vanna",
@@ -3134,8 +2894,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/vanna/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "veo",
@@ -3147,8 +2906,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/veo/",
    "dateAdded": "2025-02-17",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "vidu",
@@ -3160,8 +2918,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/vidu/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "viggle",
@@ -3173,8 +2930,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/viggle/",
    "dateAdded": "2025-01-28",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "vitara",
@@ -3186,8 +2942,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/vitara/",
    "dateAdded": "2025-06-30",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "wan",
@@ -3199,8 +2954,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/wan/",
    "dateAdded": "2025-11-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "warp",
@@ -3212,8 +2966,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/warp/",
    "dateAdded": "2025-03-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "webllm",
@@ -3225,8 +2978,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/webllm/",
    "dateAdded": "2025-03-12",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "webwave",
@@ -3238,8 +2990,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/webwave/",
    "dateAdded": "2025-04-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "whisk",
@@ -3251,8 +3002,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/whisk/",
    "dateAdded": "2025-02-19",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "windsurf",
@@ -3264,8 +3014,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/windsurf/",
    "dateAdded": "2025-02-03",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "wispr-flow",
@@ -3277,8 +3026,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/wispr-flow/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "x-humanoid",
@@ -3290,8 +3038,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/x-humanoid/",
    "dateAdded": "2025-03-20",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "you",
@@ -3303,8 +3050,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/you/",
    "dateAdded": "2025-02-02",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   },
   {
    "id": "yue",
@@ -3316,8 +3062,7 @@
    ],
    "pageUrl": "https://ai-nexus.tech/tools/yue/",
    "dateAdded": "2025-03-10",
-   "lastVerified": null,
-   "pricingModel": null
+   "lastVerified": null
   }
  ]
 }

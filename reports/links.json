@@ -1,0 +1,1766 @@
+{
+ "checked": "2026-12-02T00:14:44.243Z",
+ "summary": {
+  "blocked-or-rate-limited (not evidence the site is gone)": 20,
+  "ok": 225,
+  "network-error (temporary or blocked; retry later)": 9,
+  "server-error (temporary?)": 1
+ },
+ "results": [
+  {
+   "id": "1x",
+   "url": "https://1x.tech/",
+   "status": 200,
+   "final": "https://www.1x.tech/",
+   "result": "ok"
+  },
+  {
+   "id": "a0",
+   "url": "https://a0.dev/",
+   "status": 200,
+   "final": "https://a0.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "adobe-firefly",
+   "url": "https://firefly.adobe.com/",
+   "status": 200,
+   "final": "https://firefly.adobe.com/",
+   "result": "ok"
+  },
+  {
+   "id": "agibot",
+   "url": "https://agibot.com/",
+   "status": 200,
+   "final": "https://agibot.com/",
+   "result": "ok"
+  },
+  {
+   "id": "agility-robotics",
+   "url": "https://agilityrobotics.com/",
+   "status": 200,
+   "final": "https://www.agilityrobotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "ai-studios",
+   "url": "https://aistudios.com/",
+   "status": 200,
+   "final": "https://www.aistudios.com/",
+   "result": "ok"
+  },
+  {
+   "id": "aiapply",
+   "url": "https://aiapply.co/",
+   "status": 200,
+   "final": "https://aiapply.co/",
+   "result": "ok"
+  },
+  {
+   "id": "aider",
+   "url": "https://aider.chat/",
+   "status": 200,
+   "final": "https://aider.chat/",
+   "result": "ok"
+  },
+  {
+   "id": "aiseo",
+   "url": "https://aiseo.ai/",
+   "status": 200,
+   "final": "https://aiseo.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "aiva",
+   "url": "https://aiva.ai/",
+   "status": 200,
+   "final": "https://www.aiva.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "amazon-nova",
+   "url": "https://nova.amazon.com/",
+   "status": 200,
+   "final": "https://nova.amazon.com/",
+   "result": "ok"
+  },
+  {
+   "id": "anakin",
+   "url": "https://anakin.ai/",
+   "status": 200,
+   "final": "https://anakin.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "anycode",
+   "url": "https://anycode.ai/",
+   "status": 200,
+   "final": "https://www.anycode.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "apptronik",
+   "url": "https://apptronik.com/",
+   "status": 200,
+   "final": "https://apptronik.com/",
+   "result": "ok"
+  },
+  {
+   "id": "aqua-voice",
+   "url": "https://withaqua.com/",
+   "status": 200,
+   "final": "https://aquavoice.com/",
+   "result": "ok"
+  },
+  {
+   "id": "arcade",
+   "url": "https://arcade.ai/",
+   "status": 200,
+   "final": "https://www.arcade.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "augment-code",
+   "url": "https://augmentcode.com/",
+   "status": 200,
+   "final": "https://www.augmentcode.com/",
+   "result": "ok"
+  },
+  {
+   "id": "autogen",
+   "url": "https://microsoft.github.io/autogen/stable/",
+   "status": 200,
+   "final": "https://microsoft.github.io/autogen/stable/",
+   "result": "ok"
+  },
+  {
+   "id": "avid",
+   "url": "https://getavid.dev/",
+   "status": 200,
+   "final": "https://www.getavid.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "backflip-ai",
+   "url": "https://backflip.ai/",
+   "status": 200,
+   "final": "https://www.backflip.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "base44",
+   "url": "https://base44.com/",
+   "status": 200,
+   "final": "https://base44.com/",
+   "result": "ok"
+  },
+  {
+   "id": "beautiful",
+   "url": "https://beautiful.ai/",
+   "status": 200,
+   "final": "https://www.beautiful.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "blackbox",
+   "url": "https://blackbox.ai/",
+   "status": 200,
+   "final": "https://www.blackbox.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "bolt",
+   "url": "https://bolt.new/",
+   "status": 200,
+   "final": "https://bolt.new/",
+   "result": "ok"
+  },
+  {
+   "id": "boston-dynamics",
+   "url": "https://bostondynamics.com/",
+   "status": 200,
+   "final": "https://bostondynamics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "browse-ai",
+   "url": "https://browse.ai/",
+   "status": 200,
+   "final": "https://www.browse.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "browser-use",
+   "url": "https://browser-use.com/",
+   "status": 200,
+   "final": "https://browser-use.com/",
+   "result": "ok"
+  },
+  {
+   "id": "builder",
+   "url": "https://builder.io/",
+   "status": 200,
+   "final": "https://www.builder.io/",
+   "result": "ok"
+  },
+  {
+   "id": "buzzclip",
+   "url": "https://buzzclip.io/",
+   "status": 200,
+   "final": "https://www.buzzclip.io/",
+   "result": "ok"
+  },
+  {
+   "id": "caktus",
+   "url": "https://caktus.ai/",
+   "status": 200,
+   "final": "https://caktus.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "canva",
+   "url": "https://canva.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "captions",
+   "url": "https://captions.ai/",
+   "status": 200,
+   "final": "https://captions.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "cartwheel-robotics",
+   "url": "https://cartwheelrobotics.com/",
+   "status": 200,
+   "final": "https://cartwheelrobotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "cerebras",
+   "url": "https://inference.cerebras.ai/",
+   "status": 200,
+   "final": "https://chat.cerebras.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "character",
+   "url": "https://character.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "chatbase",
+   "url": "https://chatbase.co/",
+   "status": 200,
+   "final": "https://www.chatbase.co/",
+   "result": "ok"
+  },
+  {
+   "id": "chatbox",
+   "url": "https://web.chatboxai.app/",
+   "status": 200,
+   "final": "https://web.chatboxai.app/",
+   "result": "ok"
+  },
+  {
+   "id": "chatgpt",
+   "url": "https://chatgpt.com/",
+   "status": 200,
+   "final": "https://chatgpt.com/",
+   "result": "ok"
+  },
+  {
+   "id": "chatpdf",
+   "url": "https://chatpdf.com/",
+   "status": 200,
+   "final": "https://www.chatpdf.com/",
+   "result": "ok"
+  },
+  {
+   "id": "cici",
+   "url": "https://ciciai.com/",
+   "status": 200,
+   "final": "https://www.dola.com/chat/",
+   "result": "ok"
+  },
+  {
+   "id": "claude",
+   "url": "https://claude.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "cline",
+   "url": "https://cline.bot/",
+   "status": 200,
+   "final": "https://cline.bot/",
+   "result": "ok"
+  },
+  {
+   "id": "clone-robotics",
+   "url": "https://clonerobotics.com/",
+   "status": 200,
+   "final": "https://clonerobotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "codegen",
+   "url": "https://codegen.com/",
+   "status": 200,
+   "final": "https://codegen.com/",
+   "result": "ok"
+  },
+  {
+   "id": "codeguide",
+   "url": "https://codeguide.dev/",
+   "status": 200,
+   "final": "https://www.codeguide.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "coderabbit",
+   "url": "https://coderabbit.ai/",
+   "status": 200,
+   "final": "https://www.coderabbit.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "cohere",
+   "url": "https://coral.cohere.com/",
+   "status": 200,
+   "final": "https://dashboard.cohere.com/welcome/login",
+   "result": "ok"
+  },
+  {
+   "id": "comfyui",
+   "url": "https://comfy.org/",
+   "status": 200,
+   "final": "https://comfy.org/",
+   "result": "ok"
+  },
+  {
+   "id": "concierge",
+   "url": "https://askconcierge.ai/",
+   "status": 200,
+   "final": "https://concierge.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "continue",
+   "url": "https://continue.dev/",
+   "status": 200,
+   "final": "https://continue.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "copilot",
+   "url": "https://copilot.microsoft.com/",
+   "status": 200,
+   "final": "https://copilot.com/",
+   "result": "ok"
+  },
+  {
+   "id": "courseau",
+   "url": "https://courseau.co/",
+   "status": 200,
+   "final": "https://createupon.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "create",
+   "url": "https://create.xyz/",
+   "status": 200,
+   "final": "https://www.create.xyz/",
+   "result": "ok"
+  },
+  {
+   "id": "creatify",
+   "url": "https://creatify.ai/",
+   "status": 200,
+   "final": "https://creatify.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "cursor",
+   "url": "https://cursor.com/",
+   "status": 200,
+   "final": "https://cursor.com/",
+   "result": "ok"
+  },
+  {
+   "id": "cutout-pro",
+   "url": "https://cutout.pro/",
+   "status": 200,
+   "final": "https://www.cutout.pro/",
+   "result": "ok"
+  },
+  {
+   "id": "decktopus",
+   "url": "https://decktopus.com/",
+   "status": 200,
+   "final": "https://www.decktopus.com/",
+   "result": "ok"
+  },
+  {
+   "id": "deepl-translator",
+   "url": "https://deepl.com/en/translator",
+   "status": 200,
+   "final": "https://www.deepl.com/en/translator",
+   "result": "ok"
+  },
+  {
+   "id": "deepseek",
+   "url": "https://chat.deepseek.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "descript",
+   "url": "https://descript.com/",
+   "status": 200,
+   "final": "https://www.descript.com/",
+   "result": "ok"
+  },
+  {
+   "id": "dewatermark",
+   "url": "https://dewatermark.ai/",
+   "status": 200,
+   "final": "https://dewatermark.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "dreamstudio",
+   "url": "https://dreamstudio.ai/",
+   "status": 200,
+   "final": "https://brandstudio.com/",
+   "result": "ok"
+  },
+  {
+   "id": "duck",
+   "url": "https://duck.ai/",
+   "status": 200,
+   "final": "https://duck.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "durable",
+   "url": "https://durable.co/",
+   "status": 200,
+   "final": "https://durable.com/",
+   "result": "ok"
+  },
+  {
+   "id": "dynbox",
+   "url": "https://dynbox.app/",
+   "status": 200,
+   "final": "https://dynbox.app/",
+   "result": "ok"
+  },
+  {
+   "id": "easysite",
+   "url": "https://easysite.ai/",
+   "status": 200,
+   "final": "https://ezsite.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "elevenlabs",
+   "url": "https://elevenlabs.io/",
+   "status": 200,
+   "final": "https://elevenlabs.io/",
+   "result": "ok"
+  },
+  {
+   "id": "engineai",
+   "url": "https://engineai.com.cn/",
+   "status": 200,
+   "final": "https://www.engineai.com.cn/",
+   "result": "ok"
+  },
+  {
+   "id": "engineered-arts",
+   "url": "https://engineeredarts.com/",
+   "status": 200,
+   "final": "https://engineeredarts.com/",
+   "result": "ok"
+  },
+  {
+   "id": "ernie-bot",
+   "url": "https://yiyan.baidu.com/",
+   "status": 200,
+   "final": "https://wenxin.baidu.com/?enter_type=yiyan_site",
+   "result": "ok"
+  },
+  {
+   "id": "fathom",
+   "url": "https://fathom.video/",
+   "status": 200,
+   "final": "https://www.fathom.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "figma-ai",
+   "url": "https://figma.com/ai/",
+   "status": 200,
+   "final": "https://www.figma.com/ai/",
+   "result": "ok"
+  },
+  {
+   "id": "figure",
+   "url": "https://figure.ai/",
+   "status": 200,
+   "final": "https://www.figure.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "firebase-studio",
+   "url": "https://firebase.studio/",
+   "status": 200,
+   "final": "https://firebase.studio/",
+   "result": "ok"
+  },
+  {
+   "id": "fireflies",
+   "url": "https://fireflies.ai/",
+   "status": 200,
+   "final": "https://fireflies.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "flair",
+   "url": "https://flair.ai/",
+   "status": 200,
+   "final": "https://flair.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "flora",
+   "url": "https://florafauna.ai/",
+   "status": 200,
+   "final": "https://flora.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "flowiseai",
+   "url": "https://flowiseai.com/",
+   "status": 200,
+   "final": "https://flowiseai.com/",
+   "result": "ok"
+  },
+  {
+   "id": "focal",
+   "url": "https://focalml.com/",
+   "status": 200,
+   "final": "https://focalml.com/",
+   "result": "ok"
+  },
+  {
+   "id": "foundation",
+   "url": "https://foundation.bot/",
+   "status": 200,
+   "final": "https://foundation.bot/",
+   "result": "ok"
+  },
+  {
+   "id": "fourier-robotics",
+   "url": "https://fftai.com/",
+   "status": 200,
+   "final": "https://fftai.com/",
+   "result": "ok"
+  },
+  {
+   "id": "framer",
+   "url": "https://framer.com/",
+   "status": 200,
+   "final": "https://www.framer.com/",
+   "result": "ok"
+  },
+  {
+   "id": "freepik",
+   "url": "https://freepik.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "fynix",
+   "url": "https://fynix.ai/",
+   "status": 200,
+   "final": "https://fynix.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "fyxer",
+   "url": "https://fyxer.com/",
+   "status": 200,
+   "final": "https://www.fyxer.com/",
+   "result": "ok"
+  },
+  {
+   "id": "gamma",
+   "url": "https://gamma.app/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "gemini",
+   "url": "https://gemini.google.com/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "UND_ERR_HEADERS_OVERFLOW"
+  },
+  {
+   "id": "gobble-bot",
+   "url": "https://gobble.bot/",
+   "status": 200,
+   "final": "https://gobble.bot/",
+   "result": "ok"
+  },
+  {
+   "id": "google-ai-studio",
+   "url": "https://aistudio.google.com/",
+   "status": 200,
+   "final": "https://aistudio.google.com/welcome",
+   "result": "ok"
+  },
+  {
+   "id": "goose",
+   "url": "https://block.github.io/goose/",
+   "status": 200,
+   "final": "https://block.github.io/goose/",
+   "result": "ok"
+  },
+  {
+   "id": "gpt4all",
+   "url": "https://nomic.ai/gpt4all",
+   "status": 200,
+   "final": "https://www.nomic.ai/gpt4all",
+   "result": "ok"
+  },
+  {
+   "id": "grammarly",
+   "url": "https://grammarly.com/",
+   "status": 200,
+   "final": "https://www.grammarly.com/",
+   "result": "ok"
+  },
+  {
+   "id": "granola",
+   "url": "https://granola.ai/",
+   "status": 200,
+   "final": "https://www.granola.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "graphite",
+   "url": "https://graphite.dev/",
+   "status": 200,
+   "final": "https://graphite.com/",
+   "result": "ok"
+  },
+  {
+   "id": "gravitywrite",
+   "url": "https://gravitywrite.com/",
+   "status": 200,
+   "final": "https://gravitywrite.com/",
+   "result": "ok"
+  },
+  {
+   "id": "greta",
+   "url": "https://greta.questera.ai/",
+   "status": 200,
+   "final": "https://greta.questera.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "grok",
+   "url": "https://x.com/i/grok",
+   "status": 200,
+   "final": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Fgrok&mode=login",
+   "result": "ok"
+  },
+  {
+   "id": "guardrails",
+   "url": "https://guardrailsai.com/",
+   "status": 200,
+   "final": "https://guardrailsai.com/",
+   "result": "ok"
+  },
+  {
+   "id": "guidde",
+   "url": "https://guidde.com/",
+   "status": 200,
+   "final": "https://www.guidde.com/",
+   "result": "ok"
+  },
+  {
+   "id": "hanson-robotics",
+   "url": "https://hansonrobotics.com/",
+   "status": 200,
+   "final": "https://hansonrobotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "headshot-generator-ai",
+   "url": "https://headshot-generator.ai/",
+   "status": 200,
+   "final": "https://headshot-generator.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "heroui",
+   "url": "https://heroui.chat/",
+   "status": 200,
+   "final": "https://heroui.chat/",
+   "result": "ok"
+  },
+  {
+   "id": "hexagon",
+   "url": "https://robotics.hexagon.com/",
+   "status": 200,
+   "final": "https://robotics.hexagon.com/",
+   "result": "ok"
+  },
+  {
+   "id": "heyboss",
+   "url": "https://heybossai.com/",
+   "status": 200,
+   "final": "https://heyboss.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "heygen",
+   "url": "https://heygen.com/",
+   "status": 200,
+   "final": "https://www.heygen.com/",
+   "result": "ok"
+  },
+  {
+   "id": "higgsfield",
+   "url": "https://higgsfield.ai/",
+   "status": 200,
+   "final": "https://higgsfield.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "huggingchat",
+   "url": "https://huggingface.co/chat/",
+   "status": 200,
+   "final": "https://huggingface.co/chat/",
+   "result": "ok"
+  },
+  {
+   "id": "humanoid",
+   "url": "https://thehumanoid.ai/",
+   "status": 200,
+   "final": "https://thehumanoid.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "humata",
+   "url": "https://humata.ai/",
+   "status": 200,
+   "final": "https://www.humata.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "humbot",
+   "url": "https://humbot.ai/",
+   "status": 200,
+   "final": "https://humbot.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "humva",
+   "url": "https://humva.com/",
+   "status": 200,
+   "final": "https://humva.com/",
+   "result": "ok"
+  },
+  {
+   "id": "hunyuan-video",
+   "url": "https://hunyuanvideoai.com/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": "ideogram",
+   "url": "https://ideogram.ai/",
+   "status": 200,
+   "final": "https://ideogram.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "imagefx",
+   "url": "https://labs.google/fx/tools/image-fx",
+   "status": 200,
+   "final": "https://flow.google.com/?from=imagefx",
+   "result": "ok"
+  },
+  {
+   "id": "immersity",
+   "url": "https://immersity.ai/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
+  },
+  {
+   "id": "inception-labs",
+   "url": "https://chat.inceptionlabs.ai",
+   "status": 429,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "jan",
+   "url": "https://jan.ai/",
+   "status": 200,
+   "final": "https://www.jan.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "jenni",
+   "url": "https://jenni.ai/",
+   "status": 200,
+   "final": "https://jenni.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "jina-deepsearch",
+   "url": "https://search.jina.ai/",
+   "status": 200,
+   "final": "https://search.jina.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "jina-reader",
+   "url": "https://jina.ai/reader/",
+   "status": 200,
+   "final": "https://jina.ai/reader/",
+   "result": "ok"
+  },
+  {
+   "id": "julius",
+   "url": "https://julius.ai/",
+   "status": 200,
+   "final": "https://julius.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "kagi",
+   "url": "https://kagi.com/",
+   "status": 200,
+   "final": "https://kagi.com/",
+   "result": "ok"
+  },
+  {
+   "id": "kimi",
+   "url": "https://kimi.moonshot.cn/",
+   "status": 200,
+   "final": "https://www.kimi.com/",
+   "result": "ok"
+  },
+  {
+   "id": "klingai",
+   "url": "https://klingai.com/",
+   "status": 200,
+   "final": "https://kling.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "kraftful",
+   "url": "https://kraftful.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "krea",
+   "url": "https://www.krea.ai/",
+   "status": 200,
+   "final": "https://www.krea.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "krutrim",
+   "url": "https://chat.olakrutrim.com/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "id": "landing",
+   "url": "https://landing.so/",
+   "status": 200,
+   "final": "https://www.landing.so/",
+   "result": "ok"
+  },
+  {
+   "id": "landingai",
+   "url": "https://landing.ai/",
+   "status": 200,
+   "final": "https://landing.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "langchain",
+   "url": "https://langchain.com/",
+   "status": 200,
+   "final": "https://www.langchain.com/",
+   "result": "ok"
+  },
+  {
+   "id": "langflow",
+   "url": "https://langflow.org/",
+   "status": 200,
+   "final": "https://www.langflow.org/",
+   "result": "ok"
+  },
+  {
+   "id": "langua",
+   "url": "https://languatalk.com/langua",
+   "status": 200,
+   "final": "https://languatalk.com/ai-language-tutor",
+   "result": "ok"
+  },
+  {
+   "id": "layla",
+   "url": "https://layla.ai/",
+   "status": 200,
+   "final": "https://layla.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "leonardo",
+   "url": "https://leonardo.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "librechat",
+   "url": "https://librechat.ai/",
+   "status": 200,
+   "final": "https://www.librechat.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "lightning-ai",
+   "url": "https://lightning.ai/",
+   "status": 200,
+   "final": "https://lightning.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "llamaindex",
+   "url": "https://llamaindex.ai/",
+   "status": 200,
+   "final": "https://www.llamaindex.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "lm-studio",
+   "url": "https://lmstudio.ai/",
+   "status": 200,
+   "final": "https://lmstudio.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "lobechat",
+   "url": "https://lobechat.com",
+   "status": 200,
+   "final": "https://app.lobehub.com/signin?callbackUrl=https%3A%2F%2Fapp.lobehub.com%2F",
+   "result": "ok"
+  },
+  {
+   "id": "loom",
+   "url": "https://loom.com/",
+   "status": 200,
+   "final": "https://www.loom.com/",
+   "result": "ok"
+  },
+  {
+   "id": "lovable",
+   "url": "https://lovable.dev/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "lutra",
+   "url": "https://lutra.ai/",
+   "status": 200,
+   "final": "https://lutra.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "macro",
+   "url": "https://macro.com/",
+   "status": 200,
+   "final": "https://macro.com/",
+   "result": "ok"
+  },
+  {
+   "id": "magic-patterns",
+   "url": "https://magicpatterns.com/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "UND_ERR_HEADERS_OVERFLOW"
+  },
+  {
+   "id": "make",
+   "url": "https://make.com/",
+   "status": 200,
+   "final": "https://www.make.com/",
+   "result": "ok"
+  },
+  {
+   "id": "manus",
+   "url": "https://manus.im/",
+   "status": 200,
+   "final": "https://manus.im/",
+   "result": "ok"
+  },
+  {
+   "id": "mega-hr",
+   "url": "https://megahr.com/",
+   "status": 200,
+   "final": "https://megahr.com/",
+   "result": "ok"
+  },
+  {
+   "id": "mentee-robotics",
+   "url": "https://menteebot.com/",
+   "status": 200,
+   "final": "https://menteebot.com/",
+   "result": "ok"
+  },
+  {
+   "id": "meta-ai",
+   "url": "https://meta.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "midjourney",
+   "url": "https://midjourney.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "mistral",
+   "url": "https://chat.mistral.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "molmo",
+   "url": "https://molmo.allenai.org/",
+   "status": 200,
+   "final": "https://playground.allenai.org/?model=mm-olmo-uber-model-v4-synthetic",
+   "result": "ok"
+  },
+  {
+   "id": "monica",
+   "url": "https://monica.im/",
+   "status": 200,
+   "final": "https://monica.im/",
+   "result": "ok"
+  },
+  {
+   "id": "moveworks",
+   "url": "https://moveworks.com/",
+   "status": 200,
+   "final": "https://www.moveworks.com/",
+   "result": "ok"
+  },
+  {
+   "id": "musicfx",
+   "url": "https://labs.google/fx/tools/music-fx",
+   "status": 200,
+   "final": "https://www.flowmusic.app/?utm_source=music-fx",
+   "result": "ok"
+  },
+  {
+   "id": "myreader",
+   "url": "https://myreader.ai/",
+   "status": 200,
+   "final": "https://www.myreader.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "n8n",
+   "url": "https://n8n.io/",
+   "status": 200,
+   "final": "https://n8n.io/",
+   "result": "ok"
+  },
+  {
+   "id": "napkin",
+   "url": "https://napkin.ai/",
+   "status": 200,
+   "final": "https://www.napkin.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "neura-robotics",
+   "url": "https://neura-robotics.com/",
+   "status": 200,
+   "final": "https://neura-robotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "nlx",
+   "url": "https://nlx.ai/",
+   "status": 200,
+   "final": "https://aws.amazon.com/products/connect/customer/conversational-ai/",
+   "result": "ok"
+  },
+  {
+   "id": "notebooklm",
+   "url": "https://notebooklm.google/",
+   "status": 200,
+   "final": "https://notebook.google/",
+   "result": "ok"
+  },
+  {
+   "id": "numerous-ai",
+   "url": "https://numerous.ai/",
+   "status": 200,
+   "final": "https://numerous.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "nvidia-chatrtx",
+   "url": "https://nvidia.com/en-us/ai-on-rtx/chatrtx/",
+   "status": 200,
+   "final": "https://www.nvidia.com/en-us/ai-on-rtx/",
+   "result": "ok"
+  },
+  {
+   "id": "oboe",
+   "url": "https://oboe.com/",
+   "status": 200,
+   "final": "https://oboe.com/",
+   "result": "ok"
+  },
+  {
+   "id": "ollama",
+   "url": "https://ollama.com/",
+   "status": 200,
+   "final": "https://ollama.com/",
+   "result": "ok"
+  },
+  {
+   "id": "olmo-2",
+   "url": "https://playground.allenai.org/",
+   "status": 200,
+   "final": "https://playground.allenai.org/",
+   "result": "ok"
+  },
+  {
+   "id": "openevidence",
+   "url": "https://openevidence.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "opusclip",
+   "url": "https://opus.pro/",
+   "status": 200,
+   "final": "https://www.opus.pro/",
+   "result": "ok"
+  },
+  {
+   "id": "perplexity",
+   "url": "https://perplexity.ai/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "personal-ai",
+   "url": "https://personal.ai/",
+   "status": 200,
+   "final": "https://www.personal.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "photoroom",
+   "url": "https://photoroom.com/",
+   "status": 200,
+   "final": "https://www.photoroom.com/",
+   "result": "ok"
+  },
+  {
+   "id": "physical-robotics",
+   "url": "https://physicalrobotics.com/",
+   "status": 200,
+   "final": "https://www.physicalrobotics.com/",
+   "result": "ok"
+  },
+  {
+   "id": "pictory",
+   "url": "https://pictory.ai/",
+   "status": 200,
+   "final": "https://pictory.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "pieces",
+   "url": "https://pieces.app/",
+   "status": 200,
+   "final": "https://pieces.app/",
+   "result": "ok"
+  },
+  {
+   "id": "pinch",
+   "url": "https://startpinch.com",
+   "status": 200,
+   "final": "https://startpinch.com/",
+   "result": "ok"
+  },
+  {
+   "id": "pitch",
+   "url": "https://pitch.com/",
+   "status": 200,
+   "final": "https://pitch.com/",
+   "result": "ok"
+  },
+  {
+   "id": "pixelcut",
+   "url": "https://pixelcut.ai",
+   "status": 200,
+   "final": "https://www.pixelcut.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "playai",
+   "url": "https://play.ai/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": "playground",
+   "url": "https://playground.com/",
+   "status": 200,
+   "final": "https://playgroundai.com/",
+   "result": "ok"
+  },
+  {
+   "id": "pollo-ai",
+   "url": "https://pollo.ai/",
+   "status": 200,
+   "final": "https://pollo.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "polypane",
+   "url": "https://polypane.app/",
+   "status": 200,
+   "final": "https://polypane.app/",
+   "result": "ok"
+  },
+  {
+   "id": "powerdrill",
+   "url": "https://powerdrill.ai/",
+   "status": 200,
+   "final": "https://powerdrill.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "presentation-intelligence",
+   "url": "https://pi.inc/",
+   "status": 200,
+   "final": "https://www.pi.inc/ppt?mode=image-ppt",
+   "result": "ok"
+  },
+  {
+   "id": "presentations",
+   "url": "https://presentations.ai/",
+   "status": 200,
+   "final": "https://www.presentations.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "prompthero",
+   "url": "https://prompthero.com/",
+   "status": 200,
+   "final": "https://prompthero.com/",
+   "result": "ok"
+  },
+  {
+   "id": "qodo",
+   "url": "https://qodo.ai/",
+   "status": 200,
+   "final": "https://www.qodo.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "quadratic",
+   "url": "https://quadratichq.com/",
+   "status": 200,
+   "final": "https://www.quadratichq.com/",
+   "result": "ok"
+  },
+  {
+   "id": "qwen",
+   "url": "https://chat.qwenlm.ai/",
+   "status": 200,
+   "final": "https://chat.qwenlm.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "ragie",
+   "url": "https://ragie.ai/",
+   "status": 200,
+   "final": "https://www.ragie.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "readdy",
+   "url": "https://readdy.ai/",
+   "status": 200,
+   "final": "https://readdy.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "reclaim",
+   "url": "https://reclaim.ai/",
+   "status": 200,
+   "final": "https://reclaim.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "recraft",
+   "url": "https://recraft.ai/",
+   "status": 200,
+   "final": "https://www.recraft.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "reka",
+   "url": "https://space.reka.ai/",
+   "status": 200,
+   "final": "https://space.reka.ai/sign-in",
+   "result": "ok"
+  },
+  {
+   "id": "relevance-ai",
+   "url": "https://relevanceai.com/",
+   "status": 200,
+   "final": "https://relevanceai.com/",
+   "result": "ok"
+  },
+  {
+   "id": "replit",
+   "url": "https://replit.com/",
+   "status": 200,
+   "final": "https://replit.com/",
+   "result": "ok"
+  },
+  {
+   "id": "repomix",
+   "url": "https://repomix.com/",
+   "status": 200,
+   "final": "https://repomix.com/",
+   "result": "ok"
+  },
+  {
+   "id": "respeecher",
+   "url": "https://respeecher.com/",
+   "status": 200,
+   "final": "https://www.respeecher.com/",
+   "result": "ok"
+  },
+  {
+   "id": "reve-ai",
+   "url": "https://reveai.art/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ECONNREFUSED"
+  },
+  {
+   "id": "reve-image",
+   "url": "https://preview.reve.art/",
+   "status": 503,
+   "result": "server-error (temporary?)"
+  },
+  {
+   "id": "reworkd",
+   "url": "https://reworkd.ai/",
+   "status": 200,
+   "final": "https://www.reworkd.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "robin-ai",
+   "url": "https://robinai.com/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": "robotera",
+   "url": "https://robotera.com/en/",
+   "status": 200,
+   "final": "https://www.robotera.com/en/",
+   "result": "ok"
+  },
+  {
+   "id": "roo-code",
+   "url": "https://roocode.com/",
+   "status": 200,
+   "final": "https://roomote.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "runway",
+   "url": "https://runwayml.com/",
+   "status": 200,
+   "final": "https://runway.com/",
+   "result": "ok"
+  },
+  {
+   "id": "rytr",
+   "url": "https://rytr.me/",
+   "status": 200,
+   "final": "https://rytr.me/",
+   "result": "ok"
+  },
+  {
+   "id": "same",
+   "url": "https://same.new/",
+   "status": 429,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "sanctuary",
+   "url": "https://sanctuary.ai/",
+   "status": 200,
+   "final": "https://sanctuary.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "scira",
+   "url": "https://scira.app/",
+   "status": 200,
+   "final": "https://scira.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "scispace",
+   "url": "https://typeset.io/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "screenshot-to-code",
+   "url": "https://screenshottocode.com/",
+   "status": 200,
+   "final": "https://screenshottocode.com/",
+   "result": "ok"
+  },
+  {
+   "id": "sesame",
+   "url": "https://sesame.com/",
+   "status": 200,
+   "final": "https://www.sesame.com/",
+   "result": "ok"
+  },
+  {
+   "id": "simplified",
+   "url": "https://simplified.com/",
+   "status": 200,
+   "final": "https://simplified.com/",
+   "result": "ok"
+  },
+  {
+   "id": "skyreels",
+   "url": "https://skyreels.ai/",
+   "status": 200,
+   "final": "https://skyreels.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "slidesai",
+   "url": "https://slidesai.io/",
+   "status": 200,
+   "final": "https://www.slidesai.io/",
+   "result": "ok"
+  },
+  {
+   "id": "slidev",
+   "url": "https://sli.dev/",
+   "status": 200,
+   "final": "https://sli.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "sobrief",
+   "url": "https://sobrief.com/",
+   "status": 200,
+   "final": "https://sobrief.com/",
+   "result": "ok"
+  },
+  {
+   "id": "solar",
+   "url": "https://try.solar/",
+   "result": "network-error (temporary or blocked; retry later)",
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": "sora",
+   "url": "https://sora.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "soundraw",
+   "url": "https://soundraw.io/",
+   "status": 200,
+   "final": "https://soundraw.io/",
+   "result": "ok"
+  },
+  {
+   "id": "speechify",
+   "url": "https://speechify.com/",
+   "status": 200,
+   "final": "https://speechify.com/",
+   "result": "ok"
+  },
+  {
+   "id": "spinach",
+   "url": "https://spinach.ai/",
+   "status": 200,
+   "final": "https://www.spinach.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "spiritme",
+   "url": "https://spiritme.tech/",
+   "status": 200,
+   "final": "https://xoilac-tv-90.xyz/",
+   "result": "ok"
+  },
+  {
+   "id": "stable-audio",
+   "url": "https://stableaudio.com/",
+   "status": 200,
+   "final": "https://stableaudio.com/",
+   "result": "ok"
+  },
+  {
+   "id": "studyx",
+   "url": "https://studyx.ai/",
+   "status": 200,
+   "final": "https://studyx.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "suno",
+   "url": "https://suno.com/",
+   "status": 200,
+   "final": "https://suno.com/",
+   "result": "ok"
+  },
+  {
+   "id": "supernormal",
+   "url": "https://supernormal.com/",
+   "status": 200,
+   "final": "https://supernormal.com/",
+   "result": "ok"
+  },
+  {
+   "id": "synthesia",
+   "url": "https://synthesia.io/",
+   "status": 200,
+   "final": "https://www.synthesia.io/",
+   "result": "ok"
+  },
+  {
+   "id": "tana",
+   "url": "https://tana.inc/",
+   "status": 200,
+   "final": "https://tana.inc/",
+   "result": "ok"
+  },
+  {
+   "id": "teal",
+   "url": "https://tealhq.com/",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "tempo",
+   "url": "https://tempo.new/",
+   "status": 200,
+   "final": "https://www.tempo.new/",
+   "result": "ok"
+  },
+  {
+   "id": "tensorpix",
+   "url": "https://tensorpix.ai/",
+   "status": 200,
+   "final": "https://tensorpix.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "tesla",
+   "url": "https://tesla.com/en_eu/AI",
+   "status": 403,
+   "result": "blocked-or-rate-limited (not evidence the site is gone)"
+  },
+  {
+   "id": "topaz-labs",
+   "url": "https://topazlabs.com/",
+   "status": 200,
+   "final": "https://www.topazlabs.com/",
+   "result": "ok"
+  },
+  {
+   "id": "townie",
+   "url": "https://val.town/townie/",
+   "status": 200,
+   "final": "https://www.val.town/auth/signup",
+   "result": "ok"
+  },
+  {
+   "id": "trae",
+   "url": "https://trae.ai/",
+   "status": 200,
+   "final": "https://www.trae.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "tyce",
+   "url": "https://tyce.ai/",
+   "status": 200,
+   "final": "https://www.tyce.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "ubtech",
+   "url": "https://ubtrobot.com/en/",
+   "status": 200,
+   "final": "https://www.ubtrobot.com/en/",
+   "result": "ok"
+  },
+  {
+   "id": "unitree",
+   "url": "https://unitree.com/",
+   "status": 200,
+   "final": "https://www.unitree.com/",
+   "result": "ok"
+  },
+  {
+   "id": "unsloth",
+   "url": "https://unsloth.ai/",
+   "status": 200,
+   "final": "https://unsloth.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "v0-by-vercel",
+   "url": "https://v0.dev/",
+   "status": 200,
+   "final": "https://v0.app/",
+   "result": "ok"
+  },
+  {
+   "id": "vanna",
+   "url": "https://vanna.ai/",
+   "status": 200,
+   "final": "https://vanna.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "veo",
+   "url": "https://deepmind.google/technologies/veo/veo-2/",
+   "status": 200,
+   "final": "https://deepmind.google/models/veo/",
+   "result": "ok"
+  },
+  {
+   "id": "vidu",
+   "url": "https://vidu.com/",
+   "status": 200,
+   "final": "https://www.vidu.com/",
+   "result": "ok"
+  },
+  {
+   "id": "viggle",
+   "url": "https://viggle.ai",
+   "status": 200,
+   "final": "https://viggle.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "vitara",
+   "url": "https://vitara.ai/",
+   "status": 200,
+   "final": "https://vitara.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "wan",
+   "url": "https://wan.video/",
+   "status": 200,
+   "final": "https://wan.video/",
+   "result": "ok"
+  },
+  {
+   "id": "warp",
+   "url": "https://warp.dev",
+   "status": 200,
+   "final": "https://www.warp.dev/",
+   "result": "ok"
+  },
+  {
+   "id": "webllm",
+   "url": "https://webllm.mlc.ai/",
+   "status": 200,
+   "final": "https://webllm.mlc.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "webwave",
+   "url": "https://webwave.me/",
+   "status": 200,
+   "final": "https://webwave.me/",
+   "result": "ok"
+  },
+  {
+   "id": "whisk",
+   "url": "https://labs.google/fx/tools/whisk",
+   "status": 200,
+   "final": "https://flow.google.com/?from=whisk",
+   "result": "ok"
+  },
+  {
+   "id": "windsurf",
+   "url": "https://codeium.com/windsurf",
+   "status": 200,
+   "final": "https://devin.ai/desktop",
+   "result": "ok"
+  },
+  {
+   "id": "wispr-flow",
+   "url": "https://wisprflow.ai/",
+   "status": 200,
+   "final": "https://wisprflow.ai/",
+   "result": "ok"
+  },
+  {
+   "id": "x-humanoid",
+   "url": "https://x-humanoid.com/",
+   "status": 200,
+   "final": "https://www.x-humanoid.com/",
+   "result": "ok"
+  },
+  {
+   "id": "you",
+   "url": "https://you.com/",
+   "status": 200,
+   "final": "https://you.com/",
+   "result": "ok"
+  },
+  {
+   "id": "yue",
+   "url": "https://yueai.ai/",
+   "status": 200,
+   "final": "https://yueai.ai/",
+   "result": "ok"
+  }
+ ]
+}

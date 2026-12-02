@@ -10,7 +10,7 @@
     if (m === 'system') html.removeAttribute('data-theme'); else html.setAttribute('data-theme', m);
     try { if (m === 'system') localStorage.removeItem('nexus-theme'); else localStorage.setItem('nexus-theme', m); } catch (e) {}
     if (themeBtn) {
-      var label = { system: 'Theme: system', light: 'Theme: light', dark: 'Theme: dark' }[m];
+      var label = { system: 'Auto theme, follows your device', light: 'Light theme', dark: 'Dark theme' }[m];
       themeBtn.setAttribute('aria-label', label + '. Select to change.');
       themeBtn.querySelector('.theme-label').textContent = { system: 'Auto', light: 'Light', dark: 'Dark' }[m];
       themeBtn.setAttribute('data-mode', m);

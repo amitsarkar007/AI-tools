@@ -1,6 +1,6 @@
 # AI Nexus: full directory
 
-> 255 AI tools in 16 categories. Generated 2026-12-02 from the same data as the website. Descriptions are short summaries held in the AI Nexus directory and are not independently verified. Pricing, platforms and last-verified dates are not recorded (unknown). Date added is derived from data-file history.
+> 255 AI tools in 16 categories. Generated 2026-12-02 from the same data as the website. Descriptions are short summaries held in the AI Nexus directory and are not independently verified. Platforms and last-verified dates are not recorded. Date added is derived from data-file history.
 
 ## Automation
 
@@ -15,7 +15,6 @@ The first productivity agent to connect all your work apps
 - Official website: https://lutra.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/lutra/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Make
 
@@ -24,7 +23,6 @@ From tasks and workflows to apps and systems, build and automate anything in one
 - Official website: https://make.com/
 - AI Nexus page: https://ai-nexus.tech/tools/make/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### n8n
 
@@ -33,7 +31,6 @@ Secure, AI-native workflow automation
 - Official website: https://n8n.io/
 - AI Nexus page: https://ai-nexus.tech/tools/n8n/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### NLX
 
@@ -42,7 +39,6 @@ Say hello to easy conversation
 - Official website: https://nlx.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/nlx/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ## Development
 
@@ -57,7 +53,6 @@ Mobile apps in minutes
 - Official website: https://a0.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/a0/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Aider
 
@@ -66,7 +61,6 @@ AI pair programming in your terminal
 - Official website: https://aider.chat/
 - AI Nexus page: https://ai-nexus.tech/tools/aider/
 - Added to AI Nexus: 2025-02-20
-- Pricing: unknown (not verified)
 
 ### Anycode
 
@@ -75,7 +69,6 @@ Autonomous AI for Engineering Teams
 - Official website: https://anycode.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/anycode/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Augment Code
 
@@ -84,7 +77,6 @@ Developer AI for real work
 - Official website: https://augmentcode.com/
 - AI Nexus page: https://ai-nexus.tech/tools/augment-code/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### AutoGen
 
@@ -93,7 +85,6 @@ A framework for building AI agents and applications
 - Official website: https://microsoft.github.io/autogen/stable/
 - AI Nexus page: https://ai-nexus.tech/tools/autogen/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Avid
 
@@ -102,7 +93,6 @@ Apps In Minutes
 - Official website: https://getavid.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/avid/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### BASE44
 
@@ -111,7 +101,6 @@ Turn your ideas into products, in minutes
 - Official website: https://base44.com/
 - AI Nexus page: https://ai-nexus.tech/tools/base44/
 - Added to AI Nexus: 2025-05-01
-- Pricing: unknown (not verified)
 
 ### Blackbox
 
@@ -120,7 +109,6 @@ Ask Blackbox AI Anything
 - Official website: https://blackbox.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/blackbox/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Bolt
 
@@ -129,7 +117,6 @@ What do you want to build?
 - Official website: https://bolt.new/
 - AI Nexus page: https://ai-nexus.tech/tools/bolt/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### Browser Use
 
@@ -138,7 +125,6 @@ Enable AI to control your browser
 - Official website: https://browser-use.com/
 - AI Nexus page: https://ai-nexus.tech/tools/browser-use/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Builder
 
@@ -147,7 +133,6 @@ Accelerate your digital teams with AI-powered design-to-code, visual editing, an
 - Official website: https://builder.io/
 - AI Nexus page: https://ai-nexus.tech/tools/builder/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Cline
 
@@ -156,7 +141,6 @@ The Collaborative AI Coder
 - Official website: https://cline.bot/
 - AI Nexus page: https://ai-nexus.tech/tools/cline/
 - Added to AI Nexus: 2025-04-17
-- Pricing: unknown (not verified)
 
 ### Codegen
 
@@ -165,7 +149,6 @@ Idea to feature in seconds⚡️
 - Official website: https://codegen.com/
 - AI Nexus page: https://ai-nexus.tech/tools/codegen/
 - Added to AI Nexus: 2025-05-27
-- Pricing: unknown (not verified)
 
 ### CodeGuide
 
@@ -174,7 +157,6 @@ Your AI Companion To Help You Code Anything
 - Official website: https://codeguide.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/codeguide/
 - Added to AI Nexus: 2025-03-12
-- Pricing: unknown (not verified)
 
 ### CodeRabbit
 
@@ -183,7 +165,6 @@ Cut Code Review Time & Bugs in Half
 - Official website: https://coderabbit.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/coderabbit/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Continue
 
@@ -192,7 +173,6 @@ Amplified developers, AI-enhanced development
 - Official website: https://continue.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/continue/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Create
 
@@ -201,7 +181,6 @@ Text to app
 - Official website: https://create.xyz/
 - AI Nexus page: https://ai-nexus.tech/tools/create/
 - Added to AI Nexus: 2025-05-27
-- Pricing: unknown (not verified)
 
 ### Cursor
 
@@ -210,7 +189,6 @@ The AI Code Editor
 - Official website: https://cursor.com/
 - AI Nexus page: https://ai-nexus.tech/tools/cursor/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Durable
 
@@ -219,7 +197,6 @@ AI that builds a website for you
 - Official website: https://durable.co/
 - AI Nexus page: https://ai-nexus.tech/tools/durable/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### EasySite
 
@@ -228,7 +205,6 @@ Build Working Apps & Websites Just by Chatting with AI
 - Official website: https://easysite.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/easysite/
 - Added to AI Nexus: 2025-06-30
-- Pricing: unknown (not verified)
 
 ### Firebase Studio
 
@@ -237,7 +213,6 @@ The full stack AI workspace
 - Official website: https://firebase.studio/
 - AI Nexus page: https://ai-nexus.tech/tools/firebase-studio/
 - Added to AI Nexus: 2025-04-14
-- Pricing: unknown (not verified)
 
 ### FlowiseAI
 
@@ -246,7 +221,6 @@ Build LLM Apps Easily
 - Official website: https://flowiseai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/flowiseai/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Framer
 
@@ -255,7 +229,6 @@ The website builder loved by designers
 - Official website: https://framer.com/
 - AI Nexus page: https://ai-nexus.tech/tools/framer/
 - Added to AI Nexus: 2025-02-04
-- Pricing: unknown (not verified)
 
 ### Fynix
 
@@ -264,7 +237,6 @@ Code Smarter, Ship Faster
 - Official website: https://fynix.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/fynix/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### goose
 
@@ -273,7 +245,6 @@ Your on-machine AI agent, automating engineering tasks seamlessly
 - Official website: https://block.github.io/goose/
 - AI Nexus page: https://ai-nexus.tech/tools/goose/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Graphite
 
@@ -282,7 +253,6 @@ The AI developer productivity platform
 - Official website: https://graphite.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/graphite/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Greta
 
@@ -291,7 +261,6 @@ Idea to Reality like never before
 - Official website: https://greta.questera.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/greta/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Guardrails
 
@@ -300,7 +269,6 @@ Mitigate Gen AI risks with Guardrails
 - Official website: https://guardrailsai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/guardrails/
 - Added to AI Nexus: 2025-03-12
-- Pricing: unknown (not verified)
 
 ### HeroUI
 
@@ -309,7 +277,6 @@ What do you want to build?
 - Official website: https://heroui.chat/
 - AI Nexus page: https://ai-nexus.tech/tools/heroui/
 - Added to AI Nexus: 2025-06-30
-- Pricing: unknown (not verified)
 
 ### HeyBoss
 
@@ -318,7 +285,6 @@ World's 1st AI-run Dev Agency
 - Official website: https://heybossai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/heyboss/
 - Added to AI Nexus: 2025-04-14
-- Pricing: unknown (not verified)
 
 ### Jina Reader
 
@@ -327,7 +293,6 @@ Convert a URL to LLM-friendly input, by simply adding r.jina.ai in front
 - Official website: https://jina.ai/reader/
 - AI Nexus page: https://ai-nexus.tech/tools/jina-reader/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### LangChain
 
@@ -336,7 +301,6 @@ Applications that can reason
 - Official website: https://langchain.com/
 - AI Nexus page: https://ai-nexus.tech/tools/langchain/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Langflow
 
@@ -345,7 +309,6 @@ Stop fighting your tools
 - Official website: https://langflow.org/
 - AI Nexus page: https://ai-nexus.tech/tools/langflow/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Lightning AI
 
@@ -354,7 +317,6 @@ Turn ideas into AI products, Lightning fast
 - Official website: https://lightning.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/lightning-ai/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### LlamaIndex
 
@@ -363,7 +325,6 @@ Build AI Knowledge Assistants over your enterprise data
 - Official website: https://llamaindex.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/llamaindex/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Lovable
 
@@ -372,7 +333,6 @@ Idea to app in seconds
 - Official website: https://lovable.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/lovable/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Pieces
 
@@ -381,7 +341,6 @@ The first AI that remembers everything you work on
 - Official website: https://pieces.app/
 - AI Nexus page: https://ai-nexus.tech/tools/pieces/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Polypane
 
@@ -390,7 +349,6 @@ The browser for ambitious web devs
 - Official website: https://polypane.app/
 - AI Nexus page: https://ai-nexus.tech/tools/polypane/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Qodo
 
@@ -399,7 +357,6 @@ Generate confidence, not just code
 - Official website: https://qodo.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/qodo/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Ragie
 
@@ -408,7 +365,6 @@ RAG-as-a-Service for developers. Fully managed, fully connected
 - Official website: https://ragie.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/ragie/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Readdy
 
@@ -417,7 +373,6 @@ Easy Website, Unlimited Edits Live Today
 - Official website: https://readdy.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/readdy/
 - Added to AI Nexus: 2025-04-17
-- Pricing: unknown (not verified)
 
 ### Relevance AI
 
@@ -426,7 +381,6 @@ Build teams of AI agents that deliver human-quality work
 - Official website: https://relevanceai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/relevance-ai/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Replit
 
@@ -435,7 +389,6 @@ Turn your ideas into apps with AI
 - Official website: https://replit.com/
 - AI Nexus page: https://ai-nexus.tech/tools/replit/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Repomix
 
@@ -444,7 +397,6 @@ Pack your codebase into AI-friendly formats
 - Official website: https://repomix.com/
 - AI Nexus page: https://ai-nexus.tech/tools/repomix/
 - Added to AI Nexus: 2025-02-20
-- Pricing: unknown (not verified)
 
 ### Roo Code
 
@@ -453,7 +405,6 @@ The AI dev team that gets things done
 - Official website: https://roocode.com/
 - AI Nexus page: https://ai-nexus.tech/tools/roo-code/
 - Added to AI Nexus: 2025-11-12
-- Pricing: unknown (not verified)
 
 ### Same
 
@@ -462,7 +413,6 @@ Copy any UI
 - Official website: https://same.new/
 - AI Nexus page: https://ai-nexus.tech/tools/same/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### Screenshot to Code
 
@@ -471,7 +421,6 @@ Convert any screenshot or design to clean code (with support for most frameworks
 - Official website: https://screenshottocode.com/
 - AI Nexus page: https://ai-nexus.tech/tools/screenshot-to-code/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Solar
 
@@ -480,7 +429,6 @@ Get Sh*t Done with AI
 - Official website: https://try.solar/
 - AI Nexus page: https://ai-nexus.tech/tools/solar/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Tempo
 
@@ -489,7 +437,6 @@ Build React Apps 10x Faster with AI
 - Official website: https://tempo.new/
 - AI Nexus page: https://ai-nexus.tech/tools/tempo/
 - Added to AI Nexus: 2025-05-27
-- Pricing: unknown (not verified)
 
 ### Townie
 
@@ -498,7 +445,6 @@ AI assistant here to help you create things on Val Town
 - Official website: https://val.town/townie/
 - AI Nexus page: https://ai-nexus.tech/tools/townie/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Trae
 
@@ -507,7 +453,6 @@ Ship Faster with Trae
 - Official website: https://trae.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/trae/
 - Added to AI Nexus: 2025-02-20
-- Pricing: unknown (not verified)
 
 ### Unsloth
 
@@ -516,7 +461,6 @@ Easily finetune & train LLMs
 - Official website: https://unsloth.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/unsloth/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### v0 by Vercel
 
@@ -525,7 +469,6 @@ Elevate your AI frontend with Vercel
 - Official website: https://v0.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/v0-by-vercel/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Vanna
 
@@ -534,7 +477,6 @@ The fastest way to get actionable insights from your database just by asking que
 - Official website: https://vanna.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/vanna/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Vitara
 
@@ -543,7 +485,6 @@ Redefining The Future of AI-Driven Software Development
 - Official website: https://vitara.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/vitara/
 - Added to AI Nexus: 2025-06-30
-- Pricing: unknown (not verified)
 
 ### Warp
 
@@ -552,7 +493,6 @@ The intelligent terminal
 - Official website: https://warp.dev
 - AI Nexus page: https://ai-nexus.tech/tools/warp/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### WebWave
 
@@ -561,7 +501,6 @@ Generate, customize, publish. Website in 3 minutes with WebWave AI
 - Official website: https://webwave.me/
 - AI Nexus page: https://ai-nexus.tech/tools/webwave/
 - Added to AI Nexus: 2025-04-02
-- Pricing: unknown (not verified)
 
 ### Windsurf
 
@@ -570,7 +509,6 @@ Built to keep you in flow state
 - Official website: https://codeium.com/windsurf
 - AI Nexus page: https://ai-nexus.tech/tools/windsurf/
 - Added to AI Nexus: 2025-02-03
-- Pricing: unknown (not verified)
 
 ## Visuals
 
@@ -585,7 +523,6 @@ Get creative with Adobe Firefly
 - Official website: https://firefly.adobe.com/
 - AI Nexus page: https://ai-nexus.tech/tools/adobe-firefly/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### AI Studios
 
@@ -594,7 +531,6 @@ Best AI Video Generator
 - Official website: https://aistudios.com/
 - AI Nexus page: https://ai-nexus.tech/tools/ai-studios/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### BuzzClip
 
@@ -603,7 +539,6 @@ Generate Avatars That buzz your traffic in seconds
 - Official website: https://buzzclip.io/
 - AI Nexus page: https://ai-nexus.tech/tools/buzzclip/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Captions
 
@@ -612,7 +547,6 @@ Say it with a video
 - Official website: https://captions.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/captions/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### ComfyUI
 
@@ -621,7 +555,6 @@ Visual storytelling, simplified by AI
 - Official website: https://comfy.org/
 - AI Nexus page: https://ai-nexus.tech/tools/comfyui/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### DeWatermark
 
@@ -630,7 +563,6 @@ Remove Watermark from photos online free with AI
 - Official website: https://dewatermark.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/dewatermark/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### DreamStudio
 
@@ -639,7 +571,6 @@ Start generating the images of your dreams
 - Official website: https://dreamstudio.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/dreamstudio/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### FLORA
 
@@ -648,7 +579,6 @@ Your Intelligent Canvas
 - Official website: https://florafauna.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/flora/
 - Added to AI Nexus: 2025-05-01
-- Pricing: unknown (not verified)
 
 ### Focal
 
@@ -657,7 +587,6 @@ Make Your Own Movies
 - Official website: https://focalml.com/
 - AI Nexus page: https://ai-nexus.tech/tools/focal/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Freepik
 
@@ -666,7 +595,6 @@ All-in-one AI creative suite with the highest-quality assets
 - Official website: https://freepik.com/
 - AI Nexus page: https://ai-nexus.tech/tools/freepik/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Headshot Generator AI
 
@@ -675,7 +603,6 @@ AI Headshot Generator for Professionals
 - Official website: https://headshot-generator.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/headshot-generator-ai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### HeyGen
 
@@ -684,7 +611,6 @@ Create and translate videos with HeyGen AI Video Generator
 - Official website: https://heygen.com/
 - AI Nexus page: https://ai-nexus.tech/tools/heygen/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Higgsfield
 
@@ -693,7 +619,6 @@ The Ultimate AI-Powered Camera Control For Creators
 - Official website: https://higgsfield.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/higgsfield/
 - Added to AI Nexus: 2025-05-01
-- Pricing: unknown (not verified)
 
 ### Humva
 
@@ -702,7 +627,6 @@ Your Easiest Go-To Avatar Tool
 - Official website: https://humva.com/
 - AI Nexus page: https://ai-nexus.tech/tools/humva/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Hunyuan Video
 
@@ -711,7 +635,6 @@ New #1 AI Video Generator
 - Official website: https://hunyuanvideoai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/hunyuan-video/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Ideogram
 
@@ -720,7 +643,6 @@ What will you create
 - Official website: https://ideogram.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/ideogram/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### ImageFX
 
@@ -729,7 +651,6 @@ Transform your ideas from text to images
 - Official website: https://labs.google/fx/tools/image-fx
 - AI Nexus page: https://ai-nexus.tech/tools/imagefx/
 - Added to AI Nexus: 2025-02-19
-- Pricing: unknown (not verified)
 
 ### Immersity
 
@@ -738,7 +659,6 @@ From Content to Immersive Experiences
 - Official website: https://immersity.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/immersity/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### KlingAI
 
@@ -747,7 +667,6 @@ From vision to screen
 - Official website: https://klingai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/klingai/
 - Added to AI Nexus: 2025-04-14
-- Pricing: unknown (not verified)
 
 ### Krea
 
@@ -756,7 +675,6 @@ Krea makes generative AI intuitive
 - Official website: https://www.krea.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/krea/
 - Added to AI Nexus: 2025-04-14
-- Pricing: unknown (not verified)
 
 ### Leonardo
 
@@ -765,7 +683,6 @@ Creativity, Unleashed
 - Official website: https://leonardo.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/leonardo/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Midjourney
 
@@ -774,7 +691,6 @@ Image generation
 - Official website: https://midjourney.com/
 - AI Nexus page: https://ai-nexus.tech/tools/midjourney/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Napkin
 
@@ -783,7 +699,6 @@ Get visuals from your text
 - Official website: https://napkin.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/napkin/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### OpusClip
 
@@ -792,7 +707,6 @@ Get visuals from your text
 - Official website: https://opus.pro/
 - AI Nexus page: https://ai-nexus.tech/tools/opusclip/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Photoroom
 
@@ -801,7 +715,6 @@ Images that mean business
 - Official website: https://photoroom.com/
 - AI Nexus page: https://ai-nexus.tech/tools/photoroom/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Pictory
 
@@ -810,7 +723,6 @@ The easiest way to create professional videos
 - Official website: https://pictory.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/pictory/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### Pixelcut
 
@@ -819,7 +731,6 @@ Make your photos amazing using AI
 - Official website: https://pixelcut.ai
 - AI Nexus page: https://ai-nexus.tech/tools/pixelcut/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Pollo AI
 
@@ -828,7 +739,6 @@ Ultimate, All-in-One AI Image & Video Generator
 - Official website: https://pollo.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/pollo-ai/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### PromptHero
 
@@ -837,7 +747,6 @@ Search millions of AI art images by models like Stable Diffusion, Midjourney...
 - Official website: https://prompthero.com/
 - AI Nexus page: https://ai-nexus.tech/tools/prompthero/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Recraft
 
@@ -846,7 +755,6 @@ AI for Pro Designers
 - Official website: https://recraft.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/recraft/
 - Added to AI Nexus: 2025-02-19
-- Pricing: unknown (not verified)
 
 ### Reve AI
 
@@ -855,7 +763,6 @@ Free Online AI Image Generator
 - Official website: https://reveai.art/
 - AI Nexus page: https://ai-nexus.tech/tools/reve-ai/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Reve Image
 
@@ -864,7 +771,6 @@ Bring any idea to life
 - Official website: https://preview.reve.art/
 - AI Nexus page: https://ai-nexus.tech/tools/reve-image/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Runway
 
@@ -873,7 +779,6 @@ A new frontier for fast, high-fidelity, controllable video generation
 - Official website: https://runwayml.com/
 - AI Nexus page: https://ai-nexus.tech/tools/runway/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### SkyReels
 
@@ -882,7 +787,6 @@ Visualize your story
 - Official website: https://skyreels.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/skyreels/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### Sora
 
@@ -891,7 +795,6 @@ Bring your imagination to life with text, image, or video
 - Official website: https://sora.com/
 - AI Nexus page: https://ai-nexus.tech/tools/sora/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### SpiritMe
 
@@ -900,7 +803,6 @@ The Future of Video Content is Here
 - Official website: https://spiritme.tech/
 - AI Nexus page: https://ai-nexus.tech/tools/spiritme/
 - Added to AI Nexus: 2025-04-02
-- Pricing: unknown (not verified)
 
 ### Synthesia
 
@@ -909,7 +811,6 @@ Turn text to video, in minutes
 - Official website: https://synthesia.io/
 - AI Nexus page: https://ai-nexus.tech/tools/synthesia/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### TensorPix
 
@@ -918,7 +819,6 @@ Online Video & Image Quality Enhancer
 - Official website: https://tensorpix.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/tensorpix/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Topaz Labs
 
@@ -927,7 +827,6 @@ Professional-grade photo and video editing powered by AI
 - Official website: https://topazlabs.com/
 - AI Nexus page: https://ai-nexus.tech/tools/topaz-labs/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Veo
 
@@ -936,7 +835,6 @@ Bring your video ideas to life
 - Official website: https://deepmind.google/technologies/veo/veo-2/
 - AI Nexus page: https://ai-nexus.tech/tools/veo/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Vidu
 
@@ -945,7 +843,6 @@ What you imagine is what Vidu
 - Official website: https://vidu.com/
 - AI Nexus page: https://ai-nexus.tech/tools/vidu/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Viggle
 
@@ -954,7 +851,6 @@ Controllable video generation for content creators
 - Official website: https://viggle.ai
 - AI Nexus page: https://ai-nexus.tech/tools/viggle/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Wan
 
@@ -963,7 +859,6 @@ Unleash your creativity
 - Official website: https://wan.video/
 - AI Nexus page: https://ai-nexus.tech/tools/wan/
 - Added to AI Nexus: 2025-11-12
-- Pricing: unknown (not verified)
 
 ## Chatbot
 
@@ -978,7 +873,6 @@ This is instant AI
 - Official website: https://inference.cerebras.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/cerebras/
 - Added to AI Nexus: 2025-01-29
-- Pricing: unknown (not verified)
 
 ### Character
 
@@ -987,7 +881,6 @@ Personalized AI for every moment of your day
 - Official website: https://character.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/character/
 - Added to AI Nexus: 2025-02-04
-- Pricing: unknown (not verified)
 
 ### Chatbase
 
@@ -996,7 +889,6 @@ AI Agents for magical customer experiences
 - Official website: https://chatbase.co/
 - AI Nexus page: https://ai-nexus.tech/tools/chatbase/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Chatbox
 
@@ -1005,7 +897,6 @@ Your Ultimate AI Copilot on any device
 - Official website: https://web.chatboxai.app/
 - AI Nexus page: https://ai-nexus.tech/tools/chatbox/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### Cici
 
@@ -1014,7 +905,6 @@ Your AI chat assistant for intelligent conversations, writing, translation, emot
 - Official website: https://ciciai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/cici/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Concierge
 
@@ -1023,7 +913,6 @@ Talk to your apps with natural language
 - Official website: https://askconcierge.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/concierge/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Copilot
 
@@ -1032,7 +921,6 @@ Your AI companion
 - Official website: https://copilot.microsoft.com/
 - AI Nexus page: https://ai-nexus.tech/tools/copilot/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Duck
 
@@ -1041,7 +929,6 @@ DuckDuckGo AI Chat
 - Official website: https://duck.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/duck/
 - Added to AI Nexus: 2025-03-12
-- Pricing: unknown (not verified)
 
 ### GPT4All
 
@@ -1050,7 +937,6 @@ Your Private and Local AI Chatbot
 - Official website: https://nomic.ai/gpt4all
 - AI Nexus page: https://ai-nexus.tech/tools/gpt4all/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### HuggingChat
 
@@ -1059,7 +945,6 @@ Making the community's best AI chat models available to everyone
 - Official website: https://huggingface.co/chat/
 - AI Nexus page: https://ai-nexus.tech/tools/huggingchat/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Jan
 
@@ -1068,7 +953,6 @@ Chat with AI without privacy concerns
 - Official website: https://jan.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/jan/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### Jina DeepSearch
 
@@ -1077,7 +961,6 @@ Search, read and reason until best answer found
 - Official website: https://search.jina.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/jina-deepsearch/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### LibreChat
 
@@ -1086,7 +969,6 @@ Free, open-source AI chat platform that allows you to chat LLMs from multiple pr
 - Official website: https://librechat.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/librechat/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### LM Studio
 
@@ -1095,7 +977,6 @@ Discover, download, and run local LLMs
 - Official website: https://lmstudio.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/lm-studio/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### LobeChat
 
@@ -1104,7 +985,6 @@ Built for you the Super Individual
 - Official website: https://lobechat.com
 - AI Nexus page: https://ai-nexus.tech/tools/lobechat/
 - Added to AI Nexus: 2025-02-18
-- Pricing: unknown (not verified)
 
 ### Monica
 
@@ -1113,7 +993,6 @@ All-in-one AI assistant. Personalized, fast and free
 - Official website: https://monica.im/
 - AI Nexus page: https://ai-nexus.tech/tools/monica/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### NotebookLM
 
@@ -1122,7 +1001,6 @@ Think smarter, not harder
 - Official website: https://notebooklm.google/
 - AI Nexus page: https://ai-nexus.tech/tools/notebooklm/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### NVIDIA ChatRTX
 
@@ -1131,7 +1009,6 @@ Your Personalized AI Chatbot
 - Official website: https://nvidia.com/en-us/ai-on-rtx/chatrtx/
 - AI Nexus page: https://ai-nexus.tech/tools/nvidia-chatrtx/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Ollama
 
@@ -1140,7 +1017,6 @@ Get up and running with large language models
 - Official website: https://ollama.com/
 - AI Nexus page: https://ai-nexus.tech/tools/ollama/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Sesame
 
@@ -1149,7 +1025,6 @@ Bringing the computer to life
 - Official website: https://sesame.com/
 - AI Nexus page: https://ai-nexus.tech/tools/sesame/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### WebLLM
 
@@ -1158,7 +1033,6 @@ High-Performance In-Browser LLM Inference Engine
 - Official website: https://webllm.mlc.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/webllm/
 - Added to AI Nexus: 2025-03-12
-- Pricing: unknown (not verified)
 
 ## Ideation
 
@@ -1173,7 +1047,6 @@ World's first AI product creation platform
 - Official website: https://arcade.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/arcade/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Backflip AI
 
@@ -1182,7 +1055,6 @@ Turn your ideas into real parts—today
 - Official website: https://backflip.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/backflip-ai/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Beautiful
 
@@ -1191,7 +1063,6 @@ It's beautiful what you can do with a little AI
 - Official website: https://beautiful.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/beautiful/
 - Added to AI Nexus: 2025-04-17
-- Pricing: unknown (not verified)
 
 ### Canva
 
@@ -1200,7 +1071,6 @@ What will you design today?
 - Official website: https://canva.com/
 - AI Nexus page: https://ai-nexus.tech/tools/canva/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Creatify
 
@@ -1209,7 +1079,6 @@ Grow Your Business with AI-powered Video Ads
 - Official website: https://creatify.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/creatify/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### cutout.pro
 
@@ -1218,7 +1087,6 @@ AI powered creative visual design platform
 - Official website: https://cutout.pro/
 - AI Nexus page: https://ai-nexus.tech/tools/cutout-pro/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Decktopus
 
@@ -1227,7 +1095,6 @@ World's #1 AI-Powered Presentation Generator
 - Official website: https://decktopus.com/
 - AI Nexus page: https://ai-nexus.tech/tools/decktopus/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Figma AI
 
@@ -1236,7 +1103,6 @@ Your creativity, unblocked with Figma AI
 - Official website: https://figma.com/ai/
 - AI Nexus page: https://ai-nexus.tech/tools/figma-ai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Flair
 
@@ -1245,7 +1111,6 @@ Build stunning AI product photoshoots with your team in real-time
 - Official website: https://flair.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/flair/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Gamma
 
@@ -1254,7 +1119,6 @@ A new medium for presenting ideas
 - Official website: https://gamma.app/
 - AI Nexus page: https://ai-nexus.tech/tools/gamma/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Landing
 
@@ -1263,7 +1127,6 @@ Launch landing pages in minutes with AI
 - Official website: https://landing.so/
 - AI Nexus page: https://ai-nexus.tech/tools/landing/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Magic Patterns
 
@@ -1272,7 +1135,6 @@ Design Faster. Think Bigger
 - Official website: https://magicpatterns.com/
 - AI Nexus page: https://ai-nexus.tech/tools/magic-patterns/
 - Added to AI Nexus: 2025-02-04
-- Pricing: unknown (not verified)
 
 ### Pitch
 
@@ -1281,7 +1143,6 @@ Win more deals
 - Official website: https://pitch.com/
 - AI Nexus page: https://ai-nexus.tech/tools/pitch/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### Playground
 
@@ -1290,7 +1151,6 @@ Design anything like a pro
 - Official website: https://playground.com/
 - AI Nexus page: https://ai-nexus.tech/tools/playground/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Presentation Intelligence
 
@@ -1299,7 +1159,6 @@ Generate Decent Presentation in Seconds
 - Official website: https://pi.inc/
 - AI Nexus page: https://ai-nexus.tech/tools/presentation-intelligence/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Presentations
 
@@ -1308,7 +1167,6 @@ ChatGPT for Presentations
 - Official website: https://presentations.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/presentations/
 - Added to AI Nexus: 2025-02-11
-- Pricing: unknown (not verified)
 
 ### Simplified
 
@@ -1317,7 +1175,6 @@ Your Entire Marketing in One App
 - Official website: https://simplified.com/
 - AI Nexus page: https://ai-nexus.tech/tools/simplified/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### SlidesAI
 
@@ -1326,7 +1183,6 @@ From Text to Slides in Seconds With AI Presentation Maker
 - Official website: https://slidesai.io/
 - AI Nexus page: https://ai-nexus.tech/tools/slidesai/
 - Added to AI Nexus: 2025-02-12
-- Pricing: unknown (not verified)
 
 ### Slidev
 
@@ -1335,7 +1191,6 @@ Presentation Slides for Developers
 - Official website: https://sli.dev/
 - AI Nexus page: https://ai-nexus.tech/tools/slidev/
 - Added to AI Nexus: 2025-05-01
-- Pricing: unknown (not verified)
 
 ### Whisk
 
@@ -1344,7 +1199,6 @@ Prompt less, play more
 - Official website: https://labs.google/fx/tools/whisk
 - AI Nexus page: https://ai-nexus.tech/tools/whisk/
 - Added to AI Nexus: 2025-02-19
-- Pricing: unknown (not verified)
 
 ## Productivity
 
@@ -1359,7 +1213,6 @@ Rank Higher with AI-Driven, High-Quality Writing
 - Official website: https://aiseo.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/aiseo/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Anakin
 
@@ -1368,7 +1221,6 @@ One-Stop AI App Platform
 - Official website: https://anakin.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/anakin/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### ChatPDF
 
@@ -1377,7 +1229,6 @@ Chat with any PDF
 - Official website: https://chatpdf.com/
 - AI Nexus page: https://ai-nexus.tech/tools/chatpdf/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Courseau
 
@@ -1386,7 +1237,6 @@ Create great courses, fast
 - Official website: https://courseau.co/
 - AI Nexus page: https://ai-nexus.tech/tools/courseau/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Descript
 
@@ -1395,7 +1245,6 @@ AI-powered, fully featured, end-to-end video editor that you already know how to
 - Official website: https://descript.com/
 - AI Nexus page: https://ai-nexus.tech/tools/descript/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Dynbox
 
@@ -1404,7 +1253,6 @@ The AI File Organizer
 - Official website: https://dynbox.app/
 - AI Nexus page: https://ai-nexus.tech/tools/dynbox/
 - Added to AI Nexus: 2025-06-30
-- Pricing: unknown (not verified)
 
 ### Fathom
 
@@ -1413,7 +1261,6 @@ Increase productivity with the #1 rated AI Notetaker
 - Official website: https://fathom.video/
 - AI Nexus page: https://ai-nexus.tech/tools/fathom/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Fireflies
 
@@ -1422,7 +1269,6 @@ AI notetaker to transcribe, summarize, analyze meetings
 - Official website: https://fireflies.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/fireflies/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Fyxer
 
@@ -1431,7 +1277,6 @@ Get back one hour every day
 - Official website: https://fyxer.com/
 - AI Nexus page: https://ai-nexus.tech/tools/fyxer/
 - Added to AI Nexus: 2025-11-12
-- Pricing: unknown (not verified)
 
 ### Google AI Studio
 
@@ -1440,7 +1285,6 @@ Experience the multimodal model from Google DeepMind
 - Official website: https://aistudio.google.com/
 - AI Nexus page: https://ai-nexus.tech/tools/google-ai-studio/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Granola
 
@@ -1449,7 +1293,6 @@ The AI notepad for people in back-to-back meetings
 - Official website: https://granola.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/granola/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### GravityWrite
 
@@ -1458,7 +1301,6 @@ Create Better Content in Less Time
 - Official website: https://gravitywrite.com/
 - AI Nexus page: https://ai-nexus.tech/tools/gravitywrite/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Guidde
 
@@ -1467,7 +1309,6 @@ Magically create stunning how-to-guides with AI
 - Official website: https://guidde.com/
 - AI Nexus page: https://ai-nexus.tech/tools/guidde/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Humata
 
@@ -1476,7 +1317,6 @@ AI for your files
 - Official website: https://humata.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/humata/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Humbot
 
@@ -1485,7 +1325,6 @@ Humanize AI Text & Bypass AI Detection
 - Official website: https://humbot.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/humbot/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Julius
 
@@ -1494,7 +1333,6 @@ Analyze your data with computational AI
 - Official website: https://julius.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/julius/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Kraftful
 
@@ -1503,7 +1341,6 @@ Get insights to build products people love
 - Official website: https://kraftful.com/
 - AI Nexus page: https://ai-nexus.tech/tools/kraftful/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### LandingAI
 
@@ -1512,7 +1349,6 @@ Transform Your Images and Videos into Visual Intelligence
 - Official website: https://landing.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/landingai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Loom
 
@@ -1521,7 +1357,6 @@ One video is worth a thousand words
 - Official website: https://loom.com/
 - AI Nexus page: https://ai-nexus.tech/tools/loom/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### Macro
 
@@ -1530,7 +1365,6 @@ The AI Operating System
 - Official website: https://macro.com/
 - AI Nexus page: https://ai-nexus.tech/tools/macro/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Manus
 
@@ -1539,7 +1373,6 @@ Leave it to Manus
 - Official website: https://manus.im/
 - AI Nexus page: https://ai-nexus.tech/tools/manus/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Moveworks
 
@@ -1548,7 +1381,6 @@ One agentic AI Assistant to empower your entire workforce
 - Official website: https://moveworks.com/
 - AI Nexus page: https://ai-nexus.tech/tools/moveworks/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Numerous.ai
 
@@ -1557,7 +1389,6 @@ The Power of AI in Sheets and Excel
 - Official website: https://numerous.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/numerous-ai/
 - Added to AI Nexus: 2025-05-01
-- Pricing: unknown (not verified)
 
 ### Personal AI
 
@@ -1566,7 +1397,6 @@ Create Your Own AI Personas
 - Official website: https://personal.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/personal-ai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Pinch
 
@@ -1575,7 +1405,6 @@ Real-Time AI Voice Translation for Video Calls
 - Official website: https://startpinch.com
 - AI Nexus page: https://ai-nexus.tech/tools/pinch/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Powerdrill
 
@@ -1584,7 +1413,6 @@ AI for serious data work, unlock 100x efficiency
 - Official website: https://powerdrill.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/powerdrill/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Quadratic
 
@@ -1593,7 +1421,6 @@ AI Spreadsheet with Code and Connections
 - Official website: https://quadratichq.com/
 - AI Nexus page: https://ai-nexus.tech/tools/quadratic/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Reclaim
 
@@ -1602,7 +1429,6 @@ AI calendar for work & life
 - Official website: https://reclaim.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/reclaim/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Reworkd
 
@@ -1611,7 +1437,6 @@ End-to-end data extraction
 - Official website: https://reworkd.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/reworkd/
 - Added to AI Nexus: 2025-03-25
-- Pricing: unknown (not verified)
 
 ### Robin AI
 
@@ -1620,7 +1445,6 @@ Legal AI for Contracts
 - Official website: https://robinai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/robin-ai/
 - Added to AI Nexus: 2025-02-17
-- Pricing: unknown (not verified)
 
 ### Rytr
 
@@ -1629,7 +1453,6 @@ Rytr's AI generates original and compelling content that sounds like you, not a 
 - Official website: https://rytr.me/
 - AI Nexus page: https://ai-nexus.tech/tools/rytr/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### SoBrief
 
@@ -1638,7 +1461,6 @@ Read any book in 10 minutes
 - Official website: https://sobrief.com/
 - AI Nexus page: https://ai-nexus.tech/tools/sobrief/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Spinach
 
@@ -1647,7 +1469,6 @@ Your AI Meeting Copilot
 - Official website: https://spinach.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/spinach/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### Supernormal
 
@@ -1656,7 +1477,6 @@ Supernormal streamlines your meeting notes, prep, and insights
 - Official website: https://supernormal.com/
 - AI Nexus page: https://ai-nexus.tech/tools/supernormal/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Tana
 
@@ -1665,7 +1485,6 @@ The world's most powerful notes
 - Official website: https://tana.inc/
 - AI Nexus page: https://ai-nexus.tech/tools/tana/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Tyce
 
@@ -1674,7 +1493,6 @@ The AI Agent for Smarter Documents
 - Official website: https://tyce.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/tyce/
 - Added to AI Nexus: 2025-06-30
-- Pricing: unknown (not verified)
 
 ### Wispr Flow
 
@@ -1683,7 +1501,6 @@ Think it, speak it, send it
 - Official website: https://wisprflow.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/wispr-flow/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ### You
 
@@ -1692,7 +1509,6 @@ Enhance your productivity with AI
 - Official website: https://you.com/
 - AI Nexus page: https://ai-nexus.tech/tools/you/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ## Dictation
 
@@ -1707,7 +1523,6 @@ Dictation that understands
 - Official website: https://withaqua.com/
 - AI Nexus page: https://ai-nexus.tech/tools/aqua-voice/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ## Search
 
@@ -1722,7 +1537,6 @@ Liberate your search
 - Official website: https://kagi.com/
 - AI Nexus page: https://ai-nexus.tech/tools/kagi/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Perplexity
 
@@ -1731,7 +1545,6 @@ AI-powered answer engine
 - Official website: https://perplexity.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/perplexity/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Scira
 
@@ -1740,7 +1553,6 @@ A minimalistic open source AI-powered search engine
 - Official website: https://scira.app/
 - AI Nexus page: https://ai-nexus.tech/tools/scira/
 - Added to AI Nexus: 2025-02-19
-- Pricing: unknown (not verified)
 
 ## Learning
 
@@ -1755,7 +1567,6 @@ Translate PDF, Word (.docx), and PowerPoint (.pptx) files with our document tran
 - Official website: https://deepl.com/en/translator
 - AI Nexus page: https://ai-nexus.tech/tools/deepl-translator/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Grammarly
 
@@ -1764,7 +1575,6 @@ Responsible AI that ensures your writing and reputation shine
 - Official website: https://grammarly.com/
 - AI Nexus page: https://ai-nexus.tech/tools/grammarly/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Langua
 
@@ -1773,7 +1583,6 @@ The most advanced AI for language learning
 - Official website: https://languatalk.com/langua
 - AI Nexus page: https://ai-nexus.tech/tools/langua/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Myreader
 
@@ -1782,7 +1591,6 @@ Your AI-powered reading assistant
 - Official website: https://myreader.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/myreader/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### OpenEvidence
 
@@ -1791,7 +1599,6 @@ The leading medical information platform
 - Official website: https://openevidence.com/
 - AI Nexus page: https://ai-nexus.tech/tools/openevidence/
 - Added to AI Nexus: 2025-11-12
-- Pricing: unknown (not verified)
 
 ## Audio
 
@@ -1806,7 +1613,6 @@ Your personal AI music generation assistant
 - Official website: https://aiva.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/aiva/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### ElevenLabs
 
@@ -1815,7 +1621,6 @@ Create the most realistic speech with our AI audio platform
 - Official website: https://elevenlabs.io/
 - AI Nexus page: https://ai-nexus.tech/tools/elevenlabs/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### MusicFX
 
@@ -1824,7 +1629,6 @@ Bring new musical ideas to life
 - Official website: https://labs.google/fx/tools/music-fx
 - AI Nexus page: https://ai-nexus.tech/tools/musicfx/
 - Added to AI Nexus: 2025-02-19
-- Pricing: unknown (not verified)
 
 ### PlayAI
 
@@ -1833,7 +1637,6 @@ Real-time voice intelligence
 - Official website: https://play.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/playai/
 - Added to AI Nexus: 2025-03-31
-- Pricing: unknown (not verified)
 
 ### Respeecher
 
@@ -1842,7 +1645,6 @@ AI voices that transform reality
 - Official website: https://respeecher.com/
 - AI Nexus page: https://ai-nexus.tech/tools/respeecher/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### SOUNDRAW
 
@@ -1851,7 +1653,6 @@ Music composition tool
 - Official website: https://soundraw.io/
 - AI Nexus page: https://ai-nexus.tech/tools/soundraw/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Speechify
 
@@ -1860,7 +1661,6 @@ Text to speech and AI voice generator
 - Official website: https://speechify.com/
 - AI Nexus page: https://ai-nexus.tech/tools/speechify/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Stable Audio
 
@@ -1869,7 +1669,6 @@ Create music with AI
 - Official website: https://stableaudio.com/
 - AI Nexus page: https://ai-nexus.tech/tools/stable-audio/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### Suno
 
@@ -1878,7 +1677,6 @@ Make a song about anything
 - Official website: https://suno.com/
 - AI Nexus page: https://ai-nexus.tech/tools/suno/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### YuE
 
@@ -1887,7 +1685,6 @@ Open-Source AI Music Generator
 - Official website: https://yueai.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/yue/
 - Added to AI Nexus: 2025-03-10
-- Pricing: unknown (not verified)
 
 ## Career
 
@@ -1902,7 +1699,6 @@ Automate your job search with AI
 - Official website: https://aiapply.co/
 - AI Nexus page: https://ai-nexus.tech/tools/aiapply/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Mega HR
 
@@ -1911,7 +1707,6 @@ The era of AI-first hiring has arrived
 - Official website: https://megahr.com/
 - AI Nexus page: https://ai-nexus.tech/tools/mega-hr/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Teal
 
@@ -1920,7 +1715,6 @@ Better Resume. Faster Search. More Offers
 - Official website: https://tealhq.com/
 - AI Nexus page: https://ai-nexus.tech/tools/teal/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ## Scraper
 
@@ -1935,7 +1729,6 @@ The easiest way to extract and monitor data from any website
 - Official website: https://browse.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/browse-ai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Gobble Bot
 
@@ -1944,7 +1737,6 @@ An all-in-1 scraper designed to convert all different kinds of content into one 
 - Official website: https://gobble.bot/
 - AI Nexus page: https://ai-nexus.tech/tools/gobble-bot/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ## LLM
 
@@ -1959,7 +1751,6 @@ Explore what Amazon Nova can do for you
 - Official website: https://nova.amazon.com/
 - AI Nexus page: https://ai-nexus.tech/tools/amazon-nova/
 - Added to AI Nexus: 2025-04-14
-- Pricing: unknown (not verified)
 
 ### ChatGPT
 
@@ -1968,7 +1759,6 @@ Generative AI Chatbot
 - Official website: https://chatgpt.com/
 - AI Nexus page: https://ai-nexus.tech/tools/chatgpt/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Claude
 
@@ -1977,7 +1767,6 @@ Your ideas, amplified
 - Official website: https://claude.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/claude/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Cohere
 
@@ -1986,7 +1775,6 @@ What's possible when Chat and RAG come together?
 - Official website: https://coral.cohere.com/
 - AI Nexus page: https://ai-nexus.tech/tools/cohere/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### DeepSeek
 
@@ -1995,7 +1783,6 @@ Experience the intelligent model
 - Official website: https://chat.deepseek.com/
 - AI Nexus page: https://ai-nexus.tech/tools/deepseek/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### ERNIE Bot
 
@@ -2004,7 +1791,6 @@ New-generation knowledge-enhanced LLM
 - Official website: https://yiyan.baidu.com/
 - AI Nexus page: https://ai-nexus.tech/tools/ernie-bot/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Gemini
 
@@ -2013,7 +1799,6 @@ Experience Google's most capable AI models
 - Official website: https://gemini.google.com/
 - AI Nexus page: https://ai-nexus.tech/tools/gemini/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Grok
 
@@ -2022,7 +1807,6 @@ Offering unfiltered answers with advanced capabilities
 - Official website: https://x.com/i/grok
 - AI Nexus page: https://ai-nexus.tech/tools/grok/
 - Added to AI Nexus: 2025-02-03
-- Pricing: unknown (not verified)
 
 ### Inception Labs
 
@@ -2031,7 +1815,6 @@ Mercury, the first commercial-scale diffusion large language model
 - Official website: https://chat.inceptionlabs.ai
 - AI Nexus page: https://ai-nexus.tech/tools/inception-labs/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Kimi
 
@@ -2040,7 +1823,6 @@ An intelligent assistant with a huge memory
 - Official website: https://kimi.moonshot.cn/
 - AI Nexus page: https://ai-nexus.tech/tools/kimi/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Krutrim
 
@@ -2049,7 +1831,6 @@ Your AI, always at hand, wherever you are!
 - Official website: https://chat.olakrutrim.com/
 - AI Nexus page: https://ai-nexus.tech/tools/krutrim/
 - Added to AI Nexus: 2025-02-11
-- Pricing: unknown (not verified)
 
 ### Meta AI
 
@@ -2058,7 +1839,6 @@ Generative AI from Meta
 - Official website: https://meta.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/meta-ai/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Mistral
 
@@ -2067,7 +1847,6 @@ Frontier AI in your hands
 - Official website: https://chat.mistral.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/mistral/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### Molmo
 
@@ -2076,7 +1855,6 @@ Multimodal Open Language Model built by Ai2
 - Official website: https://molmo.allenai.org/
 - AI Nexus page: https://ai-nexus.tech/tools/molmo/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### OLMo 2
 
@@ -2085,7 +1863,6 @@ Meet OLMo, your open LLM
 - Official website: https://playground.allenai.org/
 - AI Nexus page: https://ai-nexus.tech/tools/olmo-2/
 - Added to AI Nexus: 2025-02-02
-- Pricing: unknown (not verified)
 
 ### Qwen
 
@@ -2094,7 +1871,6 @@ Ask Qwen, Know More
 - Official website: https://chat.qwenlm.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/qwen/
 - Added to AI Nexus: 2025-01-30
-- Pricing: unknown (not verified)
 
 ### Reka
 
@@ -2103,7 +1879,6 @@ Multimodal AI you can deploy anywhere
 - Official website: https://space.reka.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/reka/
 - Added to AI Nexus: 2025-03-12
-- Pricing: unknown (not verified)
 
 ## Education
 
@@ -2118,7 +1893,6 @@ The ultimate AI homework helper
 - Official website: https://caktus.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/caktus/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Jenni
 
@@ -2127,7 +1901,6 @@ Meet Your Intelligent Research Assistant
 - Official website: https://jenni.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/jenni/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### Oboe
 
@@ -2136,7 +1909,6 @@ What do you want to learn about?
 - Official website: https://oboe.com/
 - AI Nexus page: https://ai-nexus.tech/tools/oboe/
 - Added to AI Nexus: 2025-12-18
-- Pricing: unknown (not verified)
 
 ### SciSpace
 
@@ -2145,7 +1917,6 @@ The Fastest Research Platform Ever
 - Official website: https://typeset.io/
 - AI Nexus page: https://ai-nexus.tech/tools/scispace/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ### StudyX
 
@@ -2154,7 +1925,6 @@ AI Homework Helper
 - Official website: https://studyx.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/studyx/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ## Travel
 
@@ -2169,7 +1939,6 @@ Your personal AI travel agent
 - Official website: https://layla.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/layla/
 - Added to AI Nexus: 2025-01-28
-- Pricing: unknown (not verified)
 
 ## Robotics
 
@@ -2184,7 +1953,6 @@ Building a world where we do more of what we love, while our humanoid companions
 - Official website: https://1x.tech/
 - AI Nexus page: https://ai-nexus.tech/tools/1x/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### AgiBot
 
@@ -2193,7 +1961,6 @@ Create unlimited productivity via intelligent machines
 - Official website: https://agibot.com/
 - AI Nexus page: https://ai-nexus.tech/tools/agibot/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Agility Robotics
 
@@ -2202,7 +1969,6 @@ Digit is changing everything the world knows about labor
 - Official website: https://agilityrobotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/agility-robotics/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Apptronik
 
@@ -2211,7 +1977,6 @@ Building Robots For Humans
 - Official website: https://apptronik.com/
 - AI Nexus page: https://ai-nexus.tech/tools/apptronik/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### Boston Dynamics
 
@@ -2220,7 +1985,6 @@ Changing your idea of what robots can do
 - Official website: https://bostondynamics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/boston-dynamics/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Cartwheel Robotics
 
@@ -2229,7 +1993,6 @@ Humanoids Humans Want
 - Official website: https://cartwheelrobotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/cartwheel-robotics/
 - Added to AI Nexus: 2025-05-27
-- Pricing: unknown (not verified)
 
 ### Clone Robotics
 
@@ -2238,7 +2001,6 @@ Musculoskeletal, intelligent androids to solve all the common problems of daily 
 - Official website: https://clonerobotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/clone-robotics/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### EngineAI
 
@@ -2247,7 +2009,6 @@ Dedicated To Developing World-Class Humanoid Robots
 - Official website: https://engineai.com.cn/
 - AI Nexus page: https://ai-nexus.tech/tools/engineai/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Engineered Arts
 
@@ -2256,7 +2017,6 @@ State-of-the-art wonder
 - Official website: https://engineeredarts.com/
 - AI Nexus page: https://ai-nexus.tech/tools/engineered-arts/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### Figure
 
@@ -2265,7 +2025,6 @@ Expand human capabilities through advanced AI
 - Official website: https://figure.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/figure/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Foundation
 
@@ -2274,7 +2033,6 @@ Developing the future of robotics with a vision to revolutionize both military e
 - Official website: https://foundation.bot/
 - AI Nexus page: https://ai-nexus.tech/tools/foundation/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### Fourier Robotics
 
@@ -2283,7 +2041,6 @@ A New Milestone of Humanoid Robotics
 - Official website: https://fftai.com/
 - AI Nexus page: https://ai-nexus.tech/tools/fourier-robotics/
 - Added to AI Nexus: 2025-08-12
-- Pricing: unknown (not verified)
 
 ### Hanson Robotics
 
@@ -2292,7 +2049,6 @@ We bring robots to life
 - Official website: https://hansonrobotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/hanson-robotics/
 - Added to AI Nexus: 2025-02-27
-- Pricing: unknown (not verified)
 
 ### Hexagon
 
@@ -2301,7 +2057,6 @@ Building an autonomous future
 - Official website: https://robotics.hexagon.com/
 - AI Nexus page: https://ai-nexus.tech/tools/hexagon/
 - Added to AI Nexus: 2025-06-26
-- Pricing: unknown (not verified)
 
 ### Humanoid
 
@@ -2310,7 +2065,6 @@ Where robots amplify human potential
 - Official website: https://thehumanoid.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/humanoid/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### Mentee Robotics
 
@@ -2319,7 +2073,6 @@ Personalized AI-based robot you can mentor
 - Official website: https://menteebot.com/
 - AI Nexus page: https://ai-nexus.tech/tools/mentee-robotics/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### NEURA Robotics
 
@@ -2328,7 +2081,6 @@ A new era of human-machine collaboration
 - Official website: https://neura-robotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/neura-robotics/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Physical Robotics
 
@@ -2337,7 +2089,6 @@ Upper body Physical Intelligent humanoid robot
 - Official website: https://physicalrobotics.com/
 - AI Nexus page: https://ai-nexus.tech/tools/physical-robotics/
 - Added to AI Nexus: 2025-11-17
-- Pricing: unknown (not verified)
 
 ### ROBOTERA
 
@@ -2346,7 +2097,6 @@ The Definer of Native General-Purpose Embodied Intelligence
 - Official website: https://robotera.com/en/
 - AI Nexus page: https://ai-nexus.tech/tools/robotera/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ### Sanctuary
 
@@ -2355,7 +2105,6 @@ Meet the Future of Work
 - Official website: https://sanctuary.ai/
 - AI Nexus page: https://ai-nexus.tech/tools/sanctuary/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### Tesla
 
@@ -2364,7 +2113,6 @@ Accelerating the world’s transition to sustainable energy
 - Official website: https://tesla.com/en_eu/AI
 - AI Nexus page: https://ai-nexus.tech/tools/tesla/
 - Added to AI Nexus: 2025-12-18
-- Pricing: unknown (not verified)
 
 ### UBTECH
 
@@ -2373,7 +2121,6 @@ A New Milestone for Industrial Domains
 - Official website: https://ubtrobot.com/en/
 - AI Nexus page: https://ai-nexus.tech/tools/ubtech/
 - Added to AI Nexus: 2025-03-11
-- Pricing: unknown (not verified)
 
 ### Unitree
 
@@ -2382,7 +2129,6 @@ A Robot Dog, Quadruped, Humanoid Robotics Company
 - Official website: https://unitree.com/
 - AI Nexus page: https://ai-nexus.tech/tools/unitree/
 - Added to AI Nexus: 2025-03-03
-- Pricing: unknown (not verified)
 
 ### X-Humanoid
 
@@ -2391,7 +2137,6 @@ Innovate Technology · Serve Humanity · Change the World
 - Official website: https://x-humanoid.com/
 - AI Nexus page: https://ai-nexus.tech/tools/x-humanoid/
 - Added to AI Nexus: 2025-03-20
-- Pricing: unknown (not verified)
 
 ## Learn
 

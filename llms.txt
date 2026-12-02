@@ -1,6 +1,6 @@
 # AI Nexus
 
-> AI Nexus is a hand-maintained directory of 255 AI tools in 16 categories, with plain-English explainers on tokens, AGI and AI bias. Pricing and last-verified dates are not yet recorded for tools and are shown as unknown. AI Nexus does not rate or rank tools.
+> AI Nexus is a hand-maintained directory of 255 AI tools in 16 categories, with plain-English explainers on tokens, AGI and AI bias. Last-verified dates are not yet recorded. AI Nexus does not rate or rank tools.
 
 ## Main pages
 

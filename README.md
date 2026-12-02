@@ -1,107 +1,70 @@
 # AI Nexus
 
-This project is a Python-based script that dynamically generates HTML pages to showcase AI tools categorized into various fields, such as Automation, Development, Visuals, and more. The website utilises **Tailwind CSS** for styling and **FontAwesome** for icons.
+A search-first directory of AI tools, with short explainers on AI concepts. Live at https://ai-nexus.tech.
 
----
+It is a static website. Pages are generated from structured data by a Python script and served as plain HTML, CSS and a small amount of JavaScript. There is no framework, server or database. Hosting is Netlify (site `aisolutionshub`), as before.
 
-## Features
+## Quick start
 
-- **Dynamic HTML Generation:** Automatically generates a `index.html` file listing all AI tool categories with descriptions and images.
-- **SEO-Friendly:** Includes meta tags (description, keywords, Open Graph, Twitter cards) for better search engine optimization.
-- **Responsive Design:** Uses Tailwind CSS to ensure the website looks great on all screen sizes.
-- **Category Pages:** Individual HTML pages are generated for each category with AI tools listed under them.
-- **Custom Styling:** Gradient backgrounds, hover animations, and rounded card designs enhance user experience.
-
----
-
-## How It Works
-
-1. **Input:** The script reads a CSV file (`AIwebsites.csv`) containing the following columns:
-   - `Product`: Name of the AI tool.
-   - `URL`: Link to the AI tool.
-   - `Description`: A brief description of the AI tool.
-   - `Category`: The category to which the AI tool belongs.
-
-2. **Images:** The script uses placeholder images located in the `images` directory for each category.
-
-3. **Output:**
-   - A `index.html` page listing all categories with their descriptions and images.
-   - Individual category pages (`<category_name>.html`) displaying tools specific to that category.
-
----
-
-## Setup
-
-### Prerequisites
-- Python 3.7+
-- Required Python libraries:
-  ```bash
-  pip install pandas
-  ```
-
-### Folder Structure
-Ensure the following structure exists:
-```
-.
-|-- script.py          # This Python script
-|-- AIwebsites.csv     # Input CSV file
-|-- images/            # Folder containing placeholder images
-    |-- Automation.png
-    |-- Development.png
-    ...
+```bash
+python3 -m pip install pillow     # used only to make thumbnails at build time
+npm install                       # dev tools only: Playwright, axe-core, Lighthouse
+python3 build.py                  # validate data and generate the site into the repository root
+npm run serve                     # preview on http://localhost:4173
+npm test                          # validation, unit tests and browser tests
 ```
 
----
+## Where things live
 
-## Usage
+| Path | What it is |
+|---|---|
+| `data/tools.json` | Source of truth for every tool (see "Tool records") |
+| `data/categories.json` | Categories, descriptions and related categories |
+| `data/learn.json`, `data/learn/*.html` | Learn articles (metadata and body) |
+| `build.py` | Validates data, generates every page, sitemaps, `robots.txt`, `llms.txt`, `llms-full.txt`, `_redirects`, `_headers`, `data/public/tools.json` |
+| `src/assets/` | Hand-written CSS and JavaScript (copied to `assets/` on build) |
+| `images/` | Original tool screenshots and logo. `build.py` makes small WebP copies in `assets/img/` |
+| `AIwebsites.csv` | The previous data file. Kept for reference. `data/tools.json` replaces it |
+| `docs/` | Design tokens, redirect inventory, baseline and after screenshots, audit notes |
+| `tests/`, `scripts/` | Tests, local server, link checker, screenshot script |
 
-1. **Prepare the CSV File:**
-   - Ensure `AIwebsites.csv` contains the required columns: `Product`, `URL`, `Description`, `Category`.
+Generated files (`index.html`, `tools/`, `categories/`, `learn/`, `about/`, `sitemap.xml`, and so on) are committed because the host serves the repository root. Do not edit them by hand. Edit the data or `build.py` and rebuild.
 
-2. **Run the Script:**
-   ```bash
-   python script.py
-   ```
+## Tool records
 
-3. **Generated Output:**
-   - A `index.html` file in the root directory.
-   - Multiple `<category_name>.html` files for individual categories.
+Each tool in `data/tools.json` has:
 
-4. **Open in Browser:** Open `index.html` in any modern web browser to explore the AI tools.
+`id`, `slug`, `name`, `description`, `website`, `categories` (list of category slugs), and optional `screenshot` (file in `images/`), `dateAdded`, `lastVerified` (YYYY-MM-DD), `platforms`, `documentation`, `sources` (list of URLs), `status`.
 
----
+Optional fields are left empty when the information is not verified. Nothing is guessed. The site shows "Not yet verified" or "Not recorded" for missing facts. AI Nexus does not show pricing.
 
-## SEO Optimizations
+`python3 build.py --check` rejects: duplicate IDs and slugs, missing required fields, unknown categories, invalid URLs, bad or future dates, `lastVerified` before `dateAdded`, missing screenshots, and warns on duplicate names or websites. The build refuses to run if validation fails.
 
-The script generates SEO-friendly HTML by:
-- Adding meta descriptions, keywords, and Open Graph tags.
-- Including Twitter Card support for better social sharing.
-- Using clean and descriptive URLs.
+## Adding or updating a tool
 
----
+1. Add a record to `data/tools.json` (copy an existing one). Use a lowercase hyphenated `slug`.
+2. Optional: save a screenshot as `images/<Name_with_underscores>.png` and set `screenshot`.
+3. Run `python3 build.py`, then `npm test`.
+4. When you check a tool against its official site, set `lastVerified` to that date and add the source URL to `sources`.
+5. To retire a tool, set `status` to `archived` rather than deleting the record. (The current build lists all records; archived handling is a follow-up.)
 
-## Customization
+## Checking links
 
-- **Styling:** Update Tailwind CSS classes in the script to change the appearance.
-- **Icons:** Replace FontAwesome icons in the footer or elsewhere as needed.
-- **Images:** Update category placeholder images in the `images/` folder.
+`node scripts/check-links.mjs` requests each official website and writes `reports/links.json`. It separates temporary errors (timeouts, rate limits, blocked bots) from client errors. A single failed request is never a reason to remove a tool. Do not run it more often than needed and keep to the sites' terms.
 
----
+## Tests
 
-## Example Category Page
+* `npm run validate`: data validation.
+* `npm run test:unit`: search, filtering, sorting and validation (Node test runner).
+* `npm run test:e2e`: Playwright (system Chrome) tests: navigation, mobile menu, search, URL parameters, filters, sorting, bookmarks, themes, nine viewport widths from 320 to 1920px, keyboard, touch targets, axe-core in light and dark, metadata, structured data, sitemaps, robots, llms files, redirects, 404, headers, internal links, no-JavaScript content and no third-party requests.
+* `npm run links`: external link check (network required).
 
-Each category page (e.g., `Automation.html`) includes:
-- Header with navigation.
-- Grid layout of AI tools with images, descriptions, and links.
+Automated checks cover only part of accessibility. Manual screen-reader and zoom testing is still needed. See `docs/audit.md`.
 
----
+## Crawler policy
 
-## License
-This project is open-source and available under the MIT License.
+`robots.txt` allows all crawlers, as the previous site did. No AI-training crawler is blocked yet. That is the site owner's decision. `llms.txt` and `llms-full.txt` are supplementary and do not guarantee inclusion in any AI system.
 
----
+## Credits
 
-## Author
-**Amit Sarkar**  
-LinkedIn: [Amit Sarkar](https://www.linkedin.com/in/amitsarkar007)  
-GitHub: [amitsarkar007](https://github.com/amitsarkar007)
+Website designed by A2JS Technologies (https://a2js.tech). Founder: Amit Sarkar.
