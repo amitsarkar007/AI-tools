@@ -1,6 +1,7 @@
 # Allow all crawlers (including Googlebot) to index the site
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # Sitemap location (helps search engines discover all pages)
 Sitemap: https://ai-nexus.tech/sitemap.txt

@@ -1,0 +1,36 @@
+# AI Nexus
+
+> AI Nexus is a curated hub showcasing top AI tools, categorized for easy access.
+
+## Pages
+
+- [AI Nexus](https://ai-nexus.tech/): AI Nexus is a curated hub showcasing top AI tools, categorized for easy access.
+- [About - AI Nexus](https://ai-nexus.tech/about)
+- [AGI](https://ai-nexus.tech/agi)
+- [Audio](https://ai-nexus.tech/audio)
+- [Automation](https://ai-nexus.tech/automation)
+- [Bias in AI](https://ai-nexus.tech/bias)
+- [Career](https://ai-nexus.tech/career)
+- [Chatbot](https://ai-nexus.tech/chatbot)
+- [Credit - AI Nexus](https://ai-nexus.tech/credit)
+- [Development](https://ai-nexus.tech/development)
+- [Dictation](https://ai-nexus.tech/dictation)
+- [Education](https://ai-nexus.tech/education)
+- [Explore AI](https://ai-nexus.tech/explore)
+- [Ideation](https://ai-nexus.tech/ideation)
+- [Learning](https://ai-nexus.tech/learning)
+- [LLM](https://ai-nexus.tech/llm)
+- [Productivity](https://ai-nexus.tech/productivity)
+- [Robotics](https://ai-nexus.tech/robotics)
+- [Scraper](https://ai-nexus.tech/scraper)
+- [Search](https://ai-nexus.tech/search)
+- [Tokens](https://ai-nexus.tech/tokens)
+- [Travel](https://ai-nexus.tech/travel)
+- [Visuals](https://ai-nexus.tech/visuals)
+
+## Machine-readable
+
+- [Sitemap](https://ai-nexus.tech/sitemap.txt)
+- [Robots.txt](https://ai-nexus.tech/robots.txt)
+- [Markdown for agents](https://ai-nexus.tech/): Send `Accept: text/markdown` on any page URL listed in the sitemap to get a plain Markdown version of that page instead of HTML. Static copies also live under `/md/` (for example https://ai-nexus.tech/md/index.md).
+- [LLMs.txt (this file)](https://ai-nexus.tech/llms.txt)
